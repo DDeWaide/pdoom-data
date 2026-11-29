@@ -41236,5 +41236,407 @@
       },
       "estimated_usd": 0.9042
     }
+  },
+  {
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T10:42:54.301635+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 62.6,
+      "raw_percentage": 64.0,
+      "blind_scores": [
+        61.4,
+        63.6,
+        64.1,
+        64.2,
+        65.2
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 1.41,
+        "min": 61.4,
+        "max": 65.2,
+        "se": 0.23
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 65.2,
+        "2": 61.4,
+        "3": 63.6,
+        "4": 64.1,
+        "5": 64.2
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "low",
+          "votes": {
+            "medium": 2,
+            "low": 3
+          }
+        },
+        "Governance": {
+          "signal": "low",
+          "votes": {
+            "low": 4,
+            "medium": 1
+          }
+        },
+        "Geopolitics": {
+          "signal": "high",
+          "votes": {
+            "high": 4,
+            "elevated": 1
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3's clipped 'SIX DRONES, LAKENHEATH FENCE, TURNED BACK' fits the field-notes form most closely, it avoids recycling the 11-28 Black Friday gag and the 11-11 zip-code joke, and its drones-weren't-the-only-intruders link is the sharpest line of the three.",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 18.7,
+            "scores": [
+              14.0,
+              16.0,
+              19.0,
+              21.0,
+              21.0
+            ]
+          },
+          "Alignment": {
+            "value": 26.3,
+            "scores": [
+              23.0,
+              26.0,
+              26.0,
+              27.0,
+              27.0
+            ]
+          },
+          "Governance": {
+            "value": 16.0,
+            "scores": [
+              15.0,
+              15.0,
+              16.0,
+              17.0,
+              22.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 61.0,
+            "scores": [
+              58.0,
+              61.0,
+              61.0,
+              61.0,
+              62.0
+            ]
+          },
+          "Nuclear": {
+            "value": 10.7,
+            "scores": [
+              9.0,
+              10.0,
+              11.0,
+              11.0,
+              13.0
+            ]
+          },
+          "Biotech": {
+            "value": 8.0,
+            "scores": [
+              7.0,
+              8.0,
+              8.0,
+              8.0,
+              9.0
+            ]
+          },
+          "Cyber": {
+            "value": 44.3,
+            "scores": [
+              42.0,
+              43.0,
+              44.0,
+              46.0,
+              47.0
+            ]
+          },
+          "Climate": {
+            "value": 37.7,
+            "scores": [
+              33.0,
+              37.0,
+              38.0,
+              38.0,
+              38.0
+            ]
+          },
+          "Wild Card": {
+            "value": 16.0,
+            "scores": [
+              14.0,
+              14.0,
+              17.0,
+              17.0,
+              19.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 64.0,
+            "sd": 1.41,
+            "se": 0.23,
+            "scores": [
+              61.4,
+              63.6,
+              64.1,
+              64.2,
+              65.2
+            ]
+          },
+          "power": {
+            "value": 38.5,
+            "sd": 0.86,
+            "se": 0.45,
+            "scores": [
+              37.7,
+              37.9,
+              38.6,
+              39.1,
+              39.8
+            ]
+          },
+          "mean": {
+            "value": 26.7,
+            "sd": 1.08,
+            "se": 0.22,
+            "scores": [
+              24.6,
+              26.4,
+              26.7,
+              27.0,
+              27.4
+            ]
+          },
+          "max": {
+            "value": 61.0,
+            "sd": 1.52,
+            "se": 0.0,
+            "scores": [
+              58.0,
+              61.0,
+              61.0,
+              61.0,
+              62.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 64.0,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 64.0,
+        "se": 0.23,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 11.44,
+        "K": 0.564,
+        "shock_p": 0.064,
+        "innovation": 3.3,
+        "prev": 60.7,
+        "noise_sd": 4.51,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "US forces reportedly repel suspected Iranian drone incursion at British air base. Six drones were spotted over RAF Lakenheath and repelled by U.S. counter-drone technology, with Iran suspected of involvement, per Financial Times report.",
+      "category": "Geopolitics",
+      "blurb": "SIX DRONES, LAKENHEATH FENCE, TURNED BACK",
+      "summary": "Six drones over a Suffolk air base, with Iran the prime suspect, means the Gulf war has started sending postcards to England. Meanwhile, hackers armed with AI hit the College Board and Britain's welfare office went offline, so the drones weren't the only intruders this weekend. COP31 then collapsed over whether to say the words 'fossil fuels' as El Ni\u00f1o floods swept Ecuador.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "low",
+          "detail": "AI tools showed up in the College Board breach, but nothing points to a frontier leap today."
+        },
+        {
+          "name": "Governance",
+          "signal": "low",
+          "detail": "A halted Belgian data centre and OpenAI's counter-suit against Apple are courtroom noise rather than real rule-making."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "A suspected Iranian drone probe at RAF Lakenheath, Saudi strikes on the Houthis and Ukrainian attacks on Russian ships off Libya show an active war spreading in several directions."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "A study probing whether framing changes how Claude Code behaves keeps the sabotage question firmly on the table."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "Los Angeles shook twice and another bank folded, unsettling but contained."
+        }
+      ],
+      "mood": [
+        "watchful",
+        "jittery",
+        "overcast",
+        "stretched"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-11-29.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide low-horizon view across the flat Breckland airfield of RAF Lakenheath, Suffolk, smothered in a thick blood-red and furnace-orange fog that rolls in off the wet stubble fields. The fog is the main element, and everything is seen through it in layered bands of glowing haze. Two-thirds of the frame is a churning sky of burning orange and crimson cloud with bruised violet underbellies, lit from below by a hellish glare coming off the wet runway. The long runway runs as a leading line to the horizon, its edge lights smeared into red and white halos. On the left, a row of rounded earth-mounded hardened aircraft shelters rises out of the fog like glowing humps, and a grey twin-tail F-15E Strike Eagle with an \"LN\" tail code sits on the apron, its canopy catching the orange light. Six tiny drones with blinking green and red lights hang in a ragged cluster high in the haze. Concentric pale-orange ripple rings spread across the sky from a sensor mast and antenna array on a vehicle in the midground, pushing the drones back. In the foreground, three whole Security Forces airmen in camouflage and tan berets stand on the wet concrete with their faces tilted up, one pointing and one holding a radio, each outlined by rim light. Behind the perimeter fence and its floodlight poles, a red-brick village house and a flint church tower of Lakenheath loom in the mist. Wet tarmac reflects the red and orange glow, shadows are deep violet and maroon, and every part of the scene stays clearly visible.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "Only five drones are visible instead of the six in the prompt; this is not noticeable at a glance.",
+          "The three airmen are seen from behind, so no faces tilt up as prompted. Their anatomy reads fine, with the pointing arm and the radio hand each attached to a body.",
+          "A thin diagonal line crosses the runway from the foreground toward the horizon, like a wire or a stray light streak. It's a little odd but reads as a runway marking or cable.",
+          "The F-15E's tail code is only a vague mark, and the plane's rear and tail shapes are slightly muddled. It still reads as a fighter jet.",
+          "The sensor vehicle is blocky and its antenna mast is simplified. It is still recognizable as a mobile radar truck.",
+          "The hardened shelters on the left are dim and merge into the haze, which fits the fog theme.",
+          "The ripple rings are centered on the mast and look slightly like a sun halo. This is acceptable."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.56,
+          "lit_share": 0.56
+        }
+      },
+      "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-11-29.png"
+    },
+    "dawn": {
+      "percentage": 37.4,
+      "driver": "A single psychedelic dose may relieve depression in just 48 hours. A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting alternative to traditional antidepressants, although questions remain about its l",
+      "category": "Medicine",
+      "blurb": "PSILOCYBIN LIFTS DEPRESSION WITHIN 48 HOURS",
+      "summary": "A single dose of psilocybin significantly eased depression within two days, and patients reported the relief lasting more than three months. That points toward a fast-acting new option for people who have waited weeks for traditional antidepressants to work. Medicine had more good news: enlicitide, a newly approved once-daily pill, cuts 'bad' cholesterol by up to 65% without needles, and Mount Sinai scientists helped injured mice regain movement and feeling by releasing a single protein brake on nerve repair.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "James Webb spotted a nearly pristine galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe's very first stars."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "glimmer",
+          "detail": "Donors big and small chipped in so student marching bands could stay in New York and perform in the 100th Macy's Thanksgiving Day Parade."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "glimmer",
+          "detail": "Construction begins next week on the aircraft carrier USS Doris Miller, named for a sailor long celebrated for carrying shipmates to safety."
+        },
+        {
+          "name": "Environment",
+          "signal": "bright",
+          "detail": "Leatherbacks, the world's largest sea turtles, are setting up new nesting grounds along Ecuador's coast, with promising hatching rates."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "Researchers made a glossy, nature-inspired paint from microscopic silicon spheres that produces lasting color without a single pigment."
+        }
+      ],
+      "mood": [
+        "relieved",
+        "hopeful",
+        "renewed",
+        "curious",
+        "grateful"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 2,
+        "why": "Candidate 2 has the most wire-plain headline, avoids the overused 'Elsewhere' transition (unlike Candidate 3), and adds the Mount Sinai nerve-repair result as a concrete extra story, all without touching bad news.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-11-29.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. EXTREME CLOSE-UP filling the entire frame, with no people. It is a symbolic metaphor for depression lifting after a single dose. The setting is the weathered face of an old Nordic timber gate on a clean, clear morning. Dark slate-grey boards crusted with melting frost fill the edges, and thawing droplets fall down the grain. Warm amber dawn light washes in from the upper right and pushes the cold shadows toward the corners. At the center is a heavy black iron padlock, its shackle already sprung open a few pixels. A single golden-capped Psilocybe mushroom is turned in the keyhole as the key. Its slender pale stem forms the key shaft and its ochre cap forms the key bow. Honey-gold light spills out of the keyhole in crisp stepped pixel rays. Fine glowing soft-green mycelial threads uncurl from the lock, curling across the iron and the boards. They sprout tiny spring-green leaf buds where they touch the frost. A rusted chain hangs from the lock with one link snapped and falling away. In the polished brass plate beside the keyhole is a tiny reflection of a pale birch grove under a breaking grey-blue sky with a thin line of sunrise. The palette is warm amber, honey gold, and soft fresh green against fading slate, with chunky dithered shading. The mood is quiet, clear, and gently unburdened.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The mushroom key is slightly ambiguous at a glance. The cap looks like a flat golden scoop or horn, and the stem enters the keyhole at an angle, so it reads less clearly as a mushroom.",
+          "The padlock shackle is hard to read as sprung open. The right leg sits very close to the body and the left side looks tangled with the lock body.",
+          "The brass keyhole plate is a tall oval with a landscape reflection in the iron body to its left, not in the plate itself. This is odd, but it still reads as a window onto the birch grove.",
+          "The chain emerges from beneath the keyhole plate and looks slightly detached from the lock body. The broken link fragments at the bottom are plausible.",
+          "The mycelial vines are dense and busy, with fine detail that blurs at phone size. This is acceptable.",
+          "The frost patches look a bit like fuzzy noise, but they read as melting snow and ice."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.37,
+          "lit_share": 0.37
+        }
+      },
+      "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-11-29.png"
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 126681,
+        "output_tokens": 16723,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 6,
+        "input_tokens": 18005,
+        "output_tokens": 7334,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 0.9505
+    }
   }
 ]
