@@ -41046,5 +41046,402 @@
       },
       "estimated_usd": 0.9505
     }
+  },
+  {
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T10:42:44.969771+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 65.3,
+      "raw_percentage": 66.8,
+      "blind_scores": [
+        66.6,
+        66.6,
+        66.9,
+        67.0,
+        68.9
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 0.97,
+        "min": 66.6,
+        "max": 68.9,
+        "se": 0.15
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 67.0,
+        "2": 66.6,
+        "3": 66.6,
+        "4": 66.9,
+        "5": 68.9
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "high",
+          "votes": {
+            "high": 5
+          }
+        },
+        "Alignment": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3 best matches the dry-understatement form ('SOME ISLANDS, WAITING ON A PHONE CALL', 'with real theatrical restraint') and lands one sharp closing line, while Candidate 2 reuses the recent 'every padlock' wording and leans on a generic powder keg, and Candidate 1 recycles the overused 'Bac",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 36.7,
+            "scores": [
+              33.0,
+              34.0,
+              38.0,
+              38.0,
+              38.0
+            ]
+          },
+          "Alignment": {
+            "value": 15.3,
+            "scores": [
+              14.0,
+              14.0,
+              16.0,
+              16.0,
+              17.0
+            ]
+          },
+          "Governance": {
+            "value": 27.0,
+            "scores": [
+              26.0,
+              27.0,
+              27.0,
+              27.0,
+              29.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 64.0,
+            "scores": [
+              64.0,
+              64.0,
+              64.0,
+              64.0,
+              66.0
+            ]
+          },
+          "Nuclear": {
+            "value": 20.7,
+            "scores": [
+              16.0,
+              19.0,
+              21.0,
+              22.0,
+              22.0
+            ]
+          },
+          "Biotech": {
+            "value": 7.7,
+            "scores": [
+              7.0,
+              7.0,
+              8.0,
+              8.0,
+              8.0
+            ]
+          },
+          "Cyber": {
+            "value": 31.0,
+            "scores": [
+              29.0,
+              31.0,
+              31.0,
+              31.0,
+              31.0
+            ]
+          },
+          "Climate": {
+            "value": 12.3,
+            "scores": [
+              11.0,
+              11.0,
+              13.0,
+              13.0,
+              14.0
+            ]
+          },
+          "Wild Card": {
+            "value": 18.0,
+            "scores": [
+              15.0,
+              16.0,
+              19.0,
+              19.0,
+              19.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 66.8,
+            "sd": 0.97,
+            "se": 0.15,
+            "scores": [
+              66.6,
+              66.6,
+              66.9,
+              67.0,
+              68.9
+            ]
+          },
+          "power": {
+            "value": 38.9,
+            "sd": 0.4,
+            "se": 0.07,
+            "scores": [
+              38.5,
+              38.8,
+              38.9,
+              39.0,
+              39.6
+            ]
+          },
+          "mean": {
+            "value": 25.7,
+            "sd": 0.7,
+            "se": 0.47,
+            "scores": [
+              24.9,
+              25.0,
+              26.0,
+              26.2,
+              26.4
+            ]
+          },
+          "max": {
+            "value": 64.0,
+            "sd": 0.89,
+            "se": 0.0,
+            "scores": [
+              64.0,
+              64.0,
+              64.0,
+              64.0,
+              66.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 66.8,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 66.8,
+        "se": 0.15,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 13.25,
+        "K": 0.653,
+        "shock_p": 0.089,
+        "innovation": 4.2,
+        "prev": 62.6,
+        "noise_sd": 4.5,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "Iran says troops positioned on strategic islands, along coast: 'We are awaiting the order'. Brig. Gen. Nozar Nemati says Iran's ground forces are stationed on islands near the Strait of Hormuz and awaiting orders to break the U.S. blockade.",
+      "category": "Geopolitics",
+      "blurb": "SOME ISLANDS, WAITING ON A PHONE CALL",
+      "summary": "Iran has parked ground troops on the Hormuz islands and announced, with real theatrical restraint, that they are simply awaiting the order, while CENTCOM blows up minelaying drones and a third tanker finds a mine the hard way. Meanwhile Pakistan is shipping soldiers to Saudi Arabia, Medvedev is pricing rope for Boris Johnson, and Anthropic has apparently done something to cryptography that needed an emergency MIT panel to explain. Happy Cyber Monday: everything must go, possibly including the Strait.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "Anthropic's cryptanalysis breakthrough has cryptographers holding panels, and Claude now has a dwarf planet candidate to its name."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "Nearly a billion dollars in smuggled Nvidia hardware and a CEO headed to Congress suggest the chip fence has gaps."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "Mines, sea drones, troops on standby in Hormuz, and Houthi strikes on Saudi energy make this a war that keeps finding new room to grow."
+        },
+        {
+          "name": "Alignment",
+          "signal": "low",
+          "detail": "People are joining support groups to quit chatbots, which is a strange kind of alignment problem, but a human-scale one."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "Los Angeles shook, Alaska briefly braced for a tsunami, and a $105 million crypto pool shrank to pocket change."
+        }
+      ],
+      "mood": [
+        "coiled",
+        "sardonic",
+        "brittle",
+        "uneasy"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-11-30.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide silhouette composition on the red-ochre shore of Hormuz Island in the Strait of Hormuz. A huge furnace-orange sun sinks into a blood-red dust haze and fills most of the frame. The sky is banded in crimson, vermilion and molten gold, and the glare pours up from the water. The shallow sea is a sheet of hot orange light, streaked with rainbow oil sheen and thin bruised-violet ripples. In the foreground the beach is rust-red sand strewn with glowing crimson pebbles, and every shadow is a rich violet or maroon, never black. On the left, a Portuguese sea fort with squat round bastions stands as a bold violet silhouette against the glow. On the right, a ridge of jagged brown-red rock carries a camouflage-netted truck-mounted missile launcher and a radio mast with a small Iranian flag, all cut out sharp against the sun. In the center, a fisherman in a wrapped headscarf and long shirt stands whole and still beside his young daughter in a headscarf, both seen from behind as silhouettes. His hand rests on her shoulder, and they stare at the glowing strait. Beside them a wooden lenj fishing boat sits beached and idle. Folded nets lie heaped on its deck, and empty fish crates are stacked on the sand, so the family's livelihood is plainly stopped. Heat shimmer warps the horizon, and the long silhouettes of the two figures stretch toward the viewer across the lit sand. The mood is menacing and hellish, with a boss-stage glow and nothing safe in the scene.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The fisherman and daughter are dark silhouettes, but their shapes read clearly against the sun. His hand on her shoulder connects to his arm.",
+          "The nets on the boat look like a heap of red-orange pebbles or coals rather than folded nets.",
+          "The missile launcher truck on the right ridge is a bit muddled, with the camo netting blending into the truck body. It still reads as a truck with angled launch tubes.",
+          "The Iranian flag is tiny and only roughly shows its stripes. It has no readable text.",
+          "Scattered glitchy rainbow pixels in the water read as the oil sheen the prompt asked for.",
+          "The crates on the right are stacked untidily, but they still look like crates.",
+          "The shadows of the two figures merge into one long dark streak toward the viewer, which is acceptable."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.595,
+          "lit_share": 0.595
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 34.7,
+      "driver": "Claude and I found a dwarf planet candidate. https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 364 # Comments: 145",
+      "category": "Discovery",
+      "blurb": "AMATEUR ASTRONOMER NABS A DISTANT WORLD",
+      "summary": "An amateur astronomer, working with an AI assistant, has turned up a candidate dwarf planet in the outer solar system, a find reported in Scientific American that shows how far curiosity and patience can reach. In the lab, University at Buffalo researchers unveiled an injectable gel that lubricates arthritic joints and delivers medicine for weeks. Engineers also found that tiny engineered vibrations under airplane wings can tame turbulence and could sharply cut fuel use.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "A single injection of a new hydrogel could ease osteoarthritis for weeks, and a six-month trial found that an anti-aging supplement improved blood vessel function, with some gains within an hour."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "bright",
+          "detail": "A hobbyist sky-watcher and an AI model worked together to flag a possible new dwarf planet, opening another door for citizen science."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "Record-breakers dos Santos and Russell were named World Athletes of the Year, and Neymar celebrated 500 career goals with a brace for Santos."
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "Margaret Atwood joined thousands of people rallying to protect Pelee Island, a vital resting stop for migratory birds."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "Thousand-year-old jade-green melon seeds from a medieval Chinese port are revealing how crops, trade and art grew up together."
+        }
+      ],
+      "mood": [
+        "wonder",
+        "curiosity",
+        "possibility",
+        "delight",
+        "momentum"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3 has the cleanest front-page triumph headline, with one punchy verb ('NABS') that avoids the sports-verb run of recent cards ('KICKS OFF', 'BIG SCORE', 'BENCHES', and NETS-style phrasing), and its tight, specific summary skips the generic 'reminder that discovery belongs to everyone' fill",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-11-30.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. NIGHT SCENE on a quiet small-town street, seen from across the road at eye level. Deep indigo shadows fill the sky and the doorways, and every bit of light is artificial. A single amber streetlamp pools warm light on damp pavement, and a soft green neon sign shaped like a ringed planet glows above the shopfront. The street is empty and has no people. The focus is the lit window of a little independent bookshop and science store. Inside the glass, a large printed poster of the solar system hangs against the back wall. A fan of hundreds of faint, thin orbit lines spreads out past Neptune, and exactly one glowing golden ellipse stands out from them. It threads through a row of tiny dots to a small, softly haloed world, and beside that world is a blank empty label tag. Below the poster, on the window ledge, are a brass orrery, a stack of astronomy books with their covers turned outward, and a green-shaded banker's lamp that throws amber light across them. A wire newspaper rack stands outside the door, with the front page visible. It shows a dense black-and-white star field with one circled speck and gray squiggle lines for headlines. Amber and soft green light reflects in long streaks on the wet street, and the rest of the frame falls into deep, clear shadow. The mood is hushed and curious, and the shop stays lit for anyone walking by who might look up.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The newspaper rack by the door looks more like a solid A-frame sandwich board than a wire rack. Its front page has tiny gray squiggles with a small circled speck, which reads as a stand-in for writing and is not legible gibberish.",
+          "The solar system poster's orbit lines and dots are very faint and busy, so the single glowing golden ellipse and the small haloed world are hard to pick out at phone size.",
+          "A globe sits in the shop door's glass among the bookshelves. It looks a bit odd, but it can be read as a globe seen through the door.",
+          "The brass orrery at the left of the window ledge is a muddy cluster of shapes, and the planets on the left edge of the poster look like they are floating in front of it.",
+          "The row of books on the ledge has indistinct covers with no readable text, and that is fine.",
+          "The wet street reflections are blocky and streaky, but that fits the pixel style."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.063,
+          "lit_share": 0.063
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 132880,
+        "output_tokens": 17392,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 6,
+        "input_tokens": 17074,
+        "output_tokens": 8687,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.0004
+    }
   }
 ]
