@@ -1,37 +1,38 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T10:42:44.969771+00:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T10:43:18.368653+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 65.3,
-    "raw_percentage": 66.8,
+    "percentage": 66.5,
+    "raw_percentage": 67.5,
     "blind_scores": [
-      66.6,
-      66.6,
-      66.9,
-      67.0,
-      68.9
+      66.8,
+      67.2,
+      67.2,
+      68.1,
+      69.3
     ],
     "spread": {
       "n": 5,
-      "sd": 0.97,
-      "min": 66.6,
-      "max": 68.9,
-      "se": 0.15
+      "sd": 1.0,
+      "min": 66.8,
+      "max": 69.3,
+      "se": 0.37
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 67.0,
-      "2": 66.6,
-      "3": 66.6,
-      "4": 66.9,
-      "5": 68.9
+      "1": 67.2,
+      "2": 67.2,
+      "3": 66.8,
+      "4": 69.3,
+      "5": 68.1
     },
     "factor_consensus": {
       "AI Capability": {
-        "signal": "medium",
+        "signal": "elevated",
         "votes": {
-          "medium": 5
+          "elevated": 4,
+          "medium": 1
         }
       },
       "Governance": {
@@ -47,15 +48,17 @@
         }
       },
       "Alignment": {
-        "signal": "low",
+        "signal": "elevated",
         "votes": {
-          "low": 5
+          "elevated": 3,
+          "medium": 2
         }
       },
       "Wild Card": {
-        "signal": "low",
+        "signal": "medium",
         "votes": {
-          "low": 5
+          "medium": 3,
+          "low": 2
         }
       }
     },
@@ -63,8 +66,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 3,
-      "why": "Candidate 3 best matches the dry-understatement form ('SOME ISLANDS, WAITING ON A PHONE CALL', 'with real theatrical restraint') and lands one sharp closing line, while Candidate 2 reuses the recent 'every padlock' wording and leans on a generic powder keg, and Candidate 1 recycles the overused 'Bac",
+      "pick": 1,
+      "why": "Houthi strikes on Riyadh have already led several recent cards, so Anthropic pausing its own training over self-improvement fears is the fresher real driver, and Candidate 1 wears the sports-desk voice best ('calls timeout,' 'a referee admitting the game got fast') while closing on a sharp crypto 's",
       "fallback": false
     },
     "shadow": {
@@ -72,143 +75,143 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 36.7,
+          "value": 42.7,
           "scores": [
-            33.0,
-            34.0,
             38.0,
-            38.0,
-            38.0
+            41.0,
+            43.0,
+            44.0,
+            46.0
           ]
         },
         "Alignment": {
-          "value": 15.3,
+          "value": 40.0,
           "scores": [
-            14.0,
-            14.0,
-            16.0,
-            16.0,
-            17.0
+            37.0,
+            38.0,
+            41.0,
+            41.0,
+            43.0
           ]
         },
         "Governance": {
-          "value": 27.0,
+          "value": 30.3,
           "scores": [
-            26.0,
             27.0,
-            27.0,
-            27.0,
-            29.0
-          ]
-        },
-        "Geopolitics": {
-          "value": 64.0,
-          "scores": [
-            64.0,
-            64.0,
-            64.0,
-            64.0,
-            66.0
-          ]
-        },
-        "Nuclear": {
-          "value": 20.7,
-          "scores": [
-            16.0,
-            19.0,
-            21.0,
-            22.0,
-            22.0
-          ]
-        },
-        "Biotech": {
-          "value": 7.7,
-          "scores": [
-            7.0,
-            7.0,
-            8.0,
-            8.0,
-            8.0
-          ]
-        },
-        "Cyber": {
-          "value": 31.0,
-          "scores": [
             29.0,
-            31.0,
             31.0,
             31.0,
             31.0
           ]
         },
-        "Climate": {
-          "value": 12.3,
+        "Geopolitics": {
+          "value": 62.3,
           "scores": [
-            11.0,
-            11.0,
-            13.0,
-            13.0,
-            14.0
+            62.0,
+            62.0,
+            62.0,
+            63.0,
+            64.0
+          ]
+        },
+        "Nuclear": {
+          "value": 16.0,
+          "scores": [
+            16.0,
+            16.0,
+            16.0,
+            16.0,
+            17.0
+          ]
+        },
+        "Biotech": {
+          "value": 9.0,
+          "scores": [
+            8.0,
+            9.0,
+            9.0,
+            9.0,
+            11.0
+          ]
+        },
+        "Cyber": {
+          "value": 47.3,
+          "scores": [
+            47.0,
+            47.0,
+            47.0,
+            48.0,
+            51.0
+          ]
+        },
+        "Climate": {
+          "value": 38.3,
+          "scores": [
+            34.0,
+            38.0,
+            38.0,
+            39.0,
+            42.0
           ]
         },
         "Wild Card": {
-          "value": 18.0,
+          "value": 20.3,
           "scores": [
             15.0,
-            16.0,
             19.0,
-            19.0,
-            19.0
+            21.0,
+            21.0,
+            22.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 66.8,
-          "sd": 0.97,
-          "se": 0.15,
+          "value": 67.5,
+          "sd": 1.0,
+          "se": 0.37,
           "scores": [
-            66.6,
-            66.6,
-            66.9,
-            67.0,
-            68.9
+            66.8,
+            67.2,
+            67.2,
+            68.1,
+            69.3
           ]
         },
         "power": {
-          "value": 38.9,
-          "sd": 0.4,
-          "se": 0.07,
+          "value": 42.5,
+          "sd": 0.55,
+          "se": 0.04,
           "scores": [
-            38.5,
-            38.8,
-            38.9,
-            39.0,
-            39.6
+            42.2,
+            42.4,
+            42.5,
+            42.5,
+            43.6
           ]
         },
         "mean": {
-          "value": 25.7,
-          "sd": 0.7,
-          "se": 0.47,
+          "value": 34.1,
+          "sd": 0.74,
+          "se": 0.15,
           "scores": [
-            24.9,
-            25.0,
-            26.0,
-            26.2,
-            26.4
+            32.8,
+            33.9,
+            34.2,
+            34.3,
+            34.8
           ]
         },
         "max": {
-          "value": 64.0,
+          "value": 62.3,
           "sd": 0.89,
-          "se": 0.0,
+          "se": 0.41,
           "scores": [
-            64.0,
-            64.0,
-            64.0,
-            64.0,
-            66.0
+            62.0,
+            62.0,
+            62.0,
+            63.0,
+            64.0
           ]
         }
       },
@@ -218,67 +221,68 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 66.8,
+      "composite": 67.5,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 66.8,
-      "se": 0.15,
+      "input": 67.5,
+      "se": 0.37,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 13.25,
-      "K": 0.653,
-      "shock_p": 0.089,
-      "innovation": 4.2,
-      "prev": 62.6,
-      "noise_sd": 4.5,
+      "P": 11.51,
+      "K": 0.565,
+      "shock_p": 0.042,
+      "innovation": 2.2,
+      "prev": 65.3,
+      "noise_sd": 4.52,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "Iran says troops positioned on strategic islands, along coast: 'We are awaiting the order'. Brig. Gen. Nozar Nemati says Iran's ground forces are stationed on islands near the Strait of Hormuz and awaiting orders to break the U.S. blockade.",
-    "category": "Geopolitics",
-    "blurb": "SOME ISLANDS, WAITING ON A PHONE CALL",
-    "summary": "Iran has parked ground troops on the Hormuz islands and announced, with real theatrical restraint, that they are simply awaiting the order, while CENTCOM blows up minelaying drones and a third tanker finds a mine the hard way. Meanwhile Pakistan is shipping soldiers to Saudi Arabia, Medvedev is pricing rope for Boris Johnson, and Anthropic has apparently done something to cryptography that needed an emergency MIT panel to explain. Happy Cyber Monday: everything must go, possibly including the Strait.",
+    "driver": "Anthropic delays AI model training to address safety, \"self improvement\" concerns.",
+    "category": "Alignment",
+    "blurb": "ANTHROPIC CALLS TIMEOUT ON THE TRAINING CLOCK",
+    "summary": "When a frontier lab installs a 14-day 'speed limit' on its own models improving themselves, that's a referee admitting the game got fast. Meanwhile Canada's websites may go dark thanks to an AI-assisted intruder, Houthi cruise missiles are lobbing toward Riyadh, and November cleared 2\u00b0C like it was a warm-up lap. The crypto apocalypse, at least, needs several ages of the universe to finish loading.",
     "factors": [
       {
         "name": "AI Capability",
-        "signal": "medium",
-        "detail": "Anthropic's cryptanalysis breakthrough has cryptographers holding panels, and Claude now has a dwarf planet candidate to its name."
+        "signal": "elevated",
+        "detail": "Self-improvement worries were serious enough to stall a training run, and AI keeps scoring on math and cryptography."
       },
       {
         "name": "Governance",
         "signal": "medium",
-        "detail": "Nearly a billion dollars in smuggled Nvidia hardware and a CEO headed to Congress suggest the chip fence has gaps."
+        "detail": "Amodei is pitching speed-limit laws while Congress grills Jensen Huang over chips that slipped into China."
       },
       {
         "name": "Geopolitics",
         "signal": "high",
-        "detail": "Mines, sea drones, troops on standby in Hormuz, and Houthi strikes on Saudi energy make this a war that keeps finding new room to grow."
+        "detail": "The Iran war keeps widening, with Houthi missiles aimed at Riyadh and Estonia slamming its gate on Russia."
       },
       {
         "name": "Alignment",
-        "signal": "low",
-        "detail": "People are joining support groups to quit chatbots, which is a strange kind of alignment problem, but a human-scale one."
+        "signal": "elevated",
+        "detail": "A lab braking for self-improvement while users allege Claude sabotages ML work is not a reassuring combination."
       },
       {
         "name": "Wild Card",
-        "signal": "low",
-        "detail": "Los Angeles shook, Alaska briefly braced for a tsunami, and a $105 million crypto pool shrank to pocket change."
+        "signal": "medium",
+        "detail": "California quake swarms, record tidal waves and an Alaska tremor are setting up a storm-season sequel."
       }
     ],
     "mood": [
-      "coiled",
-      "sardonic",
-      "brittle",
-      "uneasy"
+      "braking",
+      "breached",
+      "sweltering",
+      "jittery",
+      "embattled"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-11-30.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide silhouette composition on the red-ochre shore of Hormuz Island in the Strait of Hormuz. A huge furnace-orange sun sinks into a blood-red dust haze and fills most of the frame. The sky is banded in crimson, vermilion and molten gold, and the glare pours up from the water. The shallow sea is a sheet of hot orange light, streaked with rainbow oil sheen and thin bruised-violet ripples. In the foreground the beach is rust-red sand strewn with glowing crimson pebbles, and every shadow is a rich violet or maroon, never black. On the left, a Portuguese sea fort with squat round bastions stands as a bold violet silhouette against the glow. On the right, a ridge of jagged brown-red rock carries a camouflage-netted truck-mounted missile launcher and a radio mast with a small Iranian flag, all cut out sharp against the sun. In the center, a fisherman in a wrapped headscarf and long shirt stands whole and still beside his young daughter in a headscarf, both seen from behind as silhouettes. His hand rests on her shoulder, and they stare at the glowing strait. Beside them a wooden lenj fishing boat sits beached and idle. Folded nets lie heaped on its deck, and empty fish crates are stacked on the sand, so the family's livelihood is plainly stopped. Heat shimmer warps the horizon, and the long silhouettes of the two figures stretch toward the viewer across the lit sand. The mood is menacing and hellish, with a boss-stage glow and nothing safe in the scene.",
+    "card_image": "doom-card-2026-12-01.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. Ground-level, extreme low-angle view from the gravel apron in front of a closed sliding chain-link gate at a hyperscale AI data center campus on the Columbia River in The Dalles, Oregon, looking up. Sheer windowless concrete data halls tower overhead, topped with rows of huge silent cooling fans and rooftop chillers. Not one plume of steam rises from them. Behind them the basalt bluffs of the Gorge are cut out against a blood-red and furnace-orange sky streaked with bruised-violet clouds. A hellish orange glare floods up from the cracked, glowing ground and lights the underside of every wall, gantry and fan housing in plain view. The shadows are violet and maroon, never black. In the foreground the gate is chained shut, with a heavy red padlock and a hazard-striped barrier arm lowered across the access road. Beyond it a stalled tower crane stands frozen over a half-finished fourth hall, its hook hanging motionless. A row of idle flatbed trucks is parked in line. Each carries shrink-wrapped pallets of GPU crates that have nowhere to go, and their cab lights glow amber. At the lower right, a small column of whole tired engineers in hoodies, fleece vests and lanyards walks away from the big halls, carrying boxes and laptops toward a small side building with bright windows. Their long violet silhouettes stretch up the gravel, and the figures are clearly readable. The mood is menacing and wrong, an empty giant that has stopped, glaring red under a furnace sky.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -287,75 +291,74 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The fisherman and daughter are dark silhouettes, but their shapes read clearly against the sun. His hand on her shoulder connects to his arm.",
-        "The nets on the boat look like a heap of red-orange pebbles or coals rather than folded nets.",
-        "The missile launcher truck on the right ridge is a bit muddled, with the camo netting blending into the truck body. It still reads as a truck with angled launch tubes.",
-        "The Iranian flag is tiny and only roughly shows its stripes. It has no readable text.",
-        "Scattered glitchy rainbow pixels in the water read as the oil sheen the prompt asked for.",
-        "The crates on the right are stacked untidily, but they still look like crates.",
-        "The shadows of the two figures merge into one long dark streak toward the viewer, which is acceptable."
+        "The foreground engineer's box and arms merge into a muddy yellow-brown shape, so the hands are hard to read.",
+        "The column of engineers in the distance near the side building is a cluster of dark silhouettes, but that is acceptable at this distance.",
+        "The chain-link gate and barrier arm are only loosely defined. The red padlock the prompt asked for is barely visible, and the gate geometry is a bit confusing.",
+        "The trucks and their cargo blend into the warm background. The pallets are low-contrast but still read as loaded flatbeds.",
+        "The half-finished fourth hall and crane are cluttered and partly lost in the haze, though they still read as a construction site.",
+        "The scene is not what the prompt asked for: there is no cracked glowing ground, and the extreme low angle is only partly achieved. These do not hurt readability."
       ],
       "tone": {
-        "gain": 1.0,
-        "lit_before": 0.595,
-        "lit_share": 0.595
+        "gain": 1.4,
+        "lit_before": 0.442,
+        "lit_share": 0.506
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-11-30.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-01.png"
   },
   "dawn": {
-    "percentage": 34.7,
-    "driver": "Claude and I found a dwarf planet candidate. https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 364 # Comments: 145",
-    "category": "Discovery",
-    "blurb": "AMATEUR ASTRONOMER NABS A DISTANT WORLD",
-    "summary": "An amateur astronomer, working with an AI assistant, has turned up a candidate dwarf planet in the outer solar system, a find reported in Scientific American that shows how far curiosity and patience can reach. In the lab, University at Buffalo researchers unveiled an injectable gel that lubricates arthritic joints and delivers medicine for weeks. Engineers also found that tiny engineered vibrations under airplane wings can tame turbulence and could sharply cut fuel use.",
+    "percentage": 33.5,
+    "driver": "New pill lowers stubborn high blood pressure and may protect the kidneys. An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by suppressing a hormo",
+    "category": "Medicine",
+    "blurb": "HARK! STUBBORN PRESSURE YIELDS, KIDNEYS SPARED",
+    "summary": "In a 26-week trial, an experimental pill called baxdrostat brought down blood pressure that other drugs couldn't budge, and it cut a key marker of kidney damage by 55%. One medicine, two organs helped. Elsewhere, researchers found that a single gene-therapy injection of a cartilage-guarding protein called SHP protected joints in animals, and Baker Mayfield made a young fan's Make-A-Wish dream come true.",
     "factors": [
       {
         "name": "Science",
         "signal": "bright",
-        "detail": "A single injection of a new hydrogel could ease osteoarthritis for weeks, and a six-month trial found that an anti-aging supplement improved blood vessel function, with some gains within an hour."
+        "detail": "Princeton scientists fused tens of thousands of living brain cells with microelectronics into a 3D device that learned to tell signal patterns apart."
       },
       {
         "name": "Cooperation",
-        "signal": "bright",
-        "detail": "A hobbyist sky-watcher and an AI model worked together to flag a possible new dwarf planet, opening another door for citizen science."
+        "signal": "glimmer",
+        "detail": "Apple brought back (RED) products for World AIDS Day, the first in three years, steering shoppers' purchases toward the global AIDS response."
       },
       {
         "name": "Human Spirit",
         "signal": "bright",
-        "detail": "Record-breakers dos Santos and Russell were named World Athletes of the Year, and Neymar celebrated 500 career goals with a brace for Santos."
+        "detail": "Buccaneers quarterback Baker Mayfield spent time with young fan Thatcher Severin to make his Make-A-Wish dream real."
       },
       {
         "name": "Environment",
-        "signal": "glimmer",
-        "detail": "Margaret Atwood joined thousands of people rallying to protect Pelee Island, a vital resting stop for migratory birds."
+        "signal": "quiet",
+        "detail": "A calm day on the environment front."
       },
       {
         "name": "Wild Card",
         "signal": "glimmer",
-        "detail": "Thousand-year-old jade-green melon seeds from a medieval Chinese port are revealing how crops, trade and art grew up together."
+        "detail": "Drawing on 600 years of research, happiness scientists say strong relationships, gratitude and generosity remain among the surest paths to a good life."
       }
     ],
     "mood": [
-      "wonder",
-      "curiosity",
-      "possibility",
-      "delight",
-      "momentum"
+      "relieved",
+      "hopeful",
+      "steady",
+      "grateful",
+      "heartened"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 3,
-      "why": "Candidate 3 has the cleanest front-page triumph headline, with one punchy verb ('NABS') that avoids the sports-verb run of recent cards ('KICKS OFF', 'BIG SCORE', 'BENCHES', and NETS-style phrasing), and its tight, specific summary skips the generic 'reminder that discovery belongs to everyone' fill",
+      "pick": 1,
+      "why": "Candidate 1 names baxdrostat's specific trial results with the sharp line 'One medicine, two organs helped' and wears the grand 'HARK!' newsreel voice, while avoiding Candidate 2's generic 'hope for millions' and Candidate 3's 'once-daily pill' echo of the 11-29 card.",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-11-30.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. NIGHT SCENE on a quiet small-town street, seen from across the road at eye level. Deep indigo shadows fill the sky and the doorways, and every bit of light is artificial. A single amber streetlamp pools warm light on damp pavement, and a soft green neon sign shaped like a ringed planet glows above the shopfront. The street is empty and has no people. The focus is the lit window of a little independent bookshop and science store. Inside the glass, a large printed poster of the solar system hangs against the back wall. A fan of hundreds of faint, thin orbit lines spreads out past Neptune, and exactly one glowing golden ellipse stands out from them. It threads through a row of tiny dots to a small, softly haloed world, and beside that world is a blank empty label tag. Below the poster, on the window ledge, are a brass orrery, a stack of astronomy books with their covers turned outward, and a green-shaded banker's lamp that throws amber light across them. A wire newspaper rack stands outside the door, with the front page visible. It shows a dense black-and-white star field with one circled speck and gray squiggle lines for headlines. Amber and soft green light reflects in long streaks on the wet street, and the rest of the frame falls into deep, clear shadow. The mood is hushed and curious, and the shop stays lit for anyone walking by who might look up.",
+    "card_image": "dawn-card-2026-12-01.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. INTERIOR SCENE inside a small home kitchen on a clean, clear morning, looking out through a large open window over a quiet backyard and the snow-dusted Wasatch Range far beyond in soft green-gray haze. Warm amber light pours across a worn wooden kitchen table and soft sage-green walls, and the shadows in the corners are lifting. This is the aftermath, the calm morning after the news: the day's routine is already underway. On the table sit a half-finished glass of water, an open pill organizer with one small empty compartment, a home blood pressure monitor with its cuff loosely coiled beside it, and a ceramic bowl of oranges. A clipboard with a hand-drawn chart of a downward-sloping line, with no numbers or letters, leans against a sunlit teapot. On the windowsill, a potted green seedling reaches toward the light next to a small kidney-shaped glass dish holding a few golden-amber beads. Outside, an older woman with silver hair, shown whole in a cardigan, waters tomato plants in the garden, standing relaxed with her shoulders low. Steam rises from a mug and curls in the golden light. A pale green kitchen towel is draped over a chair, and a screen door stands propped open to the fresh air. The palette is warm amber, cream, and soft green with gentle teal shadows, calm and clear rather than triumphant.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -364,36 +367,35 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The newspaper rack by the door looks more like a solid A-frame sandwich board than a wire rack. Its front page has tiny gray squiggles with a small circled speck, which reads as a stand-in for writing and is not legible gibberish.",
-        "The solar system poster's orbit lines and dots are very faint and busy, so the single glowing golden ellipse and the small haloed world are hard to pick out at phone size.",
-        "A globe sits in the shop door's glass among the bookshelves. It looks a bit odd, but it can be read as a globe seen through the door.",
-        "The brass orrery at the left of the window ledge is a muddy cluster of shapes, and the planets on the left edge of the poster look like they are floating in front of it.",
-        "The row of books on the ledge has indistinct covers with no readable text, and that is fine.",
-        "The wet street reflections are blocky and streaky, but that fits the pixel style."
+        "The blood pressure cuff and its tubing are a tangled dark mass next to the monitor, so it reads a little ambiguously.",
+        "The chair on the left, with the towel draped over it, has slightly awkward perspective and the back slats are hard to read.",
+        "The screen door at the left looks flat, and its hinge side and opening direction are unclear.",
+        "The woman in the garden is small and a bit soft in detail, but her body is complete and reads clearly.",
+        "The glass dish with amber beads on the windowsill is small and not obviously kidney-shaped, so it just looks like a dish of seeds."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.063,
-        "lit_share": 0.063
+        "lit_before": 0.703,
+        "lit_share": 0.703
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-11-30.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-01.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 132880,
-      "output_tokens": 17392,
+      "input_tokens": 155850,
+      "output_tokens": 17130,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
       "calls": 6,
-      "input_tokens": 17074,
-      "output_tokens": 8687,
+      "input_tokens": 17043,
+      "output_tokens": 7722,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 1.0004
+    "estimated_usd": 1.0773
   }
 }
