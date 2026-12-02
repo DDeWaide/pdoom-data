@@ -41842,5 +41842,403 @@
       },
       "estimated_usd": 1.0773
     }
+  },
+  {
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T07:45:07.168025+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 65.2,
+      "raw_percentage": 63.1,
+      "blind_scores": [
+        62.1,
+        62.2,
+        62.2,
+        65.0,
+        65.3
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 1.64,
+        "min": 62.1,
+        "max": 65.3,
+        "se": 1.14
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 62.2,
+        "2": 62.1,
+        "3": 65.0,
+        "4": 65.3,
+        "5": 62.2
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 3,
+            "medium": 2
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 3,
+            "high": 2
+          }
+        },
+        "Alignment": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "medium",
+          "votes": {
+            "medium": 3,
+            "low": 2
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3 has the plainest wire-service headline, with a possessive noun and no adjectives, and its flat 'passed it' sidesteps the 'walked through' phrasing that Candidates 1 and 2 share with the 11-25 card, while the RSA 'hadn't, quite' line and the Huang jab still land.",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 41.3,
+            "scores": [
+              38.0,
+              38.0,
+              42.0,
+              44.0,
+              46.0
+            ]
+          },
+          "Alignment": {
+            "value": 15.0,
+            "scores": [
+              13.0,
+              14.0,
+              14.0,
+              17.0,
+              19.0
+            ]
+          },
+          "Governance": {
+            "value": 27.0,
+            "scores": [
+              27.0,
+              27.0,
+              27.0,
+              27.0,
+              27.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 59.0,
+            "scores": [
+              58.0,
+              58.0,
+              58.0,
+              61.0,
+              61.0
+            ]
+          },
+          "Nuclear": {
+            "value": 16.3,
+            "scores": [
+              14.0,
+              16.0,
+              16.0,
+              17.0,
+              17.0
+            ]
+          },
+          "Biotech": {
+            "value": 20.3,
+            "scores": [
+              17.0,
+              19.0,
+              21.0,
+              21.0,
+              21.0
+            ]
+          },
+          "Cyber": {
+            "value": 36.0,
+            "scores": [
+              33.0,
+              34.0,
+              36.0,
+              38.0,
+              39.0
+            ]
+          },
+          "Climate": {
+            "value": 37.7,
+            "scores": [
+              34.0,
+              34.0,
+              38.0,
+              41.0,
+              43.0
+            ]
+          },
+          "Wild Card": {
+            "value": 21.0,
+            "scores": [
+              13.0,
+              19.0,
+              22.0,
+              22.0,
+              23.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 63.1,
+            "sd": 1.64,
+            "se": 1.14,
+            "scores": [
+              62.1,
+              62.2,
+              62.2,
+              65.0,
+              65.3
+            ]
+          },
+          "power": {
+            "value": 38.4,
+            "sd": 1.05,
+            "se": 0.15,
+            "scores": [
+              38.1,
+              38.2,
+              38.3,
+              38.6,
+              40.6
+            ]
+          },
+          "mean": {
+            "value": 30.2,
+            "sd": 0.46,
+            "se": 0.15,
+            "scores": [
+              29.8,
+              30.0,
+              30.3,
+              30.4,
+              31.0
+            ]
+          },
+          "max": {
+            "value": 59.0,
+            "sd": 1.64,
+            "se": 1.22,
+            "scores": [
+              58.0,
+              58.0,
+              58.0,
+              61.0,
+              61.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 63.1,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 63.1,
+        "se": 1.14,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 8.43,
+        "K": 0.391,
+        "shock_p": 0.005,
+        "innovation": -3.4,
+        "prev": 66.5,
+        "noise_sd": 4.64,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "OpenAI models beat UK watchdog\u2019s toughest-ever cybersecurity test. AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
+      "category": "AI Capability",
+      "blurb": "OPENAI MODELS BEAT BRITAIN'S HACKING EXAM",
+      "summary": "Britain's AI watchdog built its hardest cybersecurity exam yet, and OpenAI's Astra models passed it. That landed in the same week the internet spent days convinced Anthropic had broken RSA. It hadn't, quite, which counts as good news now. Meanwhile Iran threatens Gulf oil, the planet logged its first full week above 2\u00b0C, and Washington spent 12 hours asking Jensen Huang who exactly he'd been chatting with.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "GPT-6.2 Astra defeated best-practice cyber defenses in the UK AI Security Institute's toughest test, and Amazon released an open-weight model it calls its most capable yet."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "Congress grilled Nvidia's CEO over a Chinese spy scandal and export controls, while the FDA got an acting chief who shares Kennedy's anti-vaccine views."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "Iran threatens Gulf oil exports under a US blockade, and Trump says he isn't looking for a deal."
+        },
+        {
+          "name": "Alignment",
+          "signal": "low",
+          "detail": "No new alarms today, just enterprises admitting they can't trace what their AI agents accessed."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "medium",
+          "detail": "The Pentagon says China tested a space-based weapon, and Europe's Christmas markets come with terror advisories."
+        }
+      ],
+      "mood": [
+        "uneasy",
+        "overheated",
+        "blockaded",
+        "probing",
+        "sardonic"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-02.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide aerial view looking down at a 45-degree angle over a vast cracked red-ochre plateau. A colossal circular fortress of five concentric stone walls fills the landscape, built in bruised-violet and maroon masonry with no gate in any ring. Furnace-orange light pours up from glowing lava fissures in the ground and floods every wall face from below. Overhead, the sky is a blood-red glare with orange cloud bands and a few pale star-points. The walls are sharply outlined in bright orange rim light, so nothing sits in black. A single thin seam of molten orange light snakes straight through all five walls, where no door was ever drawn, and runs to the central citadel. The citadel's roof is a giant iron padlock the size of a tower, its shackle sprung open and lifted, glowing white-hot at the keyhole. This is the metaphor of a lock that did not hold. Near the outer ring lies a huge bronze sun-disc statue, toppled and cold, its rays snapped and its face dull ochre, a fallen \"Sol\". Beside it, a few star-shaped glowing stones are scattered along the breach path. On the outer rampart stand a few tiny, whole, violet-cloaked builders, a small cluster of figures with a rolled blueprint. They stare helplessly at the glowing seam that cuts through their work. Drifting embers and orange haze rise across the whole plateau. The mood is malevolent and hellish, a quiet and total failure of defenses, drawn in crisp, readable shapes at phone size.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The violet-cloaked builders at lower right are tiny, dark blobs, so the cluster and the blueprint read poorly, but they are plainly small figures on the wall.",
+          "The sun-disc statue's face is clear but looks more like a sleeping golden sun than a dull, toppled, cold one. It is still readable.",
+          "The padlock on the citadel is flat and slightly odd in perspective, and the shackle floats above it. The lock is still recognizable.",
+          "The glowing seam widens into a path in the foreground rather than staying a thin crack, and it passes through gaps in the walls. This reads as a breach, not an error.",
+          "Some wall segments have jumbled brick texture and uneven outlines from the pixelation, and the right-hand wall at lower right is a separate fragment. These are not distracting."
+        ],
+        "tone": {
+          "gain": 1.09,
+          "lit_before": 0.491,
+          "lit_share": 0.508
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 34.8,
+      "driver": "A star exploded nearly 850 years ago but somehow survived. Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system\u2019s planetary r",
+      "category": "Discovery",
+      "blurb": "THE STAR THAT LIVED, STRUNG WITH PEARLS",
+      "summary": "Astronomers have captured their sharpest view yet of what a star left behind after the new light that sky-watchers recorded in 1181: a star that somehow survived its own explosion, wreathed in firework streaks made of gas knots strung like pearls, each wider than our planetary system. Back on Earth, researchers found that Viagra may keep cancer from spreading by starving roaming tumor cells of cholesterol, with hints that pairing it with statins boosts survival. And on the court, Luka Doncic asked the NBA not to ban a fan who'd crossed a line, choosing grace over grievance.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "Scientists discovered Viagra may stop cancer from spreading by cutting off cells' access to cholesterol, and medical records link pairing it with statins to better survival."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "glimmer",
+          "detail": "Baghdad and Erbil reached agreement on three of four longstanding issues, with a joint committee set up to carry the work forward."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "Luka Doncic personally asked the NBA and the Spurs to spare a fan from a ban, a quiet act of forgiveness."
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "Researchers showed cement can be made in seconds with a giant microwave, a method that can also recycle ground-up concrete."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "Inspired by a forgotten old idea, scientists made a plant-reinforced super ice ten times stronger than ordinary ice that rivals concrete."
+        }
+      ],
+      "mood": [
+        "awe",
+        "wonder",
+        "grace",
+        "curiosity",
+        "renewal"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1's headline 'THE STAR THAT LIVED, STRUNG WITH PEARLS' wears the quiet nature-documentary awe without reusing the recent 'X years on/after' time-span opening, and its summary avoids the stale 'Closer to home' transition used by both rivals while keeping the scale claim accurate ('wider tha",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-02.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WEATHER-DOMINATED scene: thick morning fog rolls across a quiet green hillside meadow, with a small backyard-style observatory shed on a grassy rise at the edge of a village. Soft layers of mist fill the whole frame. A warm amber sun glows low behind the haze and turns the fog honey-gold near the horizon and pale sage green in the lower fields. The air is clean and bright, and the shadows are lifting. The shed's roll-off roof is slid open and beaded with dew. Under it stands a modest white amateur telescope on a tripod, tilted toward the fading last stars in the brightening, hazy sky. A single whole figure in a knit hat and jacket stands beside the telescope with a steaming mug, in soft silhouette with a rim of amber light, looking up. On a small wooden table just inside the shed, a glowing laptop shows a tiny red dandelion-shaped burst of beaded filaments around a bright dot, the only red in the scene. A dew-covered spiderweb on the fence post in the foreground catches the amber light like a string of pearls. Faint green hills and a church steeple fade into the fog behind. The mood is quiet triumph and clarity arriving through the haze.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The telescope sits under a solid, closed-looking roof, so it can't see the sky. The prompt asked for an open roll-off roof, and the shed's two roof planes look slightly mismatched.",
+          "The figure is seen from behind, mostly in shadow, and stands tight against the shed's front post. The mug is small and easy to miss.",
+          "The telescope tube is chunky and its eyepiece end is ambiguous, but it still reads as a telescope.",
+          "The laptop screen's red burst is tiny and abstract. It reads as a red blob rather than a dandelion shape.",
+          "The spiderweb on the fence is faint and merges a little with the grass behind it."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.616,
+          "lit_share": 0.616
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 143643,
+        "output_tokens": 18393,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 7,
+        "input_tokens": 18114,
+        "output_tokens": 9381,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.0725
+    }
   }
 ]

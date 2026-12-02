@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:43:18.368653+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:45:07.168025+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 66.5,
-    "raw_percentage": 67.5,
+    "percentage": 65.2,
+    "raw_percentage": 63.1,
     "blind_scores": [
-      66.8,
-      67.2,
-      67.2,
-      68.1,
-      69.3
+      62.1,
+      62.2,
+      62.2,
+      65.0,
+      65.3
     ],
     "spread": {
       "n": 5,
-      "sd": 1.0,
-      "min": 66.8,
-      "max": 69.3,
-      "se": 0.37
+      "sd": 1.64,
+      "min": 62.1,
+      "max": 65.3,
+      "se": 1.14
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 67.2,
-      "2": 67.2,
-      "3": 66.8,
-      "4": 69.3,
-      "5": 68.1
+      "1": 62.2,
+      "2": 62.1,
+      "3": 65.0,
+      "4": 65.3,
+      "5": 62.2
     },
     "factor_consensus": {
       "AI Capability": {
         "signal": "elevated",
         "votes": {
-          "elevated": 4,
-          "medium": 1
+          "elevated": 3,
+          "medium": 2
         }
       },
       "Governance": {
@@ -42,16 +42,16 @@
         }
       },
       "Geopolitics": {
-        "signal": "high",
-        "votes": {
-          "high": 5
-        }
-      },
-      "Alignment": {
         "signal": "elevated",
         "votes": {
           "elevated": 3,
-          "medium": 2
+          "high": 2
+        }
+      },
+      "Alignment": {
+        "signal": "low",
+        "votes": {
+          "low": 5
         }
       },
       "Wild Card": {
@@ -66,8 +66,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 1,
-      "why": "Houthi strikes on Riyadh have already led several recent cards, so Anthropic pausing its own training over self-improvement fears is the fresher real driver, and Candidate 1 wears the sports-desk voice best ('calls timeout,' 'a referee admitting the game got fast') while closing on a sharp crypto 's",
+      "pick": 3,
+      "why": "Candidate 3 has the plainest wire-service headline, with a possessive noun and no adjectives, and its flat 'passed it' sidesteps the 'walked through' phrasing that Candidates 1 and 2 share with the 11-25 card, while the RSA 'hadn't, quite' line and the Huang jab still land.",
       "fallback": false
     },
     "shadow": {
@@ -75,143 +75,143 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 42.7,
+          "value": 41.3,
           "scores": [
             38.0,
-            41.0,
-            43.0,
+            38.0,
+            42.0,
             44.0,
             46.0
           ]
         },
         "Alignment": {
-          "value": 40.0,
+          "value": 15.0,
           "scores": [
-            37.0,
-            38.0,
-            41.0,
-            41.0,
-            43.0
+            13.0,
+            14.0,
+            14.0,
+            17.0,
+            19.0
           ]
         },
         "Governance": {
-          "value": 30.3,
+          "value": 27.0,
           "scores": [
             27.0,
-            29.0,
-            31.0,
-            31.0,
-            31.0
+            27.0,
+            27.0,
+            27.0,
+            27.0
           ]
         },
         "Geopolitics": {
-          "value": 62.3,
+          "value": 59.0,
           "scores": [
-            62.0,
-            62.0,
-            62.0,
-            63.0,
-            64.0
+            58.0,
+            58.0,
+            58.0,
+            61.0,
+            61.0
           ]
         },
         "Nuclear": {
-          "value": 16.0,
+          "value": 16.3,
           "scores": [
+            14.0,
             16.0,
             16.0,
-            16.0,
-            16.0,
+            17.0,
             17.0
           ]
         },
         "Biotech": {
-          "value": 9.0,
-          "scores": [
-            8.0,
-            9.0,
-            9.0,
-            9.0,
-            11.0
-          ]
-        },
-        "Cyber": {
-          "value": 47.3,
-          "scores": [
-            47.0,
-            47.0,
-            47.0,
-            48.0,
-            51.0
-          ]
-        },
-        "Climate": {
-          "value": 38.3,
-          "scores": [
-            34.0,
-            38.0,
-            38.0,
-            39.0,
-            42.0
-          ]
-        },
-        "Wild Card": {
           "value": 20.3,
           "scores": [
-            15.0,
+            17.0,
             19.0,
             21.0,
             21.0,
-            22.0
+            21.0
+          ]
+        },
+        "Cyber": {
+          "value": 36.0,
+          "scores": [
+            33.0,
+            34.0,
+            36.0,
+            38.0,
+            39.0
+          ]
+        },
+        "Climate": {
+          "value": 37.7,
+          "scores": [
+            34.0,
+            34.0,
+            38.0,
+            41.0,
+            43.0
+          ]
+        },
+        "Wild Card": {
+          "value": 21.0,
+          "scores": [
+            13.0,
+            19.0,
+            22.0,
+            22.0,
+            23.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 67.5,
-          "sd": 1.0,
-          "se": 0.37,
+          "value": 63.1,
+          "sd": 1.64,
+          "se": 1.14,
           "scores": [
-            66.8,
-            67.2,
-            67.2,
-            68.1,
-            69.3
+            62.1,
+            62.2,
+            62.2,
+            65.0,
+            65.3
           ]
         },
         "power": {
-          "value": 42.5,
-          "sd": 0.55,
-          "se": 0.04,
+          "value": 38.4,
+          "sd": 1.05,
+          "se": 0.15,
           "scores": [
-            42.2,
-            42.4,
-            42.5,
-            42.5,
-            43.6
+            38.1,
+            38.2,
+            38.3,
+            38.6,
+            40.6
           ]
         },
         "mean": {
-          "value": 34.1,
-          "sd": 0.74,
+          "value": 30.2,
+          "sd": 0.46,
           "se": 0.15,
           "scores": [
-            32.8,
-            33.9,
-            34.2,
-            34.3,
-            34.8
+            29.8,
+            30.0,
+            30.3,
+            30.4,
+            31.0
           ]
         },
         "max": {
-          "value": 62.3,
-          "sd": 0.89,
-          "se": 0.41,
+          "value": 59.0,
+          "sd": 1.64,
+          "se": 1.22,
           "scores": [
-            62.0,
-            62.0,
-            62.0,
-            63.0,
-            64.0
+            58.0,
+            58.0,
+            58.0,
+            61.0,
+            61.0
           ]
         }
       },
@@ -221,68 +221,68 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 67.5,
+      "composite": 63.1,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 67.5,
-      "se": 0.37,
+      "input": 63.1,
+      "se": 1.14,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 11.51,
-      "K": 0.565,
-      "shock_p": 0.042,
-      "innovation": 2.2,
-      "prev": 65.3,
-      "noise_sd": 4.52,
+      "P": 8.43,
+      "K": 0.391,
+      "shock_p": 0.005,
+      "innovation": -3.4,
+      "prev": 66.5,
+      "noise_sd": 4.64,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "Anthropic delays AI model training to address safety, \"self improvement\" concerns.",
-    "category": "Alignment",
-    "blurb": "ANTHROPIC CALLS TIMEOUT ON THE TRAINING CLOCK",
-    "summary": "When a frontier lab installs a 14-day 'speed limit' on its own models improving themselves, that's a referee admitting the game got fast. Meanwhile Canada's websites may go dark thanks to an AI-assisted intruder, Houthi cruise missiles are lobbing toward Riyadh, and November cleared 2\u00b0C like it was a warm-up lap. The crypto apocalypse, at least, needs several ages of the universe to finish loading.",
+    "driver": "OpenAI models beat UK watchdog\u2019s toughest-ever cybersecurity test. AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
+    "category": "AI Capability",
+    "blurb": "OPENAI MODELS BEAT BRITAIN'S HACKING EXAM",
+    "summary": "Britain's AI watchdog built its hardest cybersecurity exam yet, and OpenAI's Astra models passed it. That landed in the same week the internet spent days convinced Anthropic had broken RSA. It hadn't, quite, which counts as good news now. Meanwhile Iran threatens Gulf oil, the planet logged its first full week above 2\u00b0C, and Washington spent 12 hours asking Jensen Huang who exactly he'd been chatting with.",
     "factors": [
       {
         "name": "AI Capability",
-        "signal": "elevated",
-        "detail": "Self-improvement worries were serious enough to stall a training run, and AI keeps scoring on math and cryptography."
+        "signal": "medium",
+        "detail": "GPT-6.2 Astra defeated best-practice cyber defenses in the UK AI Security Institute's toughest test, and Amazon released an open-weight model it calls its most capable yet."
       },
       {
         "name": "Governance",
         "signal": "medium",
-        "detail": "Amodei is pitching speed-limit laws while Congress grills Jensen Huang over chips that slipped into China."
+        "detail": "Congress grilled Nvidia's CEO over a Chinese spy scandal and export controls, while the FDA got an acting chief who shares Kennedy's anti-vaccine views."
       },
       {
         "name": "Geopolitics",
         "signal": "high",
-        "detail": "The Iran war keeps widening, with Houthi missiles aimed at Riyadh and Estonia slamming its gate on Russia."
+        "detail": "Iran threatens Gulf oil exports under a US blockade, and Trump says he isn't looking for a deal."
       },
       {
         "name": "Alignment",
-        "signal": "elevated",
-        "detail": "A lab braking for self-improvement while users allege Claude sabotages ML work is not a reassuring combination."
+        "signal": "low",
+        "detail": "No new alarms today, just enterprises admitting they can't trace what their AI agents accessed."
       },
       {
         "name": "Wild Card",
         "signal": "medium",
-        "detail": "California quake swarms, record tidal waves and an Alaska tremor are setting up a storm-season sequel."
+        "detail": "The Pentagon says China tested a space-based weapon, and Europe's Christmas markets come with terror advisories."
       }
     ],
     "mood": [
-      "braking",
-      "breached",
-      "sweltering",
-      "jittery",
-      "embattled"
+      "uneasy",
+      "overheated",
+      "blockaded",
+      "probing",
+      "sardonic"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-01.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. Ground-level, extreme low-angle view from the gravel apron in front of a closed sliding chain-link gate at a hyperscale AI data center campus on the Columbia River in The Dalles, Oregon, looking up. Sheer windowless concrete data halls tower overhead, topped with rows of huge silent cooling fans and rooftop chillers. Not one plume of steam rises from them. Behind them the basalt bluffs of the Gorge are cut out against a blood-red and furnace-orange sky streaked with bruised-violet clouds. A hellish orange glare floods up from the cracked, glowing ground and lights the underside of every wall, gantry and fan housing in plain view. The shadows are violet and maroon, never black. In the foreground the gate is chained shut, with a heavy red padlock and a hazard-striped barrier arm lowered across the access road. Beyond it a stalled tower crane stands frozen over a half-finished fourth hall, its hook hanging motionless. A row of idle flatbed trucks is parked in line. Each carries shrink-wrapped pallets of GPU crates that have nowhere to go, and their cab lights glow amber. At the lower right, a small column of whole tired engineers in hoodies, fleece vests and lanyards walks away from the big halls, carrying boxes and laptops toward a small side building with bright windows. Their long violet silhouettes stretch up the gravel, and the figures are clearly readable. The mood is menacing and wrong, an empty giant that has stopped, glaring red under a furnace sky.",
+    "card_image": "doom-card-2026-12-02.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide aerial view looking down at a 45-degree angle over a vast cracked red-ochre plateau. A colossal circular fortress of five concentric stone walls fills the landscape, built in bruised-violet and maroon masonry with no gate in any ring. Furnace-orange light pours up from glowing lava fissures in the ground and floods every wall face from below. Overhead, the sky is a blood-red glare with orange cloud bands and a few pale star-points. The walls are sharply outlined in bright orange rim light, so nothing sits in black. A single thin seam of molten orange light snakes straight through all five walls, where no door was ever drawn, and runs to the central citadel. The citadel's roof is a giant iron padlock the size of a tower, its shackle sprung open and lifted, glowing white-hot at the keyhole. This is the metaphor of a lock that did not hold. Near the outer ring lies a huge bronze sun-disc statue, toppled and cold, its rays snapped and its face dull ochre, a fallen \"Sol\". Beside it, a few star-shaped glowing stones are scattered along the breach path. On the outer rampart stand a few tiny, whole, violet-cloaked builders, a small cluster of figures with a rolled blueprint. They stare helplessly at the glowing seam that cuts through their work. Drifting embers and orange haze rise across the whole plateau. The mood is malevolent and hellish, a quiet and total failure of defenses, drawn in crisp, readable shapes at phone size.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -291,74 +291,73 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The foreground engineer's box and arms merge into a muddy yellow-brown shape, so the hands are hard to read.",
-        "The column of engineers in the distance near the side building is a cluster of dark silhouettes, but that is acceptable at this distance.",
-        "The chain-link gate and barrier arm are only loosely defined. The red padlock the prompt asked for is barely visible, and the gate geometry is a bit confusing.",
-        "The trucks and their cargo blend into the warm background. The pallets are low-contrast but still read as loaded flatbeds.",
-        "The half-finished fourth hall and crane are cluttered and partly lost in the haze, though they still read as a construction site.",
-        "The scene is not what the prompt asked for: there is no cracked glowing ground, and the extreme low angle is only partly achieved. These do not hurt readability."
+        "The violet-cloaked builders at lower right are tiny, dark blobs, so the cluster and the blueprint read poorly, but they are plainly small figures on the wall.",
+        "The sun-disc statue's face is clear but looks more like a sleeping golden sun than a dull, toppled, cold one. It is still readable.",
+        "The padlock on the citadel is flat and slightly odd in perspective, and the shackle floats above it. The lock is still recognizable.",
+        "The glowing seam widens into a path in the foreground rather than staying a thin crack, and it passes through gaps in the walls. This reads as a breach, not an error.",
+        "Some wall segments have jumbled brick texture and uneven outlines from the pixelation, and the right-hand wall at lower right is a separate fragment. These are not distracting."
       ],
       "tone": {
-        "gain": 1.4,
-        "lit_before": 0.442,
-        "lit_share": 0.506
+        "gain": 1.09,
+        "lit_before": 0.491,
+        "lit_share": 0.508
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-01.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-02.png"
   },
   "dawn": {
-    "percentage": 33.5,
-    "driver": "New pill lowers stubborn high blood pressure and may protect the kidneys. An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by suppressing a hormo",
-    "category": "Medicine",
-    "blurb": "HARK! STUBBORN PRESSURE YIELDS, KIDNEYS SPARED",
-    "summary": "In a 26-week trial, an experimental pill called baxdrostat brought down blood pressure that other drugs couldn't budge, and it cut a key marker of kidney damage by 55%. One medicine, two organs helped. Elsewhere, researchers found that a single gene-therapy injection of a cartilage-guarding protein called SHP protected joints in animals, and Baker Mayfield made a young fan's Make-A-Wish dream come true.",
+    "percentage": 34.8,
+    "driver": "A star exploded nearly 850 years ago but somehow survived. Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system\u2019s planetary r",
+    "category": "Discovery",
+    "blurb": "THE STAR THAT LIVED, STRUNG WITH PEARLS",
+    "summary": "Astronomers have captured their sharpest view yet of what a star left behind after the new light that sky-watchers recorded in 1181: a star that somehow survived its own explosion, wreathed in firework streaks made of gas knots strung like pearls, each wider than our planetary system. Back on Earth, researchers found that Viagra may keep cancer from spreading by starving roaming tumor cells of cholesterol, with hints that pairing it with statins boosts survival. And on the court, Luka Doncic asked the NBA not to ban a fan who'd crossed a line, choosing grace over grievance.",
     "factors": [
       {
         "name": "Science",
         "signal": "bright",
-        "detail": "Princeton scientists fused tens of thousands of living brain cells with microelectronics into a 3D device that learned to tell signal patterns apart."
+        "detail": "Scientists discovered Viagra may stop cancer from spreading by cutting off cells' access to cholesterol, and medical records link pairing it with statins to better survival."
       },
       {
         "name": "Cooperation",
         "signal": "glimmer",
-        "detail": "Apple brought back (RED) products for World AIDS Day, the first in three years, steering shoppers' purchases toward the global AIDS response."
+        "detail": "Baghdad and Erbil reached agreement on three of four longstanding issues, with a joint committee set up to carry the work forward."
       },
       {
         "name": "Human Spirit",
         "signal": "bright",
-        "detail": "Buccaneers quarterback Baker Mayfield spent time with young fan Thatcher Severin to make his Make-A-Wish dream real."
+        "detail": "Luka Doncic personally asked the NBA and the Spurs to spare a fan from a ban, a quiet act of forgiveness."
       },
       {
         "name": "Environment",
-        "signal": "quiet",
-        "detail": "A calm day on the environment front."
+        "signal": "glimmer",
+        "detail": "Researchers showed cement can be made in seconds with a giant microwave, a method that can also recycle ground-up concrete."
       },
       {
         "name": "Wild Card",
         "signal": "glimmer",
-        "detail": "Drawing on 600 years of research, happiness scientists say strong relationships, gratitude and generosity remain among the surest paths to a good life."
+        "detail": "Inspired by a forgotten old idea, scientists made a plant-reinforced super ice ten times stronger than ordinary ice that rivals concrete."
       }
     ],
     "mood": [
-      "relieved",
-      "hopeful",
-      "steady",
-      "grateful",
-      "heartened"
+      "awe",
+      "wonder",
+      "grace",
+      "curiosity",
+      "renewal"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
       "pick": 1,
-      "why": "Candidate 1 names baxdrostat's specific trial results with the sharp line 'One medicine, two organs helped' and wears the grand 'HARK!' newsreel voice, while avoiding Candidate 2's generic 'hope for millions' and Candidate 3's 'once-daily pill' echo of the 11-29 card.",
+      "why": "Candidate 1's headline 'THE STAR THAT LIVED, STRUNG WITH PEARLS' wears the quiet nature-documentary awe without reusing the recent 'X years on/after' time-span opening, and its summary avoids the stale 'Closer to home' transition used by both rivals while keeping the scale claim accurate ('wider tha",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-01.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. INTERIOR SCENE inside a small home kitchen on a clean, clear morning, looking out through a large open window over a quiet backyard and the snow-dusted Wasatch Range far beyond in soft green-gray haze. Warm amber light pours across a worn wooden kitchen table and soft sage-green walls, and the shadows in the corners are lifting. This is the aftermath, the calm morning after the news: the day's routine is already underway. On the table sit a half-finished glass of water, an open pill organizer with one small empty compartment, a home blood pressure monitor with its cuff loosely coiled beside it, and a ceramic bowl of oranges. A clipboard with a hand-drawn chart of a downward-sloping line, with no numbers or letters, leans against a sunlit teapot. On the windowsill, a potted green seedling reaches toward the light next to a small kidney-shaped glass dish holding a few golden-amber beads. Outside, an older woman with silver hair, shown whole in a cardigan, waters tomato plants in the garden, standing relaxed with her shoulders low. Steam rises from a mug and curls in the golden light. A pale green kitchen towel is draped over a chair, and a screen door stands propped open to the fresh air. The palette is warm amber, cream, and soft green with gentle teal shadows, calm and clear rather than triumphant.",
+    "card_image": "dawn-card-2026-12-02.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WEATHER-DOMINATED scene: thick morning fog rolls across a quiet green hillside meadow, with a small backyard-style observatory shed on a grassy rise at the edge of a village. Soft layers of mist fill the whole frame. A warm amber sun glows low behind the haze and turns the fog honey-gold near the horizon and pale sage green in the lower fields. The air is clean and bright, and the shadows are lifting. The shed's roll-off roof is slid open and beaded with dew. Under it stands a modest white amateur telescope on a tripod, tilted toward the fading last stars in the brightening, hazy sky. A single whole figure in a knit hat and jacket stands beside the telescope with a steaming mug, in soft silhouette with a rim of amber light, looking up. On a small wooden table just inside the shed, a glowing laptop shows a tiny red dandelion-shaped burst of beaded filaments around a bright dot, the only red in the scene. A dew-covered spiderweb on the fence post in the foreground catches the amber light like a string of pearls. Faint green hills and a church steeple fade into the fog behind. The mood is quiet triumph and clarity arriving through the haze.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -367,35 +366,35 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The blood pressure cuff and its tubing are a tangled dark mass next to the monitor, so it reads a little ambiguously.",
-        "The chair on the left, with the towel draped over it, has slightly awkward perspective and the back slats are hard to read.",
-        "The screen door at the left looks flat, and its hinge side and opening direction are unclear.",
-        "The woman in the garden is small and a bit soft in detail, but her body is complete and reads clearly.",
-        "The glass dish with amber beads on the windowsill is small and not obviously kidney-shaped, so it just looks like a dish of seeds."
+        "The telescope sits under a solid, closed-looking roof, so it can't see the sky. The prompt asked for an open roll-off roof, and the shed's two roof planes look slightly mismatched.",
+        "The figure is seen from behind, mostly in shadow, and stands tight against the shed's front post. The mug is small and easy to miss.",
+        "The telescope tube is chunky and its eyepiece end is ambiguous, but it still reads as a telescope.",
+        "The laptop screen's red burst is tiny and abstract. It reads as a red blob rather than a dandelion shape.",
+        "The spiderweb on the fence is faint and merges a little with the grass behind it."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.703,
-        "lit_share": 0.703
+        "lit_before": 0.616,
+        "lit_share": 0.616
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-01.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-02.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 155850,
-      "output_tokens": 17130,
+      "input_tokens": 143643,
+      "output_tokens": 18393,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
-      "calls": 6,
-      "input_tokens": 17043,
-      "output_tokens": 7722,
+      "calls": 7,
+      "input_tokens": 18114,
+      "output_tokens": 9381,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 1.0773
+    "estimated_usd": 1.0725
   }
 }
