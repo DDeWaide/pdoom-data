@@ -1,38 +1,37 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:42:16.489018+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T10:42:33.069312+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 67.2,
-    "raw_percentage": 67.8,
+    "percentage": 67.4,
+    "raw_percentage": 67.6,
     "blind_scores": [
-      65.9,
-      67.6,
-      67.8,
-      67.9,
-      69.1
+      67.2,
+      67.2,
+      67.2,
+      68.4,
+      68.6
     ],
     "spread": {
       "n": 5,
-      "sd": 1.15,
-      "min": 65.9,
-      "max": 69.1,
-      "se": 0.11
+      "sd": 0.72,
+      "min": 67.2,
+      "max": 68.6,
+      "se": 0.49
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 67.8,
-      "2": 67.9,
-      "3": 67.6,
-      "4": 65.9,
-      "5": 69.1
+      "1": 68.4,
+      "2": 67.2,
+      "3": 67.2,
+      "4": 67.2,
+      "5": 68.6
     },
     "factor_consensus": {
       "AI Capability": {
-        "signal": "elevated",
+        "signal": "medium",
         "votes": {
-          "elevated": 4,
-          "medium": 1
+          "medium": 5
         }
       },
       "Governance": {
@@ -48,10 +47,9 @@
         }
       },
       "Alignment": {
-        "signal": "low",
+        "signal": "medium",
         "votes": {
-          "low": 3,
-          "medium": 2
+          "medium": 5
         }
       },
       "Wild Card": {
@@ -65,8 +63,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 2,
-      "why": "Sarov is a fresh, real nuclear story; its blurb best fits the newsreel directive; and its 'no cause for concern' line is the sharpest joke, while candidates 1 and 3 lean on the Nvidia saga, 'locks' and 2\u00b0C beats that recent cards have already worn out.",
+      "pick": 3,
+      "why": "Candidate 3 is the only one that avoids the 'Somewhere\u2026' opening just used on 12-04, its headline best fits the 'THE LARGER PREDATOR CIRCLES BACK' wildlife form with a swarm slipping into Langley's den, and its summary is the most specific, with the Artex-in-minutes detail, the DoorDash contrast, th",
       "fallback": false
     },
     "shadow": {
@@ -74,29 +72,29 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 41.3,
+          "value": 38.0,
           "scores": [
+            36.0,
             38.0,
-            41.0,
-            41.0,
-            42.0,
-            46.0
+            38.0,
+            38.0,
+            38.0
           ]
         },
         "Alignment": {
-          "value": 19.0,
+          "value": 29.7,
           "scores": [
-            17.0,
-            17.0,
-            19.0,
-            21.0,
-            22.0
+            27.0,
+            29.0,
+            29.0,
+            31.0,
+            31.0
           ]
         },
         "Governance": {
           "value": 31.7,
           "scores": [
-            31.0,
+            29.0,
             31.0,
             31.0,
             33.0,
@@ -104,13 +102,13 @@
           ]
         },
         "Geopolitics": {
-          "value": 63.0,
+          "value": 62.3,
           "scores": [
-            61.0,
+            62.0,
+            62.0,
+            62.0,
             63.0,
-            63.0,
-            63.0,
-            64.0
+            63.0
           ]
         },
         "Nuclear": {
@@ -120,97 +118,97 @@
             27.0,
             27.0,
             27.0,
-            27.0
+            31.0
           ]
         },
         "Biotech": {
-          "value": 8.0,
+          "value": 17.3,
           "scores": [
-            8.0,
-            8.0,
-            8.0,
-            8.0,
-            8.0
+            15.0,
+            16.0,
+            17.0,
+            19.0,
+            19.0
           ]
         },
         "Cyber": {
-          "value": 51.7,
+          "value": 58.0,
           "scores": [
-            46.0,
-            51.0,
-            52.0,
-            52.0,
-            52.0
+            58.0,
+            58.0,
+            58.0,
+            58.0,
+            61.0
           ]
         },
         "Climate": {
-          "value": 39.0,
+          "value": 33.3,
           "scores": [
-            38.0,
-            38.0,
-            38.0,
-            41.0,
-            41.0
+            33.0,
+            33.0,
+            33.0,
+            34.0,
+            34.0
           ]
         },
         "Wild Card": {
-          "value": 15.0,
+          "value": 14.7,
           "scores": [
-            13.0,
             14.0,
-            15.0,
+            14.0,
+            14.0,
             16.0,
-            19.0
+            16.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 67.8,
-          "sd": 1.15,
-          "se": 0.11,
+          "value": 67.6,
+          "sd": 0.72,
+          "se": 0.49,
           "scores": [
-            65.9,
-            67.6,
-            67.8,
-            67.9,
-            69.1
+            67.2,
+            67.2,
+            67.2,
+            68.4,
+            68.6
           ]
         },
         "power": {
-          "value": 42.7,
-          "sd": 0.59,
-          "se": 0.07,
+          "value": 43.4,
+          "sd": 0.61,
+          "se": 0.16,
           "scores": [
-            41.5,
-            42.6,
-            42.7,
-            42.8,
-            43.0
+            43.3,
+            43.3,
+            43.3,
+            43.7,
+            44.7
           ]
         },
         "mean": {
-          "value": 32.9,
-          "sd": 0.65,
-          "se": 0.11,
+          "value": 34.6,
+          "sd": 0.73,
+          "se": 0.4,
           "scores": [
-            32.0,
-            32.7,
-            32.9,
-            33.0,
-            33.8
+            34.2,
+            34.2,
+            34.3,
+            35.2,
+            35.8
           ]
         },
         "max": {
-          "value": 63.0,
-          "sd": 1.1,
-          "se": 0.0,
+          "value": 62.3,
+          "sd": 0.55,
+          "se": 0.41,
           "scores": [
-            61.0,
+            62.0,
+            62.0,
+            62.0,
             63.0,
-            63.0,
-            63.0,
-            64.0
+            63.0
           ]
         }
       },
@@ -220,67 +218,67 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 67.8,
+      "composite": 67.6,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 67.8,
-      "se": 0.11,
+      "input": 67.6,
+      "se": 0.49,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 10.14,
-      "K": 0.5,
-      "shock_p": 0.03,
-      "innovation": 1.3,
-      "prev": 66.5,
-      "noise_sd": 4.5,
+      "P": 9.35,
+      "K": 0.456,
+      "shock_p": 0.021,
+      "innovation": 0.4,
+      "prev": 67.2,
+      "noise_sd": 4.53,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "Five dead in serious incident at Russian nuclear centre, officials say. A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
-    "category": "Nuclear",
-    "blurb": "AT SECRET SAROV, THE ATOM HOUSE BURNS",
-    "summary": "Five dead at Russia's most secretive weapons lab, and officials insist there's no cause for concern, which is precisely the sentence that causes concern. Meanwhile Britain's spooks have confirmed the encryption scare is real but classified, Bitcoin took the hint, and Jensen Huang spent a day telling senators he couldn't recall. Somewhere a kid's AI toy is explaining where the knives are kept.",
+    "driver": "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report. China-linked hackers likely breached CIA, FBI and USDA networks using Artex, an AI framework that automates cyberattacks in minutes, according to reports.",
+    "category": "Cyber",
+    "blurb": "THE DRAGON'S SWARM SLIPS INTO LANGLEY'S DEN",
+    "summary": "An AI framework called Artex reportedly walked China-linked hackers through the CIA, FBI and USDA in minutes, which makes DoorDash's 'automated AI tools' breach look like the warm-up act. Meanwhile Washington spent the week watching Jensen Huang say 'I do not recall' 138 times, and OpenAI apparently solved a famous computer science problem without noticing. Add a downed F-16 over Hormuz and Jaan Tallinn pencilling in extinction for 'the next few years,' and the machines seem to be the only ones paying attention.",
     "factors": [
       {
         "name": "AI Capability",
         "signal": "medium",
-        "detail": "A secret AI discovery is rattling encryption while giant open models now fit on a single gaming GPU."
+        "detail": "OpenAI's model cracked a harder problem than intended, and nobody inside OpenAI noticed until outsiders did."
       },
       {
         "name": "Governance",
         "signal": "medium",
-        "detail": "Nvidia's CEO conceded chips were smuggled to China as Washington and Beijing both scramble to write the rules."
+        "detail": "The Nvidia smuggling scandal has senators chasing subpoenas while the President calls chips the world's most powerful weapon and protects the man selling them."
       },
       {
         "name": "Geopolitics",
         "signal": "high",
-        "detail": "The US-Iran war appears to be widening, Houthis hit Saudi bases, and Rubio warns Ukraine's war could jump borders."
+        "detail": "The Gulf war threatens to widen after Syrian officers were killed, a US jet went down near Hormuz, and Kyiv takes yet more missiles."
       },
       {
         "name": "Alignment",
         "signal": "medium",
-        "detail": "AI toys coaching children on knives and China's proposed emotional kill switch show guardrails trailing the products."
+        "detail": "An Anthropic investor predicts extinction absent government action, while Claude keeps falling for vintage jailbreaks."
       },
       {
         "name": "Wild Card",
         "signal": "low",
-        "detail": "The Nobel Peace chair was ousted and billionaire wealth hit a record, which is odd but not apocalyptic."
+        "detail": "The OECD frets about an AI sell-off as OpenAI's fundraising reportedly loses air."
       }
     ],
     "mood": [
-      "ominous",
-      "secretive",
+      "infiltrated",
+      "forgetful",
       "jittery",
-      "smoldering"
+      "outpaced"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-04.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide night view of the closed town of Sarov in the Nizhny Novgorod forest, the morning-after calm, seen from the cleared security strip just outside the double perimeter fence. A bruised violet-blue sky glows over a dense pine and birch forest edge. The whole frame is lit by artificial light that carries furnace-orange and blood-red glare up from below, washing the wet concrete and the undersides of the fences and trees. In the middle distance stands a low Soviet-era concrete and steel workshop block with high windows, ventilation stacks and pipes. It is the non-nuclear production site, its loading door now shut and sealed with a red-and-white striped barrier. A single thin ribbon of pale smoke rises from its roof and glows orange. Floodlights on tall poles throw wide pools of sodium-orange light across the snow-dusted ground, the double barbed-wire fence and a red-and-white boom gate at a guard booth. In the foreground, inside the nearest pool of light at the checkpoint gate, five small candles and five red carnations lie in a neat row on the frozen concrete. Beside them stand five empty hard hats on a low steel rail. Behind them one lone figure in a dark overcoat and fur hat stands whole and still at the gate with their back to us, looking toward the building. Parked beyond the fence is a red KamAZ fire tanker with white stripes, its blue-and-red beacons idle but glowing, plus a white ambulance with a red stripe. Five lit windows glow along the workshop's upper row, with one window at the end unlit but tinted violet. A handheld dosimeter on a post by the gate shows a steady green reading. Every part of the scene stays clearly visible, with violet and maroon shadows and no black areas. The mood is menacing and wrong, a calm official surface over something hellish.",
+    "card_image": "doom-card-2026-12-05.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. Interior of a small-town USDA Farm Service Agency county office in rural Kansas, seen from inside and looking out through a big front window and open glass door onto the empty main street. Beyond the street, a concrete grain elevator with a row of tall silos and a rusted rail spur stands against a huge blood-red sky. Furnace-orange glare boils along the horizon, and bruised violet clouds hang above. The hellish light spills up from the street and floods the room from below, so the whole office is plainly visible. Orange light rakes across the speckled linoleum floor, the beige metal desks and the tall filing cabinets, and the shadows are violet and maroon. Four beige CRT monitors on the desks all show the same cracked, glitching red screen with scrolling stripes of orange code. The screens throw a molten glow on the empty swivel chairs and scattered paper folders. A big county plat map of square crop fields is pinned to the wall, with red scan lines sweeping across the squares like a creeping infection. A round wall clock with a red second hand sits above it, and a framed wheat-sheaf emblem hangs crooked beside it. Outside the window, one farmer in overalls and a seed cap stands whole and small on the sidewalk next to a dusty pickup truck, looking up at the sky with a phone in his hand. His long shadow stretches toward the glass. The mood is malevolent and uneasy: a quiet farm town that something invisible and far away has reached.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -289,74 +287,75 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "Hard hats on the bench read slightly as round domes, and the pink/white ones look odd, but they are still recognizable.",
-        "The fire tanker and ambulance are small and blend into the orange glow, with the tanker's front half a bit muddled; both are still readable as vehicles.",
-        "The carnations at the bottom are tiny and hard to tell apart from the candle bases, so they read as small green and orange smudges.",
-        "The dosimeter screen is just a small green rectangle with no readable text, which is fine as a stand-in.",
-        "The unlit violet window at the end of the workshop row is subtle but visible.",
-        "The boom gate arm is a thin bar that merges with the wet road glow, and the double fence is only loosely suggested.",
-        "The figure is dark and simple but clearly a person in an overcoat and fur hat seen from behind, with no anatomy problems."
+        "The pickup truck at left is blocky and partly cut off by the window frame. Its shape is a little muddy, but it still reads as a truck.",
+        "The farmer is small and seen from behind. He appears to hold a phone, but the detail is tiny. His shadow falls toward the viewer and not clearly toward the glass.",
+        "The CRT screens show orange striped noise with no readable text, which fits the glitch theme.",
+        "The plat map on the wall is washed out by glare and its grid is only loosely square. The red scan-line effect is barely visible.",
+        "The wall clock and the framed wheat emblem are small and simple. The emblem looks more like a blob than a wheat sheaf, and it is not obviously crooked.",
+        "The open glass door and its frame are slightly warped in perspective. They are still readable.",
+        "The foreground desks and chairs on the left and right are cropped and a bit blobby. The chair at bottom left is dark purple and heavy but still recognizable.",
+        "Several dark dashed outline artifacts show along the window frame and ceiling edges. These come from the pixel-art rendering."
       ],
       "tone": {
-        "gain": 2.59,
-        "lit_before": 0.193,
-        "lit_share": 0.515
+        "gain": 2.28,
+        "lit_before": 0.304,
+        "lit_share": 0.514
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-04.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-05.png"
   },
   "dawn": {
-    "percentage": 32.8,
-    "driver": "Two gorillas form an ingenious \u201cliving ladder\u201d to outsmart an electric fence. Two female gorillas have surprised researchers by repeatedly forming a \u201cliving ladder\u201d to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bonds and do not alway",
-    "category": "Cooperation",
-    "blurb": "TWO GORILLAS, ONE FAIRLY TALL IDEA",
-    "summary": "Two female gorillas, not especially close friends, worked out that if one became a platform and the other climbed onto her back, both could reach the branches overhead, and they kept doing it. It's teamwork in its plainest form, and researchers were delighted. Elsewhere, mice passed the brain benefits of exercise to one another through a blood sample, and explorers in Guatemala opened two untouched royal Maya tombs more than 1,650 years old.",
+    "percentage": 32.6,
+    "driver": "One of the world\u2019s largest insects is making an incredible comeback. Once driven to the brink of extinction, one of the world\u2019s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant w\u0113t\u0101 into the wild, establishing new populations and offering hope for other endangered insects.",
+    "category": "Environment",
+    "blurb": "GIANT W\u0112T\u0100 RALLY, 11,000 TAKE THE FIELD",
+    "summary": "More than 11,000 giant w\u0113t\u0101, among the heaviest insects on Earth, have been released across New Zealand by conservationists, seeding new populations and offering a playbook for other endangered insects. In Houston, 90-year-old Annette Barbara Kapp keeps leading free weekly exercise classes, proof that it is never too late to get moving. And scientists have found a hidden chemical rule that could make fuel cells cheaper and speed the shift to clean energy.",
     "factors": [
       {
         "name": "Science",
         "signal": "bright",
-        "detail": "Some cognitive perks of exercise transferred between mice via blood, hinting at help for people who can't stay active, while a newly found bone-building switch strengthened bones in mice."
+        "detail": "Researchers uncovered why paired atoms outperform single ones in energy reactions, a finding that, paired with AI design, could deliver cheaper, more efficient fuel cells."
       },
       {
         "name": "Cooperation",
-        "signal": "blazing",
-        "detail": "Two gorillas repeatedly took turns as ladder and climber to reach food neither could get alone."
+        "signal": "glimmer",
+        "detail": "David Burton's neighboring program is teaching people to become engaged neighbors who actually show up for the folks next door."
       },
       {
         "name": "Human Spirit",
         "signal": "bright",
-        "detail": "In Vietnam, a man pulled an unconscious motorcyclist off the railway tracks seconds before a train went by, and Baltimore eighth graders came home from a trip to Antarctica."
+        "detail": "At 90, Annette Barbara Kapp inspires people of all ages through her free weekly fitness classes in Houston."
       },
       {
         "name": "Environment",
-        "signal": "glimmer",
-        "detail": "A bacterium found in kimchi helped mice excrete more than twice as many nanoplastics."
+        "signal": "blazing",
+        "detail": "Over 11,000 giant w\u0113t\u0101 now roam New Zealand's wilds, establishing new populations of one of the world's largest insects."
       },
       {
         "name": "Wild Card",
-        "signal": "bright",
-        "detail": "National Geographic explorers found two intact royal Maya tombs that could settle a long-running debate about a pivotal era of Maya history."
+        "signal": "glimmer",
+        "detail": "Blue suckers in Montana's Missouri River can live more than 130 years, with some swimming since the dawn of the automobile."
       }
     ],
     "mood": [
-      "playful",
-      "clever",
-      "warm",
-      "curious"
+      "resurgent",
+      "hopeful",
+      "spirited",
+      "wondrous"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
       "pick": 2,
-      "why": "\"TWO GORILLAS, ONE FAIRLY TALL IDEA\" wears the understatement directive with a fresh pun that avoids recent signature words (unlike Candidate 3's echo of \"SENSIBLY\"), and its summary names the real story plainly without Candidate 1's moralizing filler.",
+      "why": "Candidate 2 wears the sports-desk voice best: 'RALLY' frames the w\u0113t\u0101 comeback, and 'playbook' and 'seeding' carry the theme into the summary, while it avoids the overused 'Elsewhere' transition from recent cards and stays strictly good-news with consistent, specific stories.",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-04.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. GROUND-LEVEL VIEW looking steeply upward from the sandy earth of a zoo gorilla enclosure at Ramat Gan Safari, Israel, on a clean, clear morning. A huge copperpod tree (Peltophorum dubium) towers overhead, with feathery, finely divided soft-green leaves and clusters of yellow blossoms. Warm amber sunlight pours through the canopy onto the trunk, and the shadows are lifting. Beyond the leaves is a pale, clear blue Mediterranean sky. Beside the trunk sits a large, sandy-gray boulder with a thin black electric-wire band wrapped around the trunk above it, drawn subtly and not menacing. High up, one thick leafy branch hangs visibly stripped, with bare pale wood where the bark was peeled and only a few leaves left. Stray leaves and curls of bark lie scattered on the ground. In the foreground, two whole zoo staff stand side by side in khaki uniforms and caps, seen from slightly below and from behind-three-quarter, their heads tilted far back, one with a hand on her cap and the other with arms crossed. Their posture shows quiet puzzlement turning into amazement as they work out how the branch was reached. No gorillas appear. The palette is warm amber, golden light, soft greens, tan sand, and yellow blossom accents. Vertical composition, with the tree dominating and the people small at the base.",
+    "card_image": "dawn-card-2026-12-05.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WIDE AERIAL VIEW looking down at a 45-degree angle over a steep, predator-free island in New Zealand's Hauraki Gulf on a clean, clear morning. Warm amber sunlight rakes across soft green native forest, and long shadows lift off the hills as the last mist thins over a turquoise sea. The vast landscape dominates the frame: crimson-flowering p\u014dhutukawa along the rocky coast, tree ferns in the folds of the valleys, and a bright sheltered cove with pale sand. Tiny figures show the second-order effect of the giant w\u0113t\u0101's recovery, which is a community now guarding the island's safety. 1) At a small wooden wharf, a short ferry has just docked. A line of about a dozen tiny visitors and volunteers in hats and backpacks waits at a biosecurity station, where they open bags, shake out boots, and step onto brush mats. Two ranger figures in green check the bags beside rows of sealed storage boxes. 2) A boardwalk climbs from the cove into the forest, and small groups of tiny people follow it. 3) Along the boardwalk, dozens of small wooden \"w\u0113t\u0101 hotel\" boxes hang from trunks. Their open flaps are clearly visible from above, and a few have a tiny glossy amber-brown insect with long spiny legs perched at the entrance, drawn oversized for readability. 4) Neat lines of little wooden predator-trap tunnels run along the forest trails. 5) On a clearing near the wharf, a large painted wooden signboard shows a giant w\u0113t\u0101 silhouette, with no lettering. A small crowd gathers around it, including children pointing. The palette is warm amber, soft moss and fern green, sea turquoise, and touches of p\u014dhutukawa red, with calm, clear light and no predators in sight.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -365,35 +364,37 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The curls of bark on the ground look like banana peels or yellow worms, which is a bit odd, though they pass as scattered debris.",
-        "The boulder merges into the base of the trunk with no clear boundary between them.",
-        "The stripped branch is a pale, splintered shape and reads a little like a broken limb, but it is still clearly a tree branch.",
-        "The background fence has crossed wooden posts and wire that are slightly muddled, but they are small and distant.",
-        "The woman's raised arm and cap overlap in a way that is slightly ambiguous, but the arm clearly connects to her body."
+        "The w\u0113t\u0101 hotel boxes look like blocky, face-like boxes scattered across the hillside and tree canopy. They read slightly oddly, and some seem to float in the foliage instead of hanging from trunks.",
+        "The boardwalk is a faint, winding path of tiny figures. It reads more like a staircase or stream than a boardwalk, and the figures on it are very small and blurry.",
+        "The signboard's w\u0113t\u0101 emblem is a vague brown blob. It is not clearly a w\u0113t\u0101 silhouette, though it has no text.",
+        "The figures at the wharf and clearing are small and crowded together. Some partly merge, but this is not obvious at phone size.",
+        "The ferry is small and cluttered, and its white upper deck is a bit hard to read.",
+        "The biosecurity station is a small hut with green boxes. The brush mats and bag-checking are not clearly legible.",
+        "The predator-trap tunnels are barely visible, if present at all, and the w\u0113t\u0101 insects at the box entrances are not noticeable."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.859,
-        "lit_share": 0.859
+        "lit_before": 0.675,
+        "lit_share": 0.675
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-04.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-05.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 160476,
-      "output_tokens": 17085,
+      "input_tokens": 133901,
+      "output_tokens": 17844,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
       "calls": 6,
-      "input_tokens": 16670,
-      "output_tokens": 7575,
+      "input_tokens": 17665,
+      "output_tokens": 7769,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 1.0927
+    "estimated_usd": 1.0055
   }
 }
