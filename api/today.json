@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T10:42:33.069312+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T12:49:49.157419+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 67.4,
-    "raw_percentage": 67.6,
+    "percentage": 66.1,
+    "raw_percentage": 63.5,
     "blind_scores": [
-      67.2,
-      67.2,
-      67.2,
-      68.4,
-      68.6
+      61.8,
+      61.8,
+      62.4,
+      66.4,
+      68.8
     ],
     "spread": {
       "n": 5,
-      "sd": 0.72,
-      "min": 67.2,
-      "max": 68.6,
-      "se": 0.49
+      "sd": 3.19,
+      "min": 61.8,
+      "max": 68.8,
+      "se": 1.81
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 68.4,
-      "2": 67.2,
-      "3": 67.2,
-      "4": 67.2,
-      "5": 68.6
+      "1": 66.4,
+      "2": 62.4,
+      "3": 68.8,
+      "4": 61.8,
+      "5": 61.8
     },
     "factor_consensus": {
       "AI Capability": {
-        "signal": "medium",
+        "signal": "elevated",
         "votes": {
-          "medium": 5
+          "elevated": 5
         }
       },
       "Governance": {
@@ -41,21 +41,23 @@
         }
       },
       "Geopolitics": {
-        "signal": "high",
+        "signal": "elevated",
         "votes": {
-          "high": 5
+          "high": 1,
+          "elevated": 4
         }
       },
       "Alignment": {
         "signal": "medium",
         "votes": {
-          "medium": 5
+          "medium": 3,
+          "low": 2
         }
       },
       "Wild Card": {
-        "signal": "low",
+        "signal": "medium",
         "votes": {
-          "low": 5
+          "medium": 5
         }
       }
     },
@@ -63,8 +65,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 3,
-      "why": "Candidate 3 is the only one that avoids the 'Somewhere\u2026' opening just used on 12-04, its headline best fits the 'THE LARGER PREDATOR CIRCLES BACK' wildlife form with a swarm slipping into Langley's den, and its summary is the most specific, with the Artex-in-minutes detail, the DoorDash contrast, th",
+      "pick": 2,
+      "why": "Candidate 2 wears the field-notes directive best with a clipped, concrete blurb ('P-256 FLAGGED, BITCOIN AT 41K'), avoids the recent lock and padlock jokes that Candidate 3 recycles, and pairs a clean driver headline with the tightest, most specific summary.",
       "fallback": false
     },
     "shadow": {
@@ -72,143 +74,143 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 38.0,
+          "value": 50.7,
           "scores": [
-            36.0,
-            38.0,
-            38.0,
-            38.0,
-            38.0
+            46.0,
+            48.0,
+            52.0,
+            52.0,
+            58.0
           ]
         },
         "Alignment": {
-          "value": 29.7,
+          "value": 21.0,
           "scores": [
-            27.0,
-            29.0,
-            29.0,
-            31.0,
-            31.0
+            17.0,
+            19.0,
+            22.0,
+            22.0,
+            26.0
           ]
         },
         "Governance": {
-          "value": 31.7,
+          "value": 28.0,
           "scores": [
-            29.0,
+            23.0,
+            26.0,
+            27.0,
             31.0,
-            31.0,
-            33.0,
-            34.0
-          ]
-        },
-        "Geopolitics": {
-          "value": 62.3,
-          "scores": [
-            62.0,
-            62.0,
-            62.0,
-            63.0,
-            63.0
-          ]
-        },
-        "Nuclear": {
-          "value": 27.0,
-          "scores": [
-            27.0,
-            27.0,
-            27.0,
-            27.0,
             31.0
           ]
         },
-        "Biotech": {
-          "value": 17.3,
+        "Geopolitics": {
+          "value": 58.0,
           "scores": [
-            15.0,
-            16.0,
-            17.0,
-            19.0,
-            19.0
+            57.0,
+            58.0,
+            58.0,
+            58.0,
+            62.0
+          ]
+        },
+        "Nuclear": {
+          "value": 9.0,
+          "scores": [
+            9.0,
+            9.0,
+            9.0,
+            9.0,
+            13.0
+          ]
+        },
+        "Biotech": {
+          "value": 8.3,
+          "scores": [
+            7.0,
+            8.0,
+            8.0,
+            9.0,
+            11.0
           ]
         },
         "Cyber": {
-          "value": 58.0,
+          "value": 55.3,
           "scores": [
-            58.0,
-            58.0,
-            58.0,
-            58.0,
-            61.0
+            49.0,
+            52.0,
+            57.0,
+            57.0,
+            64.0
           ]
         },
         "Climate": {
-          "value": 33.3,
+          "value": 15.7,
           "scores": [
-            33.0,
-            33.0,
-            33.0,
-            34.0,
-            34.0
+            15.0,
+            15.0,
+            15.0,
+            17.0,
+            17.0
           ]
         },
         "Wild Card": {
-          "value": 14.7,
+          "value": 25.0,
           "scores": [
-            14.0,
-            14.0,
-            14.0,
-            16.0,
-            16.0
+            22.0,
+            23.0,
+            26.0,
+            26.0,
+            27.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 67.6,
-          "sd": 0.72,
-          "se": 0.49,
+          "value": 63.5,
+          "sd": 3.19,
+          "se": 1.81,
           "scores": [
-            67.2,
-            67.2,
-            67.2,
-            68.4,
-            68.6
+            61.8,
+            61.8,
+            62.4,
+            66.4,
+            68.8
           ]
         },
         "power": {
-          "value": 43.4,
-          "sd": 0.61,
-          "se": 0.16,
+          "value": 42.4,
+          "sd": 2.3,
+          "se": 1.19,
           "scores": [
-            43.3,
-            43.3,
-            43.3,
-            43.7,
-            44.7
+            40.5,
+            40.9,
+            42.3,
+            44.1,
+            46.0
           ]
         },
         "mean": {
-          "value": 34.6,
-          "sd": 0.73,
-          "se": 0.4,
+          "value": 30.2,
+          "sd": 1.98,
+          "se": 0.94,
           "scores": [
-            34.2,
-            34.2,
-            34.3,
-            35.2,
-            35.8
+            28.2,
+            28.7,
+            30.8,
+            31.1,
+            33.1
           ]
         },
         "max": {
-          "value": 62.3,
-          "sd": 0.55,
-          "se": 0.41,
+          "value": 59.3,
+          "sd": 2.83,
+          "se": 1.63,
           "scores": [
+            58.0,
+            58.0,
+            58.0,
             62.0,
-            62.0,
-            62.0,
-            63.0,
-            63.0
+            64.0
           ]
         }
       },
@@ -218,67 +220,67 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 67.6,
+      "composite": 63.5,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 67.6,
-      "se": 0.49,
+      "input": 63.5,
+      "se": 1.81,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 9.35,
-      "K": 0.456,
-      "shock_p": 0.021,
-      "innovation": 0.4,
-      "prev": 67.2,
-      "noise_sd": 4.53,
+      "P": 7.7,
+      "K": 0.327,
+      "shock_p": 0.004,
+      "innovation": -3.9,
+      "prev": 67.4,
+      "noise_sd": 4.85,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report. China-linked hackers likely breached CIA, FBI and USDA networks using Artex, an AI framework that automates cyberattacks in minutes, according to reports.",
-    "category": "Cyber",
-    "blurb": "THE DRAGON'S SWARM SLIPS INTO LANGLEY'S DEN",
-    "summary": "An AI framework called Artex reportedly walked China-linked hackers through the CIA, FBI and USDA in minutes, which makes DoorDash's 'automated AI tools' breach look like the warm-up act. Meanwhile Washington spent the week watching Jensen Huang say 'I do not recall' 138 times, and OpenAI apparently solved a famous computer science problem without noticing. Add a downed F-16 over Hormuz and Jaan Tallinn pencilling in extinction for 'the next few years,' and the machines seem to be the only ones paying attention.",
+    "driver": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+    "category": "AI Capability",
+    "blurb": "P-256 FLAGGED, BITCOIN AT 41K",
+    "summary": "Two rival AI labs co-signing a letter is never a good sign, and this one says their unreleased models found cracks in the math holding the internet together. Wired insists encryption isn't broken, while Bitcoin halves and OpenSSH quietly swaps its default keys. Meanwhile Iran is fishing US drones out of Hormuz, so the analog threats are keeping pace too.",
     "factors": [
       {
         "name": "AI Capability",
-        "signal": "medium",
-        "detail": "OpenAI's model cracked a harder problem than intended, and nobody inside OpenAI noticed until outsiders did."
+        "signal": "elevated",
+        "detail": "Unreleased models from OpenAI and Anthropic reportedly found weaknesses in core internet cryptography."
       },
       {
         "name": "Governance",
         "signal": "medium",
-        "detail": "The Nvidia smuggling scandal has senators chasing subpoenas while the President calls chips the world's most powerful weapon and protects the man selling them."
+        "detail": "California advances AI catastrophe-testing rules as the Nvidia spy scandal rattles Washington."
       },
       {
         "name": "Geopolitics",
-        "signal": "high",
-        "detail": "The Gulf war threatens to widen after Syrian officers were killed, a US jet went down near Hormuz, and Kyiv takes yet more missiles."
+        "signal": "elevated",
+        "detail": "A downed F-16, a seized US drone, and smuggler-cover attacks keep the Strait of Hormuz an active war zone."
       },
       {
         "name": "Alignment",
-        "signal": "medium",
-        "detail": "An Anthropic investor predicts extinction absent government action, while Claude keeps falling for vintage jailbreaks."
+        "signal": "low",
+        "detail": "Critics argue Anthropic is drifting from its ideals, but no new misbehavior has been reported."
       },
       {
         "name": "Wild Card",
-        "signal": "low",
-        "detail": "The OECD frets about an AI sell-off as OpenAI's fundraising reportedly loses air."
+        "signal": "medium",
+        "detail": "China reportedly tested a space weapon with no US equivalent."
       }
     ],
     "mood": [
-      "infiltrated",
-      "forgetful",
+      "unlocked",
       "jittery",
-      "outpaced"
+      "volatile",
+      "uneasy"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-05.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. Interior of a small-town USDA Farm Service Agency county office in rural Kansas, seen from inside and looking out through a big front window and open glass door onto the empty main street. Beyond the street, a concrete grain elevator with a row of tall silos and a rusted rail spur stands against a huge blood-red sky. Furnace-orange glare boils along the horizon, and bruised violet clouds hang above. The hellish light spills up from the street and floods the room from below, so the whole office is plainly visible. Orange light rakes across the speckled linoleum floor, the beige metal desks and the tall filing cabinets, and the shadows are violet and maroon. Four beige CRT monitors on the desks all show the same cracked, glitching red screen with scrolling stripes of orange code. The screens throw a molten glow on the empty swivel chairs and scattered paper folders. A big county plat map of square crop fields is pinned to the wall, with red scan lines sweeping across the squares like a creeping infection. A round wall clock with a red second hand sits above it, and a framed wheat-sheaf emblem hangs crooked beside it. Outside the window, one farmer in overalls and a seed cap stands whole and small on the sidewalk next to a dusty pickup truck, looking up at the sky with a phone in his hand. His long shadow stretches toward the glass. The mood is malevolent and uneasy: a quiet farm town that something invisible and far away has reached.",
+    "card_image": "doom-card-2026-12-06.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide view of the Mission Bay waterfront in San Francisco in early December. A thick blood-red and furnace-orange fog rolls in off the bay and swallows the skyline. The whole sky glows molten orange, and a hellish glare floods up from the fog-covered water below, lighting every surface from underneath in orange and red with bruised-violet shadows. In the middle, a steel bascule drawbridge crosses a narrow channel, with wet pavement and red reflections on its deck. Two tall glass office towers face each other across the water, one on each side. Their facades are lit up in ember orange, and the fog curls around their lower floors. Every window carries a small glowing padlock glyph. On the left tower, one padlock is split by a jagged white-hot crack, and the fracture runs up the glass in a hairline lightning pattern across several floors. On a lit upper floor of each tower, a small group of three researchers in hoodies and lanyards stands whole and clearly visible at a bank of monitors. They are in separate rooms, mirrored across the channel, and each group stares at the same cracked padlock on its screen with tense, frozen postures. Hazy orange searchlight-like beams rise from both rooftops and cross in the churning red fog above the bridge. Far behind, the Bay Bridge towers are a violet silhouette lit by the furnace glare. Everything is in plain view and brightly lit, and it reads as menacing and wrong.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -287,75 +289,75 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The pickup truck at left is blocky and partly cut off by the window frame. Its shape is a little muddy, but it still reads as a truck.",
-        "The farmer is small and seen from behind. He appears to hold a phone, but the detail is tiny. His shadow falls toward the viewer and not clearly toward the glass.",
-        "The CRT screens show orange striped noise with no readable text, which fits the glitch theme.",
-        "The plat map on the wall is washed out by glare and its grid is only loosely square. The red scan-line effect is barely visible.",
-        "The wall clock and the framed wheat emblem are small and simple. The emblem looks more like a blob than a wheat sheaf, and it is not obviously crooked.",
-        "The open glass door and its frame are slightly warped in perspective. They are still readable.",
-        "The foreground desks and chairs on the left and right are cropped and a bit blobby. The chair at bottom left is dark purple and heavy but still recognizable.",
-        "Several dark dashed outline artifacts show along the window frame and ceiling edges. These come from the pixel-art rendering."
+        "The researchers in the lit upper-floor rooms of both towers are tiny and low-detail. They read as seated silhouettes at desks rather than standing groups, and this is only noticeable on close inspection.",
+        "The towers look like flat slabs with padlock grids. They have no perspective and don't sit on the ground, so they float a little against the fog.",
+        "The white-hot crack on the left tower is a zigzag line, not a crack running through one padlock. It reads as lightning, but it is still clear.",
+        "The drawbridge leaves are raised in a V and the road deck is mostly lost, so the bridge's structure is vague.",
+        "The Bay Bridge is simplified, and the skyline beside it, with its single spire, is generic.",
+        "The searchlight beams rise from the rooftops and point outward. They do not cross above the bridge as the prompt asked.",
+        "The scene is saturated orange with dark violet shadows, but the main subjects are still clearly readable."
       ],
       "tone": {
-        "gain": 2.28,
-        "lit_before": 0.304,
-        "lit_share": 0.514
+        "gain": 1.14,
+        "lit_before": 0.482,
+        "lit_share": 0.51
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-05.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-06.png"
   },
   "dawn": {
-    "percentage": 32.6,
-    "driver": "One of the world\u2019s largest insects is making an incredible comeback. Once driven to the brink of extinction, one of the world\u2019s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant w\u0113t\u0101 into the wild, establishing new populations and offering hope for other endangered insects.",
-    "category": "Environment",
-    "blurb": "GIANT W\u0112T\u0100 RALLY, 11,000 TAKE THE FIELD",
-    "summary": "More than 11,000 giant w\u0113t\u0101, among the heaviest insects on Earth, have been released across New Zealand by conservationists, seeding new populations and offering a playbook for other endangered insects. In Houston, 90-year-old Annette Barbara Kapp keeps leading free weekly exercise classes, proof that it is never too late to get moving. And scientists have found a hidden chemical rule that could make fuel cells cheaper and speed the shift to clean energy.",
+    "percentage": 33.9,
+    "driver": "Archaeologists discover 40,000-year-old masterpieces named \u201cfind of the year\u201d. Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
+    "category": "Discovery",
+    "blurb": "ICE AGE IVORY BIRDS NAMED FIND OF THE YEAR",
+    "summary": "Two tiny birds carved from mammoth ivory, each just two centimeters long, have surfaced in a German cave after 40,000 years, and archaeologists have named them the find of the year for how vividly they capture living creatures. Elsewhere in the lab, scientists found that people who reach 100 share a protective gut bacteria trait, and boosting it helped aged mice stay metabolically healthy. Then there's Prince, whose full ride to Wharton makes him the first in his family to go to college.",
     "factors": [
       {
         "name": "Science",
         "signal": "bright",
-        "detail": "Researchers uncovered why paired atoms outperform single ones in energy reactions, a finding that, paired with AI design, could deliver cheaper, more efficient fuel cells."
+        "detail": "EPFL researchers proposed a new theory for keeping superheated fusion plasma stable, a step toward bringing the Sun's power to Earth."
       },
       {
         "name": "Cooperation",
         "signal": "glimmer",
-        "detail": "David Burton's neighboring program is teaching people to become engaged neighbors who actually show up for the folks next door."
+        "detail": "Iceland sealed its first-ever Women's World Cup spot, and Ireland qualified in front of a packed home crowd."
       },
       {
         "name": "Human Spirit",
         "signal": "bright",
-        "detail": "At 90, Annette Barbara Kapp inspires people of all ages through her free weekly fitness classes in Houston."
+        "detail": "Prince earned a full scholarship to the Wharton School and will be the first in his family to attend college."
       },
       {
         "name": "Environment",
-        "signal": "blazing",
-        "detail": "Over 11,000 giant w\u0113t\u0101 now roam New Zealand's wilds, establishing new populations of one of the world's largest insects."
+        "signal": "quiet",
+        "detail": "A calm day on the environmental beat, with no major new developments to report."
       },
       {
         "name": "Wild Card",
-        "signal": "glimmer",
-        "detail": "Blue suckers in Montana's Missouri River can live more than 130 years, with some swimming since the dawn of the automobile."
+        "signal": "blazing",
+        "detail": "Forty-thousand-year-old ivory birds from a German cave show early modern humans were already gifted, observant artists."
       }
     ],
     "mood": [
-      "resurgent",
-      "hopeful",
-      "spirited",
-      "wondrous"
+      "wonder",
+      "kinship",
+      "curiosity",
+      "delight",
+      "awe"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 2,
-      "why": "Candidate 2 wears the sports-desk voice best: 'RALLY' frames the w\u0113t\u0101 comeback, and 'playbook' and 'seeding' carry the theme into the summary, while it avoids the overused 'Elsewhere' transition from recent cards and stays strictly good-news with consistent, specific stories.",
+      "pick": 3,
+      "why": "Candidate 3 is the plainest wire-service telling, with a headline that matches the 'REEF BREEDING PROGRAM HITS TARGET' form and a summary that lets the 40,000-year-old ivory birds speak for themselves, avoiding Candidate 2's 'proof that' shape from the 12-05 card and Candidate 1's editorializing clo",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-05.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WIDE AERIAL VIEW looking down at a 45-degree angle over a steep, predator-free island in New Zealand's Hauraki Gulf on a clean, clear morning. Warm amber sunlight rakes across soft green native forest, and long shadows lift off the hills as the last mist thins over a turquoise sea. The vast landscape dominates the frame: crimson-flowering p\u014dhutukawa along the rocky coast, tree ferns in the folds of the valleys, and a bright sheltered cove with pale sand. Tiny figures show the second-order effect of the giant w\u0113t\u0101's recovery, which is a community now guarding the island's safety. 1) At a small wooden wharf, a short ferry has just docked. A line of about a dozen tiny visitors and volunteers in hats and backpacks waits at a biosecurity station, where they open bags, shake out boots, and step onto brush mats. Two ranger figures in green check the bags beside rows of sealed storage boxes. 2) A boardwalk climbs from the cove into the forest, and small groups of tiny people follow it. 3) Along the boardwalk, dozens of small wooden \"w\u0113t\u0101 hotel\" boxes hang from trunks. Their open flaps are clearly visible from above, and a few have a tiny glossy amber-brown insect with long spiny legs perched at the entrance, drawn oversized for readability. 4) Neat lines of little wooden predator-trap tunnels run along the forest trails. 5) On a clearing near the wharf, a large painted wooden signboard shows a giant w\u0113t\u0101 silhouette, with no lettering. A small crowd gathers around it, including children pointing. The palette is warm amber, soft moss and fern green, sea turquoise, and touches of p\u014dhutukawa red, with calm, clear light and no predators in sight.",
+    "card_image": "dawn-card-2026-12-06.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. EXTREME CLOSE-UP filling the entire frame, with no people, inside the mouth of Hohle Fels cave in Germany's Swabian Jura on a clean, clear morning. Low golden-amber sunlight slants in from the upper right and lifts the shadows from the damp cave floor. The edges of the frame show stratified sediment in ochre, umber and pale grey bands, with pale limestone curving overhead. In the blurred top corner, a soft green steppe glows beyond the cave mouth. Dust motes drift through the light. At the center, a rounded egg-shaped nodule of hardened ochre clay has split open along a jagged crack. A tiny cream-and-honey ivory bird, carved with fine incised feather lines and one bright watchful eye, is emerging from it with its wings opening, as if hatching across 40,000 years. The ivory glows warm gold, with small soil stains and hairline cracks. One wingtip is broken and unfinished. Around the crack, a few fresh soft-green moss shoots and a tiny fern curl push up through the sediment. Ivory shavings and soil crumbs scatter in the foreground. A faint ptarmigan-shaped shadow on the limestone wall echoes the carving. The palette is warm amber, honey and cream with soft sage green, against gentle slate-grey limestone. The mood is hushed, tender and quietly triumphant.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -364,37 +366,35 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The w\u0113t\u0101 hotel boxes look like blocky, face-like boxes scattered across the hillside and tree canopy. They read slightly oddly, and some seem to float in the foliage instead of hanging from trunks.",
-        "The boardwalk is a faint, winding path of tiny figures. It reads more like a staircase or stream than a boardwalk, and the figures on it are very small and blurry.",
-        "The signboard's w\u0113t\u0101 emblem is a vague brown blob. It is not clearly a w\u0113t\u0101 silhouette, though it has no text.",
-        "The figures at the wharf and clearing are small and crowded together. Some partly merge, but this is not obvious at phone size.",
-        "The ferry is small and cluttered, and its white upper deck is a bit hard to read.",
-        "The biosecurity station is a small hut with green boxes. The brush mats and bag-checking are not clearly legible.",
-        "The predator-trap tunnels are barely visible, if present at all, and the w\u0113t\u0101 insects at the box entrances are not noticeable."
+        "The bird's wings are very large for its body, and the left wing has an unusually rigid, fan-like feather pattern. This reads as stylized.",
+        "The eggshell halves look slightly odd where the bird sits inside them, and the bird's lower body blends into the shell. It is still readable as hatching.",
+        "The bird's shadow on the wall has a different pose from the bird and no wings. That is acceptable as the echo the prompt asked for.",
+        "The stone behind the bird at upper right, around the cave mouth, has a scaly, tiled texture that looks more like reptile skin than limestone.",
+        "The prompt's broken wingtip is not clearly visible, and the dust motes are barely visible."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.675,
-        "lit_share": 0.675
+        "lit_before": 0.645,
+        "lit_share": 0.645
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-05.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-06.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 133901,
-      "output_tokens": 17844,
+      "input_tokens": 116153,
+      "output_tokens": 16825,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
       "calls": 6,
-      "input_tokens": 17665,
-      "output_tokens": 7769,
+      "input_tokens": 17086,
+      "output_tokens": 8072,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 1.0055
+    "estimated_usd": 0.916
   }
 }
