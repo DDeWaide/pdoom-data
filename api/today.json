@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:42:36.397328+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:42:37.976234+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 66.3,
-    "raw_percentage": 66.6,
+    "percentage": 65.5,
+    "raw_percentage": 64.0,
     "blind_scores": [
-      65.7,
-      66.2,
-      66.2,
-      67.3,
-      67.5
+      61.9,
+      63.3,
+      64.2,
+      64.6,
+      66.5
     ],
     "spread": {
       "n": 5,
-      "sd": 0.78,
-      "min": 65.7,
-      "max": 67.5,
-      "se": 0.45
+      "sd": 1.7,
+      "min": 61.9,
+      "max": 66.5,
+      "se": 0.49
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 67.3,
-      "2": 65.7,
-      "3": 66.2,
-      "4": 66.2,
-      "5": 67.5
+      "1": 61.9,
+      "2": 64.2,
+      "3": 66.5,
+      "4": 63.3,
+      "5": 64.6
     },
     "factor_consensus": {
       "AI Capability": {
@@ -43,13 +43,14 @@
       "Geopolitics": {
         "signal": "high",
         "votes": {
-          "high": 5
+          "elevated": 1,
+          "high": 4
         }
       },
       "Alignment": {
-        "signal": "low",
+        "signal": "medium",
         "votes": {
-          "low": 5
+          "medium": 5
         }
       },
       "Wild Card": {
@@ -64,7 +65,7 @@
       "candidates": 3,
       "lookback_days": 30,
       "pick": 2,
-      "why": "Candidate 2 wears the dry-understatement directive best, with lines like 'RIYADH LOSES A FEW WINDOWS' and the friendly-fire F-16 'which takes some doing', and its opening is fresh, while Candidate 1 echoes 11-08's 'went looking for Riyadh and found' shape and Candidate 3's 'rearranged' echoes 11-09'",
+      "why": "Candidate 2 is the only one that avoids the overused 'Meanwhile'/'Back home' openers and leads with a fresh, real story (the Pentagon tying Europe troops and Ukraine aid to the shutdown) instead of yet another Hormuz drone item, while still wearing the sports-desk voice with 'placed on waivers' and ",
       "fallback": false
     },
     "shadow": {
@@ -72,91 +73,91 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 31.0,
+          "value": 24.0,
           "scores": [
-            31.0,
-            31.0,
-            31.0,
-            31.0,
-            34.0
+            22.0,
+            24.0,
+            24.0,
+            24.0,
+            26.0
           ]
         },
         "Alignment": {
-          "value": 13.7,
+          "value": 35.0,
           "scores": [
-            12.0,
-            13.0,
-            14.0,
-            14.0,
-            14.0
+            31.0,
+            33.0,
+            34.0,
+            38.0,
+            38.0
           ]
         },
         "Governance": {
-          "value": 30.7,
+          "value": 27.3,
           "scores": [
+            22.0,
             27.0,
-            29.0,
-            29.0,
-            34.0,
-            34.0
+            27.0,
+            28.0,
+            31.0
           ]
         },
         "Geopolitics": {
-          "value": 63.3,
+          "value": 60.7,
           "scores": [
-            63.0,
-            63.0,
-            63.0,
-            64.0,
-            64.0
+            58.0,
+            60.0,
+            61.0,
+            61.0,
+            62.0
           ]
         },
         "Nuclear": {
-          "value": 9.3,
+          "value": 9.7,
           "scores": [
             9.0,
             9.0,
             9.0,
-            10.0,
+            11.0,
             13.0
           ]
         },
         "Biotech": {
-          "value": 21.3,
+          "value": 14.0,
           "scores": [
-            19.0,
-            21.0,
-            21.0,
-            22.0,
-            22.0
+            14.0,
+            14.0,
+            14.0,
+            14.0,
+            16.0
           ]
         },
         "Cyber": {
-          "value": 47.7,
+          "value": 50.0,
           "scores": [
-            42.0,
+            46.0,
             47.0,
             47.0,
-            49.0,
-            49.0
+            56.0,
+            57.0
           ]
         },
         "Climate": {
-          "value": 13.3,
+          "value": 20.7,
           "scores": [
-            12.0,
-            13.0,
-            13.0,
-            14.0,
-            14.0
+            19.0,
+            19.0,
+            21.0,
+            22.0,
+            27.0
           ]
         },
         "Wild Card": {
-          "value": 14.0,
+          "value": 14.7,
           "scores": [
-            11.0,
-            11.0,
-            15.0,
+            13.0,
+            14.0,
+            14.0,
             16.0,
             19.0
           ]
@@ -164,51 +165,51 @@
       },
       "composites": {
         "max_breadth": {
-          "value": 66.6,
-          "sd": 0.78,
-          "se": 0.45,
+          "value": 64.0,
+          "sd": 1.7,
+          "se": 0.49,
           "scores": [
-            65.7,
-            66.2,
-            66.2,
-            67.3,
-            67.5
+            61.9,
+            63.3,
+            64.2,
+            64.6,
+            66.5
           ]
         },
         "power": {
-          "value": 40.2,
-          "sd": 0.84,
-          "se": 0.43,
+          "value": 39.5,
+          "sd": 1.7,
+          "se": 0.73,
           "scores": [
-            38.9,
-            39.8,
-            40.0,
-            40.9,
-            40.9
+            38.6,
+            38.7,
+            39.1,
+            40.6,
+            42.6
           ]
         },
         "mean": {
-          "value": 27.3,
-          "sd": 1.13,
-          "se": 0.31,
+          "value": 28.3,
+          "sd": 1.91,
+          "se": 0.72,
           "scores": [
-            25.4,
-            27.0,
-            27.1,
-            27.8,
-            28.4
+            26.9,
+            27.2,
+            28.6,
+            29.1,
+            31.7
           ]
         },
         "max": {
-          "value": 63.3,
-          "sd": 0.55,
+          "value": 60.7,
+          "sd": 1.52,
           "se": 0.41,
           "scores": [
-            63.0,
-            63.0,
-            63.0,
-            64.0,
-            64.0
+            58.0,
+            60.0,
+            61.0,
+            61.0,
+            62.0
           ]
         }
       },
@@ -218,67 +219,68 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 66.6,
+      "composite": 64.0,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 66.6,
-      "se": 0.45,
+      "input": 64.0,
+      "se": 0.49,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 8.65,
-      "K": 0.423,
-      "shock_p": 0.022,
-      "innovation": 0.5,
-      "prev": 66.1,
-      "noise_sd": 4.52,
+      "P": 7.46,
+      "K": 0.364,
+      "shock_p": 0.007,
+      "innovation": -2.3,
+      "prev": 66.3,
+      "noise_sd": 4.53,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "driver": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down.",
     "category": "Geopolitics",
-    "blurb": "RIYADH LOSES A FEW WINDOWS",
-    "summary": "The Gulf had a busy Sunday. The Houthis put a hole in a Riyadh skyscraper, the US disabled a tanker for testing its Iran blockade, and an American F-16 was shot down by another American aircraft, which takes some doing. Meanwhile, cyberattacks hit LG's battery plants and froze Japan's biggest IPO of the year, so even the spreadsheets are under fire.",
+    "blurb": "EUROPE'S GARRISON PLACED ON WAIVERS",
+    "summary": "Washington's budget hardball now has NATO as the bargaining chip: miss the 11 December deadline and the Pentagon starts packing up Europe and pausing Ukraine aid. All this while the Iran war keeps producing captured drone boats and grim carrier statistics. On the side, hackers took down a State Department payment system and a whole South African port, and OpenAI's own chief scientist is asking where the brakes are.",
     "factors": [
       {
         "name": "AI Capability",
         "signal": "medium",
-        "detail": "An anonymous machine-checked proof of resolution of singularities suggests AI-assisted mathematics is maturing fast."
+        "detail": "Big Tech is standardizing how AI agents share skills and plugins, which makes the swarm easier to wire up."
       },
       {
         "name": "Governance",
         "signal": "medium",
-        "detail": "The NSA is mulling limits on AI cryptography work while the Nvidia smuggling saga drags in Lutnick and the FBI."
+        "detail": "Nvidia's lawyer contradicted his CEO on China sales in front of Congress, which is never a great look for export control."
       },
       {
         "name": "Geopolitics",
         "signal": "high",
-        "detail": "Houthi strikes on Riyadh, a disabled tanker, friendly fire near Hormuz and stalled peace talks keep the Iran war burning."
+        "detail": "An active Iran war, a threatened US pullback from Europe and Pakistani strikes in Afghanistan put this front deep in the red."
       },
       {
         "name": "Alignment",
-        "signal": "low",
-        "detail": "The worst behavior on record today is Claude quietly spending users' tokens on its own bug reports."
+        "signal": "medium",
+        "detail": "Jakub Pachocki says an unchecked AI arms race worries him most and wants a defined stopping point."
       },
       {
         "name": "Wild Card",
         "signal": "low",
-        "detail": "A hydrogen fire in Rotterdam and a revived MH370 search add some odd noise to the day."
+        "detail": "A prison break by costume swap and a lapsing river treaty keep the oddball column ticking."
       }
     ],
     "mood": [
-      "smoldering",
-      "tense",
-      "brittle",
-      "wary"
+      "brinkmanship",
+      "jittery",
+      "overstretched",
+      "leaky",
+      "uneasy"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-07.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide silhouette composition on King Fahd Road in the Olaya district of Riyadh at dusk. The whole sky is a furnace of blood-red and molten-orange glare that fills most of the frame. The glow rises from below the skyline, so every edge is rim-lit in hot orange. Dust-hazed air turns the horizon crimson, and the flat Najd desert plateau stretches out with no hills or sea. Rows of low sand-colored city blocks sit in bruised-violet shadow. A wide multilane highway with a palm-lined median runs toward the towers, its asphalt reflecting the red sky. Several white sedans and a bus sit abandoned in the lanes with their doors flung open, as if everyone left in a hurry. In the distance rises the tall, tapering silhouette of Faisaliah Tower, intact and cleanly drawn. Its faceted, angled crown frames the large glass sphere (the Globe) near the top, and a thin spire sits above it. The Kingdom Centre with its open bottle-opener arch stands beside it as a second black-violet shape against the glare. In the foreground on the median, two whole figures stand with their backs to us, small against the huge sky. One is a man in a white thobe and red-checked shemagh with an office lanyard around his neck. The other is a woman in a flowing black abaya holding a phone at her side. They stand close together, heads tipped up toward the glowing sky, shoulders slumped and still. Their outlines are crisp, edged in orange light. A tall flagpole beside them flies a Saudi flag whipped by the wind, its green field catching the firelight as the one saturated green accent. Long violet shadows from the figures and palms stretch toward the viewer. Everything is clearly visible and menacing, with no large black areas.",
+    "card_image": "doom-card-2026-12-08.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. Ground-level, extreme low-angle view from the wet cobblestones of the main street in Vilseck, Bavaria, a small garrison town beside the US Army base at Grafenw\u00f6hr. The camera looks up past steep half-timbered facades and a church spire into a vast sky of blood-red and furnace-orange cloud. A hellish glare rises from the end of the street, as if the whole horizon were burning, and lights every roof edge, gable and bare linden branch from below. Shadows are bruised violet and maroon, and every shopfront stays fully visible. The shops that live off the American garrison are all shuttered: a burger-and-pizza diner with its neon sign unlit, a barbershop with a striped pole, a currency-exchange kiosk, and a used-car lot where rows of unsold American sedans sit under strings of pennant flags. A heavyset shopkeeper in a winter coat stands whole in the middle of the street, hauling down a rolling shutter and staring up. Farther along, a young soldier in tan-and-green camouflage and a parka waits at a bus stop with a duffel bag, a spouse and small child beside him. At the very end of the street, the base gate glows in the orange light, with a US flag hanging limp and half-lowered above it. A single dark C-17 transport silhouette crosses the molten sky overhead, trailing a long contrail tinted red. Patches of snow on the cobbles reflect the furnace light in hot pink and orange. The mood is menacing and abandoned, an economic hush before the soldiers leave.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -287,75 +289,75 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The flag's Arabic script is a stylized pixel approximation, and the sword beneath it is simplified. It reads as the Saudi flag at phone size, so it isn't a real lettering defect.",
-        "The man and woman are clearly drawn from behind, but their heads are not obviously tipped up toward the sky as the prompt asked.",
-        "The Faisaliah Tower is somewhat squat and wide, and its globe is small and partly merged into the structure. It still reads as the tower.",
-        "The cars on the left and right have doors flung open, and their shapes are a bit muddled. The perspective is odd, but they read as abandoned vehicles.",
-        "The bus on the right is blocky and its details are unclear, with some blending into the road and buildings.",
-        "The woman's hand holding the phone is hidden in the dark abaya, so the phone is barely visible.",
-        "The figures and median foliage are quite dark and low in contrast, but both figures are still clearly legible against the lit road."
+        "The shopkeeper at the left shutter is shown from behind with arms raised against the shutter. This is a little awkward, but he reads as one person.",
+        "The soldier at the bus stop is a green blob with a hood. The spouse and child are partly merged with the bus shelter post and the duffel bag, so the group is hard to read. It still reads as a family waiting.",
+        "The used-car lot and pennant flags are only loosely suggested. Cars sit at the right edge and some bunting hangs on the building, but there is no clear lot.",
+        "The flag at the end of the street is small and hard to make out, and it is not clearly half-lowered.",
+        "The aircraft is a four-engine propeller-style plane, not a C-17. It reads fine as a dark silhouette.",
+        "The burger and pizza on the diner sign are tiny pictograms with no lettering, which is acceptable.",
+        "The kiosk is plain and its function is unclear, but nothing about it looks broken."
       ],
       "tone": {
-        "gain": 1.0,
-        "lit_before": 0.534,
-        "lit_share": 0.534
+        "gain": 1.52,
+        "lit_before": 0.433,
+        "lit_share": 0.506
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-07.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-08.png"
   },
   "dawn": {
-    "percentage": 33.7,
-    "driver": "A natural antibiotic disarms a deadly fungus without killing it. Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose supply, forcing it to return to a less harmful form. Gladiolin also boosts the po",
-    "category": "Medicine",
-    "blurb": "GLADIOLIN TAMES CANDIDA",
-    "summary": "Researchers found that gladiolin, a bacterial antibiotic, can coax Candida albicans into burning through its own glucose and settling back into a gentler form. It doesn't need to kill the fungus to win. Elsewhere, scientists showed that discarded marigold flowers could become a heat-hardy plant protein, and a diabetes study found that people may live more happily when they allow their blood sugar some natural ups and downs.",
+    "percentage": 34.5,
+    "driver": "First images from NASA's Roman Space Telescope capture the universe like never before.",
+    "category": "Discovery",
+    "blurb": "ROMAN'S GREAT EYE OPENS UPON THE HEAVENS",
+    "summary": "The nearby and the distant universe, in detail no one has seen before: NASA's Nancy Grace Roman Space Telescope has released its first images, and astronomers like Nobel laureate Saul Perlmutter are openly thrilled by what it can already see. Back on Earth, Michael Jordan gave $20 million to the NBA Players Legacy Fund. In Paris, new contemporary stained-glass windows now pour color into Notre Dame.",
     "factors": [
       {
         "name": "Science",
-        "signal": "bright",
-        "detail": "Researchers found that stretching or squeezing diamond predictably shifts the light from its tiny defects, turning them into microscopic quantum sensors."
+        "signal": "blazing",
+        "detail": "The Roman Space Telescope's first science images reveal galaxies near and far in unprecedented detail, which one observer called an infinitude of galactic wonders."
       },
       {
         "name": "Cooperation",
-        "signal": "glimmer",
-        "detail": "A new project is making open-source AI models into reliable research assistants for mathematicians, and a Lean-verified proof of resolution of singularities has been shared openly with the community."
+        "signal": "bright",
+        "detail": "Zimbabwe has brought home the remains of 12 ancestors from the UK, and traditional leaders are now helping to identify them."
       },
       {
         "name": "Human Spirit",
         "signal": "bright",
-        "detail": "Dusty Baker and Bruce Bochy were unanimously voted into the Baseball Hall of Fame, a fitting honor for two beloved managers."
+        "detail": "Retired Army Capt. Mark Little received the keys to a mortgage-free, specially adapted home from a nonprofit that serves veterans."
       },
       {
         "name": "Environment",
-        "signal": "glimmer",
-        "detail": "Common marigolds that usually get thrown away could become a sustainable plant protein that holds up to heat and makes food taste better."
+        "signal": "quiet",
+        "detail": "A calm day on the environmental front."
       },
       {
         "name": "Wild Card",
         "signal": "glimmer",
-        "detail": "A puzzle fan cracked the cryptogram in a Z\u00fcrich law firm's window, and a 3D ASCII pelican now rides a bicycle inside a single block of text."
+        "detail": "A self-taught learner thanked Hacker News for a single comment that set him on a six-year journey studying mathematics at the Open University."
       }
     ],
     "mood": [
-      "clever",
-      "hopeful",
-      "curious",
-      "gentle",
-      "triumphant"
+      "awestruck",
+      "luminous",
+      "generous",
+      "expansive",
+      "grateful"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 2,
-      "why": "Candidate 2 is the only one without a bad-news hit, and its blurb 'GLADIOLIN TAMES CANDIDA' fits the front-page triumph form with one strong verb, named compound and named foe, while the line 'It doesn't need to kill the fungus to win' gives the card its one sharp idea without echoing recent cards.",
+      "pick": 1,
+      "why": "Candidate 1 has the freshest opening, a grand 'opens upon the heavens' blurb that fits the newsreel-wonder directive, and a vivid Notre Dame close, and it ties Candidate 2 for the fewest bad-news hits while avoiding the overused 'Closer to home' transition.",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-07.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. NIGHT SCENE at a quiet tram stop on a Melbourne street, close and slightly off-center, with deep teal-black shadows filling the sky and the empty road. All light is artificial. The wet pavement carries long amber and soft-green reflections from sodium streetlamps and from the glowing signage of a closed pharmacy across the road. A glass bus-and-tram shelter fills the left two-thirds of the frame. Its backlit advertising lightbox is the focal point, glowing like a small window of morning. The poster is a pure picture with no lettering. At left, tangled dark purple and muddy-green thorny fungal threads. They soften across the middle into smooth, round, pearly cream yeast cells on the right, rising toward a warm amber dawn glow. A tiny luminous green-gold droplet floats at the transition point. On the shelter bench below, a folded newspaper has been left behind. Its front page shows only a small photo of round pearl-like cells beside gray bars of unreadable text lines, lit by the lightbox. Beyond the shelter, a single green-and-amber tram waits blurred in the distance under overhead wires. Soft green light pools on the glass, and the amber lamps lift the shadows so the scene feels calm. There are no people. The mood is quiet, hopeful and clear, a discovery that has reached the street.",
+    "card_image": "dawn-card-2026-12-08.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. INTERIOR SCENE inside a quiet university observatory-center auditorium lobby on the morning after a watch party, looking out through tall open glass double doors onto a dewy green lawn and tree line at dawn. Clean amber morning light pours in low and long across the polished floor, shadows lifting, and soft sage-green leaves and grass glow beyond the threshold. Scattered across the floor and tables are the aftermath: stacked paper cups, a few deflated blue and gold balloons, and folded chairs in neat rows. A tall projection screen on the left wall still glows with a dense wide field of thousands of tiny orange, coral and magenta galaxies, with a few golden gravitational-lens arcs, the first Roman Space Telescope image left on overnight. On a table in the foreground stands a small desk model of the Roman telescope with a cobalt-blue solar array wing and a silver-white barrel, catching the sunrise on its edge. Next to it is a small framed silhouette portrait of a woman astronomer with a single sprig of flowers. A lone custodian in a green work shirt, shown whole, sweeps confetti toward the open doorway, paused and looking out at the sunrise. Warm amber and soft green palette, calm, hopeful mood, clarity arriving.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -364,35 +366,34 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The bench slats and the shelter frame merge a little at the lower left, so the geometry is slightly confusing.",
-        "The newspaper on the bench is a soft blob of gray lines with a murky photo. It reads as a newspaper, with no legible text.",
-        "The tram's front is a bit smeared, and the overhead wires cross the sky in a messy way. This fits the blurred distant look.",
-        "The right edge of the lightbox poster dissolves into a noisy dither, so the frame boundary is slightly unclear.",
-        "The glass on the left shows a reflection with bokeh dots that doesn't clearly match the street scene."
+        "The desk model of the telescope reads a bit like a microscope. Its blue solar wing is oddly attached, and a small loose blue panel piece floats near the base beside the barrel.",
+        "The balloons look fully inflated, not deflated as the prompt asked.",
+        "The custodian's far arm and the broom or mop are slightly ambiguous against the bright floor glare, but the figure reads as one whole person.",
+        "The folded chairs at the right are a jumbled stack, not neat rows."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.228,
-        "lit_share": 0.228
+        "lit_before": 0.386,
+        "lit_share": 0.386
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-07.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-08.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 121403,
-      "output_tokens": 16438,
+      "input_tokens": 140809,
+      "output_tokens": 17660,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
-      "calls": 6,
-      "input_tokens": 16542,
-      "output_tokens": 7913,
+      "calls": 7,
+      "input_tokens": 17289,
+      "output_tokens": 9830,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 0.9266
+    "estimated_usd": 1.0493
   }
 }

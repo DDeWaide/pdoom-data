@@ -44226,5 +44226,402 @@
       },
       "estimated_usd": 0.9266
     }
+  },
+  {
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T10:42:37.976234+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 65.5,
+      "raw_percentage": 64.0,
+      "blind_scores": [
+        61.9,
+        63.3,
+        64.2,
+        64.6,
+        66.5
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 1.7,
+        "min": 61.9,
+        "max": 66.5,
+        "se": 0.49
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 61.9,
+        "2": 64.2,
+        "3": 66.5,
+        "4": 63.3,
+        "5": 64.6
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "high",
+          "votes": {
+            "elevated": 1,
+            "high": 4
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 2,
+        "why": "Candidate 2 is the only one that avoids the overused 'Meanwhile'/'Back home' openers and leads with a fresh, real story (the Pentagon tying Europe troops and Ukraine aid to the shutdown) instead of yet another Hormuz drone item, while still wearing the sports-desk voice with 'placed on waivers' and ",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 24.0,
+            "scores": [
+              22.0,
+              24.0,
+              24.0,
+              24.0,
+              26.0
+            ]
+          },
+          "Alignment": {
+            "value": 35.0,
+            "scores": [
+              31.0,
+              33.0,
+              34.0,
+              38.0,
+              38.0
+            ]
+          },
+          "Governance": {
+            "value": 27.3,
+            "scores": [
+              22.0,
+              27.0,
+              27.0,
+              28.0,
+              31.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 60.7,
+            "scores": [
+              58.0,
+              60.0,
+              61.0,
+              61.0,
+              62.0
+            ]
+          },
+          "Nuclear": {
+            "value": 9.7,
+            "scores": [
+              9.0,
+              9.0,
+              9.0,
+              11.0,
+              13.0
+            ]
+          },
+          "Biotech": {
+            "value": 14.0,
+            "scores": [
+              14.0,
+              14.0,
+              14.0,
+              14.0,
+              16.0
+            ]
+          },
+          "Cyber": {
+            "value": 50.0,
+            "scores": [
+              46.0,
+              47.0,
+              47.0,
+              56.0,
+              57.0
+            ]
+          },
+          "Climate": {
+            "value": 20.7,
+            "scores": [
+              19.0,
+              19.0,
+              21.0,
+              22.0,
+              27.0
+            ]
+          },
+          "Wild Card": {
+            "value": 14.7,
+            "scores": [
+              13.0,
+              14.0,
+              14.0,
+              16.0,
+              19.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 64.0,
+            "sd": 1.7,
+            "se": 0.49,
+            "scores": [
+              61.9,
+              63.3,
+              64.2,
+              64.6,
+              66.5
+            ]
+          },
+          "power": {
+            "value": 39.5,
+            "sd": 1.7,
+            "se": 0.73,
+            "scores": [
+              38.6,
+              38.7,
+              39.1,
+              40.6,
+              42.6
+            ]
+          },
+          "mean": {
+            "value": 28.3,
+            "sd": 1.91,
+            "se": 0.72,
+            "scores": [
+              26.9,
+              27.2,
+              28.6,
+              29.1,
+              31.7
+            ]
+          },
+          "max": {
+            "value": 60.7,
+            "sd": 1.52,
+            "se": 0.41,
+            "scores": [
+              58.0,
+              60.0,
+              61.0,
+              61.0,
+              62.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 64.0,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 64.0,
+        "se": 0.49,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 7.46,
+        "K": 0.364,
+        "shock_p": 0.007,
+        "innovation": -2.3,
+        "prev": 66.3,
+        "noise_sd": 4.53,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down.",
+      "category": "Geopolitics",
+      "blurb": "EUROPE'S GARRISON PLACED ON WAIVERS",
+      "summary": "Washington's budget hardball now has NATO as the bargaining chip: miss the 11 December deadline and the Pentagon starts packing up Europe and pausing Ukraine aid. All this while the Iran war keeps producing captured drone boats and grim carrier statistics. On the side, hackers took down a State Department payment system and a whole South African port, and OpenAI's own chief scientist is asking where the brakes are.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "Big Tech is standardizing how AI agents share skills and plugins, which makes the swarm easier to wire up."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "Nvidia's lawyer contradicted his CEO on China sales in front of Congress, which is never a great look for export control."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "An active Iran war, a threatened US pullback from Europe and Pakistani strikes in Afghanistan put this front deep in the red."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "Jakub Pachocki says an unchecked AI arms race worries him most and wants a defined stopping point."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "A prison break by costume swap and a lapsing river treaty keep the oddball column ticking."
+        }
+      ],
+      "mood": [
+        "brinkmanship",
+        "jittery",
+        "overstretched",
+        "leaky",
+        "uneasy"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-08.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. Ground-level, extreme low-angle view from the wet cobblestones of the main street in Vilseck, Bavaria, a small garrison town beside the US Army base at Grafenw\u00f6hr. The camera looks up past steep half-timbered facades and a church spire into a vast sky of blood-red and furnace-orange cloud. A hellish glare rises from the end of the street, as if the whole horizon were burning, and lights every roof edge, gable and bare linden branch from below. Shadows are bruised violet and maroon, and every shopfront stays fully visible. The shops that live off the American garrison are all shuttered: a burger-and-pizza diner with its neon sign unlit, a barbershop with a striped pole, a currency-exchange kiosk, and a used-car lot where rows of unsold American sedans sit under strings of pennant flags. A heavyset shopkeeper in a winter coat stands whole in the middle of the street, hauling down a rolling shutter and staring up. Farther along, a young soldier in tan-and-green camouflage and a parka waits at a bus stop with a duffel bag, a spouse and small child beside him. At the very end of the street, the base gate glows in the orange light, with a US flag hanging limp and half-lowered above it. A single dark C-17 transport silhouette crosses the molten sky overhead, trailing a long contrail tinted red. Patches of snow on the cobbles reflect the furnace light in hot pink and orange. The mood is menacing and abandoned, an economic hush before the soldiers leave.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The shopkeeper at the left shutter is shown from behind with arms raised against the shutter. This is a little awkward, but he reads as one person.",
+          "The soldier at the bus stop is a green blob with a hood. The spouse and child are partly merged with the bus shelter post and the duffel bag, so the group is hard to read. It still reads as a family waiting.",
+          "The used-car lot and pennant flags are only loosely suggested. Cars sit at the right edge and some bunting hangs on the building, but there is no clear lot.",
+          "The flag at the end of the street is small and hard to make out, and it is not clearly half-lowered.",
+          "The aircraft is a four-engine propeller-style plane, not a C-17. It reads fine as a dark silhouette.",
+          "The burger and pizza on the diner sign are tiny pictograms with no lettering, which is acceptable.",
+          "The kiosk is plain and its function is unclear, but nothing about it looks broken."
+        ],
+        "tone": {
+          "gain": 1.52,
+          "lit_before": 0.433,
+          "lit_share": 0.506
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 34.5,
+      "driver": "First images from NASA's Roman Space Telescope capture the universe like never before.",
+      "category": "Discovery",
+      "blurb": "ROMAN'S GREAT EYE OPENS UPON THE HEAVENS",
+      "summary": "The nearby and the distant universe, in detail no one has seen before: NASA's Nancy Grace Roman Space Telescope has released its first images, and astronomers like Nobel laureate Saul Perlmutter are openly thrilled by what it can already see. Back on Earth, Michael Jordan gave $20 million to the NBA Players Legacy Fund. In Paris, new contemporary stained-glass windows now pour color into Notre Dame.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "blazing",
+          "detail": "The Roman Space Telescope's first science images reveal galaxies near and far in unprecedented detail, which one observer called an infinitude of galactic wonders."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "bright",
+          "detail": "Zimbabwe has brought home the remains of 12 ancestors from the UK, and traditional leaders are now helping to identify them."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "Retired Army Capt. Mark Little received the keys to a mortgage-free, specially adapted home from a nonprofit that serves veterans."
+        },
+        {
+          "name": "Environment",
+          "signal": "quiet",
+          "detail": "A calm day on the environmental front."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "A self-taught learner thanked Hacker News for a single comment that set him on a six-year journey studying mathematics at the Open University."
+        }
+      ],
+      "mood": [
+        "awestruck",
+        "luminous",
+        "generous",
+        "expansive",
+        "grateful"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1 has the freshest opening, a grand 'opens upon the heavens' blurb that fits the newsreel-wonder directive, and a vivid Notre Dame close, and it ties Candidate 2 for the fewest bad-news hits while avoiding the overused 'Closer to home' transition.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-08.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. INTERIOR SCENE inside a quiet university observatory-center auditorium lobby on the morning after a watch party, looking out through tall open glass double doors onto a dewy green lawn and tree line at dawn. Clean amber morning light pours in low and long across the polished floor, shadows lifting, and soft sage-green leaves and grass glow beyond the threshold. Scattered across the floor and tables are the aftermath: stacked paper cups, a few deflated blue and gold balloons, and folded chairs in neat rows. A tall projection screen on the left wall still glows with a dense wide field of thousands of tiny orange, coral and magenta galaxies, with a few golden gravitational-lens arcs, the first Roman Space Telescope image left on overnight. On a table in the foreground stands a small desk model of the Roman telescope with a cobalt-blue solar array wing and a silver-white barrel, catching the sunrise on its edge. Next to it is a small framed silhouette portrait of a woman astronomer with a single sprig of flowers. A lone custodian in a green work shirt, shown whole, sweeps confetti toward the open doorway, paused and looking out at the sunrise. Warm amber and soft green palette, calm, hopeful mood, clarity arriving.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The desk model of the telescope reads a bit like a microscope. Its blue solar wing is oddly attached, and a small loose blue panel piece floats near the base beside the barrel.",
+          "The balloons look fully inflated, not deflated as the prompt asked.",
+          "The custodian's far arm and the broom or mop are slightly ambiguous against the bright floor glare, but the figure reads as one whole person.",
+          "The folded chairs at the right are a jumbled stack, not neat rows."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.386,
+          "lit_share": 0.386
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 140809,
+        "output_tokens": 17660,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 7,
+        "input_tokens": 17289,
+        "output_tokens": 9830,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.0493
+    }
   }
 ]
