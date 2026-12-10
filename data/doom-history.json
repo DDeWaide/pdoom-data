@@ -45019,5 +45019,399 @@
       },
       "estimated_usd": 1.1072
     }
+  },
+  {
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T00:43:37.632094+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 64.8,
+      "raw_percentage": 63.7,
+      "blind_scores": [
+        61.4,
+        62.1,
+        62.5,
+        66.5,
+        66.6
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 2.52,
+        "min": 61.4,
+        "max": 66.6,
+        "se": 1.75
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 66.6,
+        "2": 62.1,
+        "3": 66.5,
+        "4": 62.5,
+        "5": 61.4
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 5
+          }
+        },
+        "Alignment": {
+          "signal": "low",
+          "votes": {
+            "medium": 2,
+            "low": 3
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 3,
+            "medium": 2
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1 has a blunt tabloid headline with one hard verb ('WRECKS'), and its 'chatbot and a grudge' and Kodak-microfilm lines are sharp and fresh, while Candidate 3 reuses the recent post-quantum 'locks' theme and Candidate 2 leans on a 'lockpicking' echo of it.",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 24.0,
+            "scores": [
+              22.0,
+              22.0,
+              24.0,
+              26.0,
+              26.0
+            ]
+          },
+          "Alignment": {
+            "value": 20.0,
+            "scores": [
+              19.0,
+              19.0,
+              19.0,
+              22.0,
+              24.0
+            ]
+          },
+          "Governance": {
+            "value": 31.0,
+            "scores": [
+              27.0,
+              29.0,
+              31.0,
+              33.0,
+              33.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 57.0,
+            "scores": [
+              56.0,
+              57.0,
+              57.0,
+              57.0,
+              58.0
+            ]
+          },
+          "Nuclear": {
+            "value": 9.3,
+            "scores": [
+              8.0,
+              9.0,
+              9.0,
+              10.0,
+              13.0
+            ]
+          },
+          "Biotech": {
+            "value": 31.7,
+            "scores": [
+              29.0,
+              31.0,
+              31.0,
+              33.0,
+              34.0
+            ]
+          },
+          "Cyber": {
+            "value": 59.0,
+            "scores": [
+              57.0,
+              57.0,
+              58.0,
+              62.0,
+              62.0
+            ]
+          },
+          "Climate": {
+            "value": 27.0,
+            "scores": [
+              26.0,
+              27.0,
+              27.0,
+              27.0,
+              31.0
+            ]
+          },
+          "Wild Card": {
+            "value": 20.0,
+            "scores": [
+              16.0,
+              19.0,
+              19.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 63.7,
+            "sd": 2.52,
+            "se": 1.75,
+            "scores": [
+              61.4,
+              62.1,
+              62.5,
+              66.5,
+              66.6
+            ]
+          },
+          "power": {
+            "value": 41.3,
+            "sd": 0.95,
+            "se": 0.66,
+            "scores": [
+              40.3,
+              40.6,
+              40.9,
+              42.3,
+              42.3
+            ]
+          },
+          "mean": {
+            "value": 31.2,
+            "sd": 0.84,
+            "se": 0.38,
+            "scores": [
+              29.9,
+              30.8,
+              31.1,
+              31.8,
+              32.0
+            ]
+          },
+          "max": {
+            "value": 59.3,
+            "sd": 2.41,
+            "se": 1.63,
+            "scores": [
+              57.0,
+              58.0,
+              58.0,
+              62.0,
+              62.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 63.7,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 63.7,
+        "se": 1.75,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 7.82,
+        "K": 0.336,
+        "shock_p": 0.009,
+        "innovation": -1.7,
+        "prev": 65.4,
+        "noise_sd": 4.83,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "category": "Cyber",
+      "blurb": "IRAN'S BOT-BUILT MALWARE WRECKS THE WATERWORKS",
+      "summary": "Turns out you don't need a genius hacker to mess with America's drinking water, just a chatbot and a grudge, as Dragos finds Iran's sloppy, likely AI-written malware disrupted more than a hundred US utilities. Meanwhile Colombia's president dodges a drone, Nipah fills Indian quarantine wards, and Congress plays chicken with a Friday shutdown. Kodak reviving microfilm suddenly looks less like nostalgia and more like a survival plan.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "Gemini agents spread into the workplace and AI chip sales surge, but nothing jumped the fence today."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "A looming shutdown and a widening Nvidia chip-smuggling probe show Washington juggling with greasy hands."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "elevated",
+          "detail": "The Iran war grinds on, Colombia's president survives a drone attack, and Sudan teeters toward failed-state status."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "OpenAI and Anthropic are adding guardrails against violence and hacking, which mostly confirms the guardrails were needed."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "A defiant Fed rate hike and the AfD's state takeover in Germany add background static."
+        }
+      ],
+      "mood": [
+        "parched",
+        "jittery",
+        "exposed",
+        "grinding"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-10.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. An extreme close-up fills the whole frame with a cheap cracked-screen smartphone propped against a jar of cloudy tap water on a Georgia kitchen counter, the only thing in view. At the edges, a rusty faucet and a dented steel stockpot on a stove are lit from below by a furnace-orange glare. A hellish blood-red and orange light pours up from the counter's surface, so every object is bright and plain to see. Bruised violet shadows pool behind the jar. The phone screen is a glowing emergency alert in pictograms only: a big red water-droplet icon with a boiling pot and a thick jagged warning triangle, set on an orange banner. Below it sits a lock-screen notification stack, each tile marked with a small pixel padlock and a skull-and-wrench glyph. Reflected in the glass of the phone and the jar is a tiny pixel silhouette of a spheroid water tower on a pine ridge, with a faint sprinkle of red points like a map of the US. A taped paper boil-water notice curls at the corner of the frame, printed with a drop and flame icon and no legible words. Beside it, a Python-code window glows green-on-violet on a small tablet at the screen's edge, tidy comment lines drawn as neat repeating rows of pixel dashes. A single amber beacon-style LED on a router pulses blood red. Menacing, domestic, and wrong, like a boss-stage warning screen.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The phone's 'cracked screen' shows only faint thin diagonal lines, so it reads as a light glare more than damage.",
+          "The tablet's code window has small, partly letter-like marks (something like 'import sys'). At phone size they read as pixel texture, not as lettering.",
+          "The phone's status-bar glyphs and the lines in the notification tiles are tiny marks standing in for text, which is acceptable.",
+          "The water tower and US-map reflection shows both at the bottom of the phone screen and inside the jar. It is small and a bit muddy but readable.",
+          "The faucet, stockpot and router are partly cropped at the frame edges, which fits the close-up framing."
+        ],
+        "tone": {
+          "gain": 3.29,
+          "lit_before": 0.274,
+          "lit_share": 0.506
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 35.2,
+      "driver": "WATCH:  91-year-old soccer coach wins state championship. Miller Bugliari just wrapped up his 66th year coaching New Jersey's Pingry School soccer team, capping off a 25-0 season with a state title.",
+      "category": "Human Spirit",
+      "blurb": "COACH, 91, TWENTY-FIVE AND OH",
+      "summary": "Sixty-six seasons in, Miller Bugliari is still teaching teenagers to play soccer, and this year his Pingry School team went 25-0 and took the New Jersey state title. Discovery had a good day too: a garter snake collected in 1965 turned out to be an entirely new species from Mexico's cloud forests, all because a university student looked closely. And in older mice, a drug called ABT-263 cleared away worn-out skin cells and made wounds heal markedly faster.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "Researchers built a tiny chip whose clever ring design reliably turns one color of laser light into three new ones, solving a longstanding engineering puzzle without extra heating or tuning."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "glimmer",
+          "detail": "The Supreme Court ruled 9-0 that a 1988 video privacy law protects viewers even when they never buy a video."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "blazing",
+          "detail": "At 91, Miller Bugliari finished his 66th year coaching at Pingry with a perfect season and a state championship."
+        },
+        {
+          "name": "Environment",
+          "signal": "bright",
+          "detail": "A student's sharp eye, expeditions to Mexico and careful DNA work have revealed a brand-new garter snake species living in the country's cloud forests."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "Kodak is making microfilm again, an analog archive that can keep records readable for 500 years."
+        }
+      ],
+      "mood": [
+        "devoted",
+        "triumphant",
+        "curious",
+        "enduring",
+        "warm"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3 fits the field-notes form most cleanly with \"COACH, 91, TWENTY-FIVE AND OH\", grounds itself in concrete human details (\"still teaching teenagers\", \"a university student looked closely\"), and avoids both the 'Elsewhere,' transition worn thin by recent cards and the generic 'generations of",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-10.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. SILHOUETTE COMPOSITION on a New Jersey high school soccer pitch on a clean, clear morning after the championship, with a low sun rising over the far tree line and flooding the whole sky with glowing amber and pale gold. The wet turf is soft green with long blue-green shadows stretching toward the camera, and thin breath-steam drifts in the cold air. Bare rust-colored trees and a low brick field-house edge the horizon, with a small set of empty bleachers on one side. A white-painted goal frame with its net stands at the right, catching rim light. At the center of the frame, a whole silhouetted elderly coach with a slight stoop, a windbreaker and a cap stands calmly with one arm raised, holding a small gleaming state championship trophy aloft against the sun. A circle of about eight whole teenage players in blue-and-white kit surrounds him as dark silhouettes. Some have their arms thrown up, two are embracing, and one is hoisting a scuffed soccer ball overhead. A long banner strung along the fence is rendered as an unreadable blue-and-white shape. Golden light haloes the coach's white hair, glints off the trophy, and sparkles on the dewy grass. The mood is warm, tender and triumphant, with shadows lifting and clarity arriving.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The two embracing players on the right blend into one dark mass, so their arms and legs are hard to tell apart. It still reads as a hug.",
+          "The ball held overhead on the left is supported by arms from two different players, so it looks slightly crowded. Both arms still connect to bodies.",
+          "The banner on the fence is only a blue-and-white band, as intended. The faint steam puffs near the fence are slightly ambiguous but harmless."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.579,
+          "lit_share": 0.579
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 138067,
+        "output_tokens": 18246,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 6,
+        "input_tokens": 17715,
+        "output_tokens": 6985,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.0225
+    }
   }
 ]
