@@ -45413,5 +45413,404 @@
       },
       "estimated_usd": 1.0225
     }
+  },
+  {
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T03:10:25.831314+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 66.6,
+      "raw_percentage": 68.0,
+      "blind_scores": [
+        66.4,
+        67.2,
+        68.1,
+        68.8,
+        71.2
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 1.84,
+        "min": 66.4,
+        "max": 71.2,
+        "se": 0.6
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 66.4,
+        "2": 68.1,
+        "3": 68.8,
+        "4": 67.2,
+        "5": 71.2
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 4,
+            "low": 1
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "high",
+          "votes": {
+            "high": 5
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 4,
+            "low": 1
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 4,
+            "medium": 1
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 2,
+        "why": "Putin's nuke-counting phone-in is the freshest driver after a long run of cyber-attack cards and yesterday's Nipah mention, and its 'IN MOSCOW, THE STRONGMAN TALLIES HIS ATOMS' headline nails the newsreel form, with a sharp wine-cellar joke that recent cards haven't used.",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 21.3,
+            "scores": [
+              17.0,
+              21.0,
+              21.0,
+              22.0,
+              24.0
+            ]
+          },
+          "Alignment": {
+            "value": 24.0,
+            "scores": [
+              19.0,
+              23.0,
+              23.0,
+              26.0,
+              27.0
+            ]
+          },
+          "Governance": {
+            "value": 33.3,
+            "scores": [
+              31.0,
+              33.0,
+              33.0,
+              34.0,
+              38.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 62.7,
+            "scores": [
+              61.0,
+              62.0,
+              62.0,
+              64.0,
+              66.0
+            ]
+          },
+          "Nuclear": {
+            "value": 29.0,
+            "scores": [
+              27.0,
+              29.0,
+              29.0,
+              29.0,
+              31.0
+            ]
+          },
+          "Biotech": {
+            "value": 38.0,
+            "scores": [
+              31.0,
+              34.0,
+              39.0,
+              41.0,
+              41.0
+            ]
+          },
+          "Cyber": {
+            "value": 51.0,
+            "scores": [
+              47.0,
+              49.0,
+              52.0,
+              52.0,
+              57.0
+            ]
+          },
+          "Climate": {
+            "value": 37.7,
+            "scores": [
+              31.0,
+              34.0,
+              38.0,
+              41.0,
+              43.0
+            ]
+          },
+          "Wild Card": {
+            "value": 16.3,
+            "scores": [
+              14.0,
+              15.0,
+              17.0,
+              17.0,
+              21.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 68.0,
+            "sd": 1.84,
+            "se": 0.6,
+            "scores": [
+              66.4,
+              67.2,
+              68.1,
+              68.8,
+              71.2
+            ]
+          },
+          "power": {
+            "value": 42.3,
+            "sd": 1.26,
+            "se": 0.65,
+            "scores": [
+              41.7,
+              41.8,
+              41.8,
+              43.4,
+              44.5
+            ]
+          },
+          "mean": {
+            "value": 34.6,
+            "sd": 1.57,
+            "se": 0.26,
+            "scores": [
+              33.0,
+              34.2,
+              34.6,
+              34.9,
+              37.3
+            ]
+          },
+          "max": {
+            "value": 62.7,
+            "sd": 2.0,
+            "se": 0.82,
+            "scores": [
+              61.0,
+              62.0,
+              62.0,
+              64.0,
+              66.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 68.0,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 68.0,
+        "se": 0.6,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 11.62,
+        "K": 0.564,
+        "shock_p": 0.062,
+        "innovation": 3.2,
+        "prev": 64.8,
+        "noise_sd": 4.54,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+      "category": "Geopolitics",
+      "blurb": "IN MOSCOW, THE STRONGMAN TALLIES HIS ATOMS",
+      "summary": "Putin spent his year-end phone-in counting battlefield nukes like a man auditing his wine cellar, while the Iran war hit month nine and Tehran started closing schools to save electricity. Elsewhere, a Windows exploit is loose in a hacker free-for-all, Nipah has 700 people in quarantine, and Congress emerged from Jensen Huang's classified testimony feeling physically ill. Israel changed prime ministers and the Milky Way may dodge Andromeda after all, so there are a few loose threads of hope.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "Beijing showed off drone swarms and robot soldiers while DeepSeek shops a $250B valuation."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "The Nvidia smuggling scandal has lawmakers shouting 'counterintelligence catastrophe' as a frontier-AI oversight bill circulates."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "Two state-on-state wars are grinding on, Putin promises total conquest in Ukraine, and starvation is a tactic in Sudan."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "AI models drifting toward private 'Neuralese' and a fleet-wide GitLab prompt injection show how fragile oversight is."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "An unannounced FBI-director trip to Moscow and a looming shutdown add odd static to the background."
+        }
+      ],
+      "mood": [
+        "ominous",
+        "grinding",
+        "brazen",
+        "feverish",
+        "uneasy"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-11.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide night view of the empty courtyard of Gostiny Dvor in Moscow the morning after the year-end press conference, seen from the middle of the cobbles looking toward the long pale stucco colonnade with its rows of tall arched openings. The sky above is a deep violet-blue and glows blood red at the rooftops, as if the whole city were lit from a furnace below. Fresh snow lies on the cobbles and roof ledges. Every arch spills furnace-orange light from the hall inside, and wide pools of orange and red lamplight from tall iron streetlamps cover the snow, so the whole courtyard is in plain view with bruised-violet shadows. In the foreground a lone street cleaner in an orange hi-vis coat and fur hat, shown whole, pushes a wide broom through the snow. Beside him lie a heap of crumpled paper placards and a torn tricolor flag. Near the arches stands a stack of folded steel chairs, with a loose trail of cables running into the hall. A big video screen on the facade still glows hot red and shows only a blank, burning-orange field. Through the open central arch the empty podium is visible, lit from below by a red glare, with a single black microphone and a scatter of dropped papers on the floor. Far above the roofline a swollen, hellish red glow looms, with a mushroom-shaped cloud of smoke-orange steam rising from a distant chimney. The scene is quiet and ominous, with every surface bright, sharply defined, and colored in red, orange, and violet.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The street cleaner's face is hidden under the fur hat and the dark pixel shading, so he reads as a silhouette. His body, broom and hands still look connected and plausible.",
+          "The pile of placards and the torn flag at the lower right is a muddled heap of brown, orange and purple. The tricolor is hard to identify, but it reads as debris.",
+          "The stack of folded steel chairs by the arches looks like a dark lattice or crate. It is plausible but not clearly chairs.",
+          "The central podium and microphone seen through the arch are tiny and blurry. The cables and dropped papers are barely visible.",
+          "The big screen is a blank orange rectangle, as the prompt asked. It has no text, so nothing is garbled.",
+          "The mushroom-shaped smoke cloud looks more like a tornado or a fiery plume. It is a surreal element the prompt asked for.",
+          "The courtyard is lit by streetlamps and arches, and the foreground cobbles are mostly purple. The scene is readable throughout."
+        ],
+        "tone": {
+          "gain": 1.41,
+          "lit_before": 0.393,
+          "lit_share": 0.511
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 33.4,
+      "driver": "Uzbekistan\u2019s Javokhir Sindarov wins World Chess Championship at 21. Sindarov secured the title with a game to spare in the 14-game match against Gukesh Dommaraju of India.",
+      "category": "Human Spirit",
+      "blurb": "A YOUNG UZBEK DOES QUITE WELL AT CHESS",
+      "summary": "Javokhir Sindarov is the new World Chess Champion at just 21. He clinched the crown with a game to spare in a 14-game match against India's Gukesh Dommaraju, bringing the title to Uzbekistan for the first time. Elsewhere, scientists coaxed spirulina into producing biologically active vitamin B12 that rivals beef, and a new study finds that older people who spend time with children, related or not, tend to live longer.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "By tuning light conditions, researchers turned spirulina into a sustainable source of active vitamin B12, a possible help for the more than a billion people who lack it."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "glimmer",
+          "detail": "A Danish nonprofit social network reached its two-year user goal in just two days, as people rallied around a community-owned way to connect."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "blazing",
+          "detail": "Twenty-one-year-old Javokhir Sindarov won the World Chess Championship with a game to spare, a historic first for Uzbekistan."
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "The fog-basking toktokkie beetle of the Namib desert is teaching researchers new ways to harvest drinking water straight from the air."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "bright",
+          "detail": "Older adults who regularly spend time with children live longer, which makes a strong case for reading to the neighbor's kids."
+        }
+      ],
+      "mood": [
+        "triumphant",
+        "youthful",
+        "nourishing",
+        "connected",
+        "bright"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3's 'A YOUNG UZBEK DOES QUITE WELL AT CHESS' wears the understatement directive most cleanly and avoids the recent 'FAIRLY' blurb (unlike Candidate 2) and the run of arthritis and joint stories (unlike Candidate 1), while naming the real story and pairing it with fresh B12 and longevity it",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-11.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. GROUND-LEVEL VIEW looking steeply upward from the paving stones of a Tashkent city park on a clean, clear morning. Tall plane trees rise overhead with soft green canopies, and warm amber sunlight filters down through them. Shadows are lifting off the path. A turquoise-tiled madrasa dome and a slim minaret sit far above, small against a pale gold-and-green sky. In the foreground, a row of stone chess tables with checkered tops looms large at low angle. Several abandoned boards still hold unfinished games, and one lone white king stands firm among toppled pieces. Standing whole at the nearest table are an elderly man in a embroidered black-and-white doppi cap and a striped robe, and a young teenage boy in a school jacket. The boy hugs a wooden chess king to his chest and looks up at the sky with wide, shining eyes. The grandfather rests a proud, laughing gaze on the boy and wipes a happy tear. Their relieved, joyful postures show that something wonderful has happened far away, and the event itself is never shown. A few pigeons scatter upward through the leaves, and a thermos and two small tea bowls sit on the table's edge. The palette is warm amber, honey-gold, and soft sage green, with small touches of Uzbek turquoise. The mood is clear and hopeful, as if clarity has just arrived.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The black and white chess pieces on the foreground board are cluttered, and some toppled pieces blur together, but they still read as an unfinished game.",
+          "The grandfather's hand wiping his eye is slightly blobby, but it reads as a gesture and connects to his arm.",
+          "The minaret in the background looks slightly tilted or warped, and the distant buildings are soft.",
+          "The viewpoint is closer to eye level than the steep low angle the prompt described. This is only a composition note."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.779,
+          "lit_share": 0.779
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 161581,
+        "output_tokens": 18620,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 6,
+        "input_tokens": 16882,
+        "output_tokens": 7888,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.1314
+    }
   }
 ]
