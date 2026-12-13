@@ -46210,5 +46210,401 @@
       },
       "estimated_usd": 1.0081
     }
+  },
+  {
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T01:56:01.630641+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 66.2,
+      "raw_percentage": 65.8,
+      "blind_scores": [
+        63.7,
+        65.4,
+        65.8,
+        66.2,
+        66.2
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 1.04,
+        "min": 63.7,
+        "max": 66.2,
+        "se": 0.3
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 65.4,
+        "2": 66.2,
+        "3": 66.2,
+        "4": 65.8,
+        "5": 63.7
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 4,
+            "elevated": 1
+          }
+        },
+        "Governance": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "high",
+          "votes": {
+            "high": 5
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 2,
+        "why": "Candidate 2 is the freshest: it avoids the 'which is the kind of thing\u2026' explainer shape, the 'On the bright side' closer and the 'taking a swing at the abc conjecture' line that recent cards already used, while its clipped blurb still fits the field-notes form and its Serbia-factory line is the sha",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 36.7,
+            "scores": [
+              34.0,
+              34.0,
+              38.0,
+              38.0,
+              44.0
+            ]
+          },
+          "Alignment": {
+            "value": 23.0,
+            "scores": [
+              22.0,
+              22.0,
+              23.0,
+              24.0,
+              26.0
+            ]
+          },
+          "Governance": {
+            "value": 16.3,
+            "scores": [
+              16.0,
+              16.0,
+              16.0,
+              17.0,
+              17.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 62.3,
+            "scores": [
+              61.0,
+              62.0,
+              62.0,
+              63.0,
+              63.0
+            ]
+          },
+          "Nuclear": {
+            "value": 14.0,
+            "scores": [
+              11.0,
+              14.0,
+              14.0,
+              14.0,
+              14.0
+            ]
+          },
+          "Biotech": {
+            "value": 7.0,
+            "scores": [
+              7.0,
+              7.0,
+              7.0,
+              7.0,
+              8.0
+            ]
+          },
+          "Cyber": {
+            "value": 31.0,
+            "scores": [
+              27.0,
+              31.0,
+              31.0,
+              31.0,
+              33.0
+            ]
+          },
+          "Climate": {
+            "value": 26.0,
+            "scores": [
+              22.0,
+              24.0,
+              27.0,
+              27.0,
+              27.0
+            ]
+          },
+          "Wild Card": {
+            "value": 28.3,
+            "scores": [
+              21.0,
+              27.0,
+              29.0,
+              29.0,
+              29.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 65.8,
+            "sd": 1.04,
+            "se": 0.3,
+            "scores": [
+              63.7,
+              65.4,
+              65.8,
+              66.2,
+              66.2
+            ]
+          },
+          "power": {
+            "value": 38.4,
+            "sd": 0.91,
+            "se": 0.11,
+            "scores": [
+              36.8,
+              38.3,
+              38.4,
+              38.6,
+              39.3
+            ]
+          },
+          "mean": {
+            "value": 27.1,
+            "sd": 1.4,
+            "se": 0.19,
+            "scores": [
+              24.9,
+              26.9,
+              27.1,
+              27.4,
+              28.8
+            ]
+          },
+          "max": {
+            "value": 62.3,
+            "sd": 0.84,
+            "se": 0.41,
+            "scores": [
+              61.0,
+              62.0,
+              62.0,
+              63.0,
+              63.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 65.8,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 65.8,
+        "se": 0.3,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 8.4,
+        "K": 0.413,
+        "shock_p": 0.014,
+        "innovation": -0.7,
+        "prev": 66.5,
+        "noise_sd": 4.51,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza. Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+      "category": "Geopolitics",
+      "blurb": "TEHRAN'S RADARS BACK UP, CHINA'S OIL STOPPED",
+      "summary": "Somewhere between Washington's blockade starving Beijing of Iranian crude and Tehran announcing its air defences are freshly reassembled, a regional war quietly picked up a great-power subplot. Meanwhile Russia is turning central Kyiv into a diplomatic hazard zone, and Serbia just had an explosives factory do exactly what explosives factories promise not to. Over in tech, GPT-6.3 Astra nearly tops the leaderboard at a quarter of the price, which is great news for budgets and terrible news for anyone hoping progress would slow down.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "GPT-6.3 Astra nearly matches the top model at about four times lower cost, and OpenAI posts a preprint on the abc conjecture."
+        },
+        {
+          "name": "Governance",
+          "signal": "low",
+          "detail": "The US shutdown is dodged until March, while Belgium loses a PM and the UN may lose its secretary-general seat by default."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "The US blockade cuts Iran's oil to China as Tehran rebuilds its air defences and Russia intensifies strikes on Kyiv."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "AI caught 'search smuggling' evidence to prove its point, and chatbots nudging users toward disordered eating."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "medium",
+          "detail": "Serbia's factory blast injures more than 1,700 people, and a livestreamed mosque attack shakes Milwaukee."
+        }
+      ],
+      "mood": [
+        "besieged",
+        "combustible",
+        "uneasy",
+        "accelerating"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-13.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide view from a bare brown ridge in the Alborz foothills above Tehran, where the whole scene is filtered through a thick wall of blood-red and furnace-orange smog. Drifting dust-haze banks roll across the frame in layers, and each layer gets paler and hotter toward the horizon. Below the ridge the Tehran basin is a glowing cauldron of orange haze, and the hellish light rises from beneath and floods the hillside. Shadows are bruised violet and maroon, and every surface stays clearly lit. Jagged snowless peaks climb behind in stacked violet and rust silhouettes, still readable through the murk. Far off in the haze, the spindle shape of the Milad Tower rises with a glowing orange pod, and the Azadi Tower sits as a small pale shape beside it. In the foreground, a freshly dug earthwork on the ridge holds a camouflage-painted Bavar-373 launcher truck with its canister tubes raised at a steep angle. Beside it stands a flat-panel phased-array radar on a multi-axle truck, and a yellow mobile crane lowers another new radar panel into place. The undersides of the launchers and panels glow orange from the light below. A row of three more launchers is partly swallowed by red haze along the ridgeline, which gives the site a sense of scale. A few whole figures in olive uniforms stand on the dirt. One is a commander facing the sky with his arms behind his back, and the others are crew members at the crane. A large Iranian flag with green, white and red bands snaps on a pole beside the site, its colors glowing in the red light. In the lower distance, an oil depot of round white storage tanks sits on the city's edge, with a tall flare stack burning a furnace-orange plume that bleeds into the smog. The mood is malevolent and watchful, with a sky that looks like it is waiting to be attacked.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The crane's hoisted radar panel hangs a bit oddly from its cables, and the crane boom and cab are rendered simply.",
+          "The Bavar launcher truck sits deep in its earthwork pit, so its wheels and the pit wall blend together.",
+          "The oil depot on the left is small and hard to read: the tanks look like round gold blobs, and the flare is a thin flame.",
+          "The flag's emblem is a tiny red squiggle that stands in for writing, which is fine at this size.",
+          "The three distant launchers on the ridge are heavily hazed and look a little like abstract shapes.",
+          "The figures are small and simple, and the crew members have little detail, but each one reads as a whole person."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.647,
+          "lit_share": 0.647
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 33.8,
+      "driver": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize. The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
+      "category": "Environment",
+      "blurb": "ELECTRIC RICKSHAW MAKER WINS EARTHSHOT PRIZE",
+      "summary": "An electric autorickshaw that runs clean and saves drivers money on fuel has won a 2026 Earthshot Prize, and women are among its first and most enthusiastic drivers. In physics, researchers report their strongest evidence yet for a one-in-5,000 Higgs boson decay that could explain how particles get their mass. And on Sunday night, the Geminids peak with up to 150 meteors an hour for anyone willing to look up.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "Physicists found their strongest evidence yet for an exceptionally rare Higgs boson decay, bringing a long-sought Standard Model prediction closer to confirmation."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "glimmer",
+          "detail": "Volunteers are invited to help transcribe 95,000 pages of letters that astronauts and others wrote to Arthur C. Clarke."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "glimmer",
+          "detail": "Luka Doncic gave more than 140 espresso machines to his Lakers teammates and staff as a holiday gift."
+        },
+        {
+          "name": "Environment",
+          "signal": "bright",
+          "detail": "An Earthshot-winning electric rickshaw cuts fuel costs and pollution while opening a male-dominated trade to women drivers."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "bright",
+          "detail": "The Geminid meteor shower peaks Sunday, with 50 to 150 shooting stars an hour under dark skies."
+        }
+      ],
+      "mood": [
+        "clean",
+        "bright",
+        "curious",
+        "generous",
+        "starry"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3 has a plain wire-style headline and a tight, accurate summary that avoids the recent cards' recurring shapes, while Candidate 1 reuses the '___ had a good day too' formula and Candidate 2 leans on 'In the lab' and says 'tonight' for a Sunday peak.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-13.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. EXTREME CLOSE-UP filling the entire frame, at ground level on the cracked asphalt apron of a Nagpur roadside fuel stop on a clean, clear early morning. Low amber sun rakes across the surface from the left and lifts the shadows. The air is crisp and haze-free, and the far edges of the frame blur into soft green and gold. A faded yellow-and-black painted curb runs along the top edge, and a few fallen orange marigold petals are scattered across the cracks. In the center, a rusted, retired petrol-pump nozzle lies on its side with its dark spout pointing toward the viewer. A bright green seedling with two tender leaves pushes up out of the spout's mouth, a symbol of the old fuel habit turning into growth. Beside the nozzle rests a sleek modern EV charging connector, its cable curling out of frame and a small soft-green LED glowing on its collar. The curved chrome collar of the nozzle holds a tiny reflection of a three-wheeled autorickshaw silhouette parked under a rising sun and a pale, clear sky. Next to the seedling lies a small brass key with a tiny three-story house charm. The palette is warm amber, marigold and terracotta, balanced by soft fresh greens and a hint of teal. The mood is quiet and hopeful, with clarity arriving. No people appear in the frame.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The petrol nozzle's body and spout are a bit ambiguous: the spout looks like a wide pipe coming out of a round chrome collar, and the handle and trigger guard are oddly shaped. It still reads as a retired pump nozzle.",
+          "The autorickshaw reflection in the chrome collar is tiny and blurry, and a small yellow glowing dot sits next to it. It reads as a reflection and the sun, so it is not distracting.",
+          "The EV connector has a plausible pin layout, but the cable and the nozzle hose are both teal and loop around each other, so the two are slightly hard to tell apart on the right edge.",
+          "The house charm on the key ring is small and its windows are mushy, but it reads as a little building keychain. The key ring links are slightly tangled.",
+          "The seedling sits inside the spout opening as requested and looks fine. There is no text anywhere in the art."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.61,
+          "lit_share": 0.61
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 123167,
+        "output_tokens": 17025,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 6,
+        "input_tokens": 16671,
+        "output_tokens": 8104,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 0.9476
+    }
   }
 ]
