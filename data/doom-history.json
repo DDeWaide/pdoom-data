@@ -46606,5 +46606,405 @@
       },
       "estimated_usd": 0.9476
     }
+  },
+  {
+    "date": "2026-12-14",
+    "generated_at": "2026-12-14T01:41:43.995399+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 65.8,
+      "raw_percentage": 65.2,
+      "blind_scores": [
+        64.8,
+        65.2,
+        65.2,
+        65.3,
+        66.3
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 0.56,
+        "min": 64.8,
+        "max": 66.3,
+        "se": 0.04
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 65.2,
+        "2": 66.3,
+        "3": 65.3,
+        "4": 65.2,
+        "5": 64.8
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Governance": {
+          "signal": "low",
+          "votes": {
+            "low": 4,
+            "medium": 1
+          }
+        },
+        "Geopolitics": {
+          "signal": "high",
+          "votes": {
+            "high": 5
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "medium",
+          "votes": {
+            "medium": 4,
+            "low": 1
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1 wears the dry-understatement directive best: 'A MATTER OF OPINION' and 'contested combustion' say the enormous thing quietly, and it avoids Candidate 2's 'somewhere' opening, which echoes yesterday's card, and Candidate 3's reused Israel prime-minister beat.",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 22.3,
+            "scores": [
+              22.0,
+              22.0,
+              22.0,
+              23.0,
+              26.0
+            ]
+          },
+          "Alignment": {
+            "value": 25.0,
+            "scores": [
+              21.0,
+              23.0,
+              26.0,
+              26.0,
+              26.0
+            ]
+          },
+          "Governance": {
+            "value": 16.7,
+            "scores": [
+              14.0,
+              15.0,
+              17.0,
+              18.0,
+              21.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 63.0,
+            "scores": [
+              63.0,
+              63.0,
+              63.0,
+              63.0,
+              64.0
+            ]
+          },
+          "Nuclear": {
+            "value": 14.0,
+            "scores": [
+              11.0,
+              14.0,
+              14.0,
+              14.0,
+              17.0
+            ]
+          },
+          "Biotech": {
+            "value": 12.3,
+            "scores": [
+              10.0,
+              11.0,
+              13.0,
+              13.0,
+              13.0
+            ]
+          },
+          "Cyber": {
+            "value": 9.0,
+            "scores": [
+              8.0,
+              9.0,
+              9.0,
+              9.0,
+              9.0
+            ]
+          },
+          "Climate": {
+            "value": 29.0,
+            "scores": [
+              24.0,
+              28.0,
+              28.0,
+              31.0,
+              31.0
+            ]
+          },
+          "Wild Card": {
+            "value": 21.3,
+            "scores": [
+              19.0,
+              21.0,
+              21.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 65.2,
+            "sd": 0.56,
+            "se": 0.04,
+            "scores": [
+              64.8,
+              65.2,
+              65.2,
+              65.3,
+              66.3
+            ]
+          },
+          "power": {
+            "value": 37.4,
+            "sd": 0.37,
+            "se": 0.08,
+            "scores": [
+              37.0,
+              37.3,
+              37.3,
+              37.5,
+              38.0
+            ]
+          },
+          "mean": {
+            "value": 23.8,
+            "sd": 0.77,
+            "se": 0.12,
+            "scores": [
+              22.2,
+              23.7,
+              23.7,
+              24.0,
+              24.1
+            ]
+          },
+          "max": {
+            "value": 63.0,
+            "sd": 0.45,
+            "se": 0.0,
+            "scores": [
+              63.0,
+              63.0,
+              63.0,
+              63.0,
+              64.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 65.2,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 65.2,
+        "se": 0.04,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 7.88,
+        "K": 0.389,
+        "shock_p": 0.012,
+        "innovation": -1.0,
+        "prev": 66.2,
+        "noise_sd": 4.5,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz. Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+      "category": "Geopolitics",
+      "blurb": "FIVE TANKERS, A MATTER OF OPINION",
+      "summary": "Iran says five escorted tankers hit mines and burned in the Strait of Hormuz, and Washington says they didn't. That leaves the world's most important shipping lane in a state of contested combustion. Meanwhile BP's investors debate how to spend their Iran war windfall, and Dario Amodei calls AI 'unpredictable', which is at least one thing everyone today can agree on.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "Google's Nano Banana 3 makes faked photos trivially polished, and machines now out-write humanity's entire internet roughly twice a month."
+        },
+        {
+          "name": "Governance",
+          "signal": "low",
+          "detail": "The G20 gathers on a Trump golf course to hear that globalism is over, while a judge stops the renovations at a different course."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "Disputed mine strikes in Hormuz, fighting in Yemen and deaths in Gaza keep the Iran war burning at full intensity."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "Amodei warns that the people selling the chips and the software don't understand the systems they're scaling."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "medium",
+          "detail": "A Serbian explosives factory blast with no known cause has injured more than 1,700 people, and nobody can yet say why."
+        }
+      ],
+      "mood": [
+        "smoldering",
+        "contested",
+        "uneasy",
+        "waterlogged",
+        "deadpan"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-14.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide silhouette composition on the rocky Omani shore of the Musandam Peninsula near Khasab at dusk. The whole sky and the whole strait are a furnace of blood-red and molten-orange glare, with bruised violet in the cliff shadows. Jagged limestone fjord cliffs rise on the left and right, stepping back toward a hazy horizon. In the middle distance, across the glowing water, the low tan coast of Qeshm Island is outlined by a row of distant orange flames and thick black-violet smoke columns that rise and spread across the sky. A hellish red light floods up from the water's surface and backlights everything. Small wooden dhow fishing boats are pulled up on a pebbled beach in the foreground, their hulls rimmed in orange light. The glowing sea is dotted with the faint outline of a single round spiked mine bobbing near the shoreline. Standing whole at the water's edge in bold black-violet silhouette are two people: an older Omani fisherman in a long dishdasha and kuma cap, and a young boy beside him. The man holds a coiled net, the boy clutches his sleeve, and both stare out toward the burning horizon with stiff, frozen postures. The fisherman's shoulders are hunched and his head is slightly bowed. A tiny grey destroyer shape sits far off, backlit by the glare. The mood is malevolent and nothing feels safe. The sky and water are brightly lit with flat bands of crimson, furnace orange and hot gold, and the silhouettes stay crisp and readable at phone size.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The man and boy are very dark purple silhouettes with almost no facial detail. They still read clearly against the bright water.",
+          "The boy's hand holds the man's hand rather than clutching his sleeve as the prompt asked. It looks natural.",
+          "The coiled net the man holds looks like a woven basket or mesh bag. It is slightly ambiguous but plausible.",
+          "The spiked mine on the right is a dark blob with small spikes. It could pass for a buoy or a small boat, but it is readable enough.",
+          "The distant destroyer is a tiny dark shape and the Qeshm coast is a hazy strip. Both are low in detail, as intended.",
+          "The foreground boats overlap, with their oars and masts crossing. The shapes are a little busy but still read as beached dhows.",
+          "The man's head is not clearly bowed, and his cap is a pink-red patch. This is a small deviation from the prompt."
+        ],
+        "tone": {
+          "gain": 1.9,
+          "lit_before": 0.417,
+          "lit_share": 0.506
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 34.2,
+      "driver": "Scientists crack nature\u2019s secret recipe for a lifesaving cancer drug",
+      "category": "Medicine",
+      "blurb": "TOBACCO PLANTS BREW A CANCER DRUG",
+      "summary": "Taxol, one of medicine's most important cancer drugs, now has a complete biological recipe. Scientists mapped every step of how nature builds it and engineered tobacco plants to make it themselves, which could cut costs and put the drug within reach of far more patients. Elsewhere today, KAUST researchers unveiled a fabric that cools skin by up to 12\u00b0C, and three Somali aircraft touched down in Mogadishu to relaunch the country's national airline after 35 years.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "blazing",
+          "detail": "Researchers decoded the full pathway for producing taxol and turned ordinary tobacco plants into living factories for the lifesaving cancer drug."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "bright",
+          "detail": "Canada and India concluded a trade deal that will open up easier, more affordable trade between the two nations."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "Paralympian Muhammad Bilal now helps resettle newcomers in the U.S., greeting each one with the promise that 'you will have lots of opportunity.'"
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "A striking new wild cat, the first new cat species recorded in over a century, was identified in Bolivia after being mistaken for a stray on the road."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "bright",
+          "detail": "Somalia's national airline took flight again as three aircraft landed in Mogadishu to mark its return after 35 years."
+        }
+      ],
+      "mood": [
+        "triumphant",
+        "hopeful",
+        "ingenious",
+        "renewed",
+        "generous"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 2,
+        "why": "It ties Candidate 1 for the fewest bad-news hits and shares its triumphant one-verb headline, but its summary has more front-page swagger ('mapped every step of how nature builds it', 'within reach of far more patients'), while Candidate 3's two bad-news hits rule it out despite its sharper TAXOL bl",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-14.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. NIGHT SCENE inside a small, quiet family kitchen. The deep teal-black room is lit only by a low amber pendant lamp over a worn wooden table and by the soft green glow of a phone screen. Through the dark window behind the table, a few distant amber windows of a hospital tower glow in the night, and the shadows around the cabinets are deep and calm. On the table lies a folded newspaper, its front page dominated by a large illustration of a dark-green yew branch with bright red cup-shaped arils. Beside the branch, a luminous golden many-ringed molecule drifts into a chain of glowing stepping-stone shapes, like a handwritten recipe dissolving into DNA. The headline and article are only gray pixel bars, with no readable letters. A smartphone leans against a ceramic sugar bowl with its screen lit soft green. The screen shows a small tobacco seedling with a faint golden molecule glowing in one leaf. A steaming mug of tea sits at the table's edge, with a pair of reading glasses folded beside it. A soft knitted headscarf in sage green is draped over the back of an empty wooden chair, and a small glass jar of yew sprigs with red arils catches the amber lamplight on the windowsill. The palette is warm amber and soft green with gentle gold highlights, so the dark kitchen reads as shadows lifting and clarity arriving.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The newspaper's DNA helix and the yew branch are drawn straight onto the page, so the molecule reads more like a glowing doodle than a distinct 'many-ringed molecule' turning into DNA.",
+          "The newspaper's text is gray pixel bars with no readable letters, which fits the brief. The page edges and folds are a little muddled at the lower left.",
+          "The sugar bowl and phone sit close together and their outlines nearly touch, but they still read as separate objects.",
+          "The chair back and the draped green scarf blend together a bit in the dark, though the scarf is still recognizable.",
+          "The hospital tower in the window is faint and simplified, with a small cross on top. It reads fine as a distant building.",
+          "The phone screen shows a seedling with a faint golden ring, which is small and simple but clear enough."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.168,
+          "lit_share": 0.168
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 111675,
+        "output_tokens": 15140,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 7,
+        "input_tokens": 17843,
+        "output_tokens": 8843,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 0.8736
+    }
   }
 ]

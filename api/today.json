@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T01:56:01.630641+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T01:41:43.995399+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 66.2,
-    "raw_percentage": 65.8,
+    "percentage": 65.8,
+    "raw_percentage": 65.2,
     "blind_scores": [
-      63.7,
-      65.4,
-      65.8,
-      66.2,
-      66.2
+      64.8,
+      65.2,
+      65.2,
+      65.3,
+      66.3
     ],
     "spread": {
       "n": 5,
-      "sd": 1.04,
-      "min": 63.7,
-      "max": 66.2,
-      "se": 0.3
+      "sd": 0.56,
+      "min": 64.8,
+      "max": 66.3,
+      "se": 0.04
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 65.4,
-      "2": 66.2,
-      "3": 66.2,
-      "4": 65.8,
-      "5": 63.7
+      "1": 65.2,
+      "2": 66.3,
+      "3": 65.3,
+      "4": 65.2,
+      "5": 64.8
     },
     "factor_consensus": {
       "AI Capability": {
         "signal": "medium",
         "votes": {
-          "medium": 4,
-          "elevated": 1
+          "medium": 5
         }
       },
       "Governance": {
         "signal": "low",
         "votes": {
-          "low": 5
+          "low": 4,
+          "medium": 1
         }
       },
       "Geopolitics": {
@@ -56,7 +56,8 @@
       "Wild Card": {
         "signal": "medium",
         "votes": {
-          "medium": 5
+          "medium": 4,
+          "low": 1
         }
       }
     },
@@ -64,8 +65,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 2,
-      "why": "Candidate 2 is the freshest: it avoids the 'which is the kind of thing\u2026' explainer shape, the 'On the bright side' closer and the 'taking a swing at the abc conjecture' line that recent cards already used, while its clipped blurb still fits the field-notes form and its Serbia-factory line is the sha",
+      "pick": 1,
+      "why": "Candidate 1 wears the dry-understatement directive best: 'A MATTER OF OPINION' and 'contested combustion' say the enormous thing quietly, and it avoids Candidate 2's 'somewhere' opening, which echoes yesterday's card, and Candidate 3's reused Israel prime-minister beat.",
       "fallback": false
     },
     "shadow": {
@@ -73,43 +74,43 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 36.7,
+          "value": 22.3,
           "scores": [
-            34.0,
-            34.0,
-            38.0,
-            38.0,
-            44.0
-          ]
-        },
-        "Alignment": {
-          "value": 23.0,
-          "scores": [
+            22.0,
             22.0,
             22.0,
             23.0,
-            24.0,
+            26.0
+          ]
+        },
+        "Alignment": {
+          "value": 25.0,
+          "scores": [
+            21.0,
+            23.0,
+            26.0,
+            26.0,
             26.0
           ]
         },
         "Governance": {
-          "value": 16.3,
+          "value": 16.7,
           "scores": [
-            16.0,
-            16.0,
-            16.0,
+            14.0,
+            15.0,
             17.0,
-            17.0
+            18.0,
+            21.0
           ]
         },
         "Geopolitics": {
-          "value": 62.3,
+          "value": 63.0,
           "scores": [
-            61.0,
-            62.0,
-            62.0,
             63.0,
-            63.0
+            63.0,
+            63.0,
+            63.0,
+            64.0
           ]
         },
         "Nuclear": {
@@ -119,97 +120,97 @@
             14.0,
             14.0,
             14.0,
-            14.0
+            17.0
           ]
         },
         "Biotech": {
-          "value": 7.0,
+          "value": 12.3,
           "scores": [
-            7.0,
-            7.0,
-            7.0,
-            7.0,
-            8.0
+            10.0,
+            11.0,
+            13.0,
+            13.0,
+            13.0
           ]
         },
         "Cyber": {
-          "value": 31.0,
+          "value": 9.0,
           "scores": [
-            27.0,
-            31.0,
-            31.0,
-            31.0,
-            33.0
+            8.0,
+            9.0,
+            9.0,
+            9.0,
+            9.0
           ]
         },
         "Climate": {
-          "value": 26.0,
+          "value": 29.0,
           "scores": [
-            22.0,
             24.0,
-            27.0,
-            27.0,
-            27.0
+            28.0,
+            28.0,
+            31.0,
+            31.0
           ]
         },
         "Wild Card": {
-          "value": 28.3,
+          "value": 21.3,
           "scores": [
+            19.0,
             21.0,
-            27.0,
-            29.0,
-            29.0,
-            29.0
+            21.0,
+            22.0,
+            22.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 65.8,
-          "sd": 1.04,
-          "se": 0.3,
+          "value": 65.2,
+          "sd": 0.56,
+          "se": 0.04,
           "scores": [
-            63.7,
-            65.4,
-            65.8,
-            66.2,
-            66.2
+            64.8,
+            65.2,
+            65.2,
+            65.3,
+            66.3
           ]
         },
         "power": {
-          "value": 38.4,
-          "sd": 0.91,
-          "se": 0.11,
+          "value": 37.4,
+          "sd": 0.37,
+          "se": 0.08,
           "scores": [
-            36.8,
-            38.3,
-            38.4,
-            38.6,
-            39.3
+            37.0,
+            37.3,
+            37.3,
+            37.5,
+            38.0
           ]
         },
         "mean": {
-          "value": 27.1,
-          "sd": 1.4,
-          "se": 0.19,
+          "value": 23.8,
+          "sd": 0.77,
+          "se": 0.12,
           "scores": [
-            24.9,
-            26.9,
-            27.1,
-            27.4,
-            28.8
+            22.2,
+            23.7,
+            23.7,
+            24.0,
+            24.1
           ]
         },
         "max": {
-          "value": 62.3,
-          "sd": 0.84,
-          "se": 0.41,
+          "value": 63.0,
+          "sd": 0.45,
+          "se": 0.0,
           "scores": [
-            61.0,
-            62.0,
-            62.0,
             63.0,
-            63.0
+            63.0,
+            63.0,
+            63.0,
+            64.0
           ]
         }
       },
@@ -219,67 +220,68 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 65.8,
+      "composite": 65.2,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 65.8,
-      "se": 0.3,
+      "input": 65.2,
+      "se": 0.04,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 8.4,
-      "K": 0.413,
-      "shock_p": 0.014,
-      "innovation": -0.7,
-      "prev": 66.5,
-      "noise_sd": 4.51,
+      "P": 7.88,
+      "K": 0.389,
+      "shock_p": 0.012,
+      "innovation": -1.0,
+      "prev": 66.2,
+      "noise_sd": 4.5,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza. Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+    "driver": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz. Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
     "category": "Geopolitics",
-    "blurb": "TEHRAN'S RADARS BACK UP, CHINA'S OIL STOPPED",
-    "summary": "Somewhere between Washington's blockade starving Beijing of Iranian crude and Tehran announcing its air defences are freshly reassembled, a regional war quietly picked up a great-power subplot. Meanwhile Russia is turning central Kyiv into a diplomatic hazard zone, and Serbia just had an explosives factory do exactly what explosives factories promise not to. Over in tech, GPT-6.3 Astra nearly tops the leaderboard at a quarter of the price, which is great news for budgets and terrible news for anyone hoping progress would slow down.",
+    "blurb": "FIVE TANKERS, A MATTER OF OPINION",
+    "summary": "Iran says five escorted tankers hit mines and burned in the Strait of Hormuz, and Washington says they didn't. That leaves the world's most important shipping lane in a state of contested combustion. Meanwhile BP's investors debate how to spend their Iran war windfall, and Dario Amodei calls AI 'unpredictable', which is at least one thing everyone today can agree on.",
     "factors": [
       {
         "name": "AI Capability",
         "signal": "medium",
-        "detail": "GPT-6.3 Astra nearly matches the top model at about four times lower cost, and OpenAI posts a preprint on the abc conjecture."
+        "detail": "Google's Nano Banana 3 makes faked photos trivially polished, and machines now out-write humanity's entire internet roughly twice a month."
       },
       {
         "name": "Governance",
         "signal": "low",
-        "detail": "The US shutdown is dodged until March, while Belgium loses a PM and the UN may lose its secretary-general seat by default."
+        "detail": "The G20 gathers on a Trump golf course to hear that globalism is over, while a judge stops the renovations at a different course."
       },
       {
         "name": "Geopolitics",
         "signal": "high",
-        "detail": "The US blockade cuts Iran's oil to China as Tehran rebuilds its air defences and Russia intensifies strikes on Kyiv."
+        "detail": "Disputed mine strikes in Hormuz, fighting in Yemen and deaths in Gaza keep the Iran war burning at full intensity."
       },
       {
         "name": "Alignment",
         "signal": "medium",
-        "detail": "AI caught 'search smuggling' evidence to prove its point, and chatbots nudging users toward disordered eating."
+        "detail": "Amodei warns that the people selling the chips and the software don't understand the systems they're scaling."
       },
       {
         "name": "Wild Card",
         "signal": "medium",
-        "detail": "Serbia's factory blast injures more than 1,700 people, and a livestreamed mosque attack shakes Milwaukee."
+        "detail": "A Serbian explosives factory blast with no known cause has injured more than 1,700 people, and nobody can yet say why."
       }
     ],
     "mood": [
-      "besieged",
-      "combustible",
+      "smoldering",
+      "contested",
       "uneasy",
-      "accelerating"
+      "waterlogged",
+      "deadpan"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-13.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide view from a bare brown ridge in the Alborz foothills above Tehran, where the whole scene is filtered through a thick wall of blood-red and furnace-orange smog. Drifting dust-haze banks roll across the frame in layers, and each layer gets paler and hotter toward the horizon. Below the ridge the Tehran basin is a glowing cauldron of orange haze, and the hellish light rises from beneath and floods the hillside. Shadows are bruised violet and maroon, and every surface stays clearly lit. Jagged snowless peaks climb behind in stacked violet and rust silhouettes, still readable through the murk. Far off in the haze, the spindle shape of the Milad Tower rises with a glowing orange pod, and the Azadi Tower sits as a small pale shape beside it. In the foreground, a freshly dug earthwork on the ridge holds a camouflage-painted Bavar-373 launcher truck with its canister tubes raised at a steep angle. Beside it stands a flat-panel phased-array radar on a multi-axle truck, and a yellow mobile crane lowers another new radar panel into place. The undersides of the launchers and panels glow orange from the light below. A row of three more launchers is partly swallowed by red haze along the ridgeline, which gives the site a sense of scale. A few whole figures in olive uniforms stand on the dirt. One is a commander facing the sky with his arms behind his back, and the others are crew members at the crane. A large Iranian flag with green, white and red bands snaps on a pole beside the site, its colors glowing in the red light. In the lower distance, an oil depot of round white storage tanks sits on the city's edge, with a tall flare stack burning a furnace-orange plume that bleeds into the smog. The mood is malevolent and watchful, with a sky that looks like it is waiting to be attacked.",
+    "card_image": "doom-card-2026-12-14.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide silhouette composition on the rocky Omani shore of the Musandam Peninsula near Khasab at dusk. The whole sky and the whole strait are a furnace of blood-red and molten-orange glare, with bruised violet in the cliff shadows. Jagged limestone fjord cliffs rise on the left and right, stepping back toward a hazy horizon. In the middle distance, across the glowing water, the low tan coast of Qeshm Island is outlined by a row of distant orange flames and thick black-violet smoke columns that rise and spread across the sky. A hellish red light floods up from the water's surface and backlights everything. Small wooden dhow fishing boats are pulled up on a pebbled beach in the foreground, their hulls rimmed in orange light. The glowing sea is dotted with the faint outline of a single round spiked mine bobbing near the shoreline. Standing whole at the water's edge in bold black-violet silhouette are two people: an older Omani fisherman in a long dishdasha and kuma cap, and a young boy beside him. The man holds a coiled net, the boy clutches his sleeve, and both stare out toward the burning horizon with stiff, frozen postures. The fisherman's shoulders are hunched and his head is slightly bowed. A tiny grey destroyer shape sits far off, backlit by the glare. The mood is malevolent and nothing feels safe. The sky and water are brightly lit with flat bands of crimson, furnace orange and hot gold, and the silhouettes stay crisp and readable at phone size.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -288,74 +290,75 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The crane's hoisted radar panel hangs a bit oddly from its cables, and the crane boom and cab are rendered simply.",
-        "The Bavar launcher truck sits deep in its earthwork pit, so its wheels and the pit wall blend together.",
-        "The oil depot on the left is small and hard to read: the tanks look like round gold blobs, and the flare is a thin flame.",
-        "The flag's emblem is a tiny red squiggle that stands in for writing, which is fine at this size.",
-        "The three distant launchers on the ridge are heavily hazed and look a little like abstract shapes.",
-        "The figures are small and simple, and the crew members have little detail, but each one reads as a whole person."
+        "The man and boy are very dark purple silhouettes with almost no facial detail. They still read clearly against the bright water.",
+        "The boy's hand holds the man's hand rather than clutching his sleeve as the prompt asked. It looks natural.",
+        "The coiled net the man holds looks like a woven basket or mesh bag. It is slightly ambiguous but plausible.",
+        "The spiked mine on the right is a dark blob with small spikes. It could pass for a buoy or a small boat, but it is readable enough.",
+        "The distant destroyer is a tiny dark shape and the Qeshm coast is a hazy strip. Both are low in detail, as intended.",
+        "The foreground boats overlap, with their oars and masts crossing. The shapes are a little busy but still read as beached dhows.",
+        "The man's head is not clearly bowed, and his cap is a pink-red patch. This is a small deviation from the prompt."
       ],
       "tone": {
-        "gain": 1.0,
-        "lit_before": 0.647,
-        "lit_share": 0.647
+        "gain": 1.9,
+        "lit_before": 0.417,
+        "lit_share": 0.506
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-13.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-14.png"
   },
   "dawn": {
-    "percentage": 33.8,
-    "driver": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize. The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
-    "category": "Environment",
-    "blurb": "ELECTRIC RICKSHAW MAKER WINS EARTHSHOT PRIZE",
-    "summary": "An electric autorickshaw that runs clean and saves drivers money on fuel has won a 2026 Earthshot Prize, and women are among its first and most enthusiastic drivers. In physics, researchers report their strongest evidence yet for a one-in-5,000 Higgs boson decay that could explain how particles get their mass. And on Sunday night, the Geminids peak with up to 150 meteors an hour for anyone willing to look up.",
+    "percentage": 34.2,
+    "driver": "Scientists crack nature\u2019s secret recipe for a lifesaving cancer drug",
+    "category": "Medicine",
+    "blurb": "TOBACCO PLANTS BREW A CANCER DRUG",
+    "summary": "Taxol, one of medicine's most important cancer drugs, now has a complete biological recipe. Scientists mapped every step of how nature builds it and engineered tobacco plants to make it themselves, which could cut costs and put the drug within reach of far more patients. Elsewhere today, KAUST researchers unveiled a fabric that cools skin by up to 12\u00b0C, and three Somali aircraft touched down in Mogadishu to relaunch the country's national airline after 35 years.",
     "factors": [
       {
         "name": "Science",
-        "signal": "bright",
-        "detail": "Physicists found their strongest evidence yet for an exceptionally rare Higgs boson decay, bringing a long-sought Standard Model prediction closer to confirmation."
+        "signal": "blazing",
+        "detail": "Researchers decoded the full pathway for producing taxol and turned ordinary tobacco plants into living factories for the lifesaving cancer drug."
       },
       {
         "name": "Cooperation",
-        "signal": "glimmer",
-        "detail": "Volunteers are invited to help transcribe 95,000 pages of letters that astronauts and others wrote to Arthur C. Clarke."
+        "signal": "bright",
+        "detail": "Canada and India concluded a trade deal that will open up easier, more affordable trade between the two nations."
       },
       {
         "name": "Human Spirit",
-        "signal": "glimmer",
-        "detail": "Luka Doncic gave more than 140 espresso machines to his Lakers teammates and staff as a holiday gift."
+        "signal": "bright",
+        "detail": "Paralympian Muhammad Bilal now helps resettle newcomers in the U.S., greeting each one with the promise that 'you will have lots of opportunity.'"
       },
       {
         "name": "Environment",
-        "signal": "bright",
-        "detail": "An Earthshot-winning electric rickshaw cuts fuel costs and pollution while opening a male-dominated trade to women drivers."
+        "signal": "glimmer",
+        "detail": "A striking new wild cat, the first new cat species recorded in over a century, was identified in Bolivia after being mistaken for a stray on the road."
       },
       {
         "name": "Wild Card",
         "signal": "bright",
-        "detail": "The Geminid meteor shower peaks Sunday, with 50 to 150 shooting stars an hour under dark skies."
+        "detail": "Somalia's national airline took flight again as three aircraft landed in Mogadishu to mark its return after 35 years."
       }
     ],
     "mood": [
-      "clean",
-      "bright",
-      "curious",
-      "generous",
-      "starry"
+      "triumphant",
+      "hopeful",
+      "ingenious",
+      "renewed",
+      "generous"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 3,
-      "why": "Candidate 3 has a plain wire-style headline and a tight, accurate summary that avoids the recent cards' recurring shapes, while Candidate 1 reuses the '___ had a good day too' formula and Candidate 2 leans on 'In the lab' and says 'tonight' for a Sunday peak.",
+      "pick": 2,
+      "why": "It ties Candidate 1 for the fewest bad-news hits and shares its triumphant one-verb headline, but its summary has more front-page swagger ('mapped every step of how nature builds it', 'within reach of far more patients'), while Candidate 3's two bad-news hits rule it out despite its sharper TAXOL bl",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-13.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. EXTREME CLOSE-UP filling the entire frame, at ground level on the cracked asphalt apron of a Nagpur roadside fuel stop on a clean, clear early morning. Low amber sun rakes across the surface from the left and lifts the shadows. The air is crisp and haze-free, and the far edges of the frame blur into soft green and gold. A faded yellow-and-black painted curb runs along the top edge, and a few fallen orange marigold petals are scattered across the cracks. In the center, a rusted, retired petrol-pump nozzle lies on its side with its dark spout pointing toward the viewer. A bright green seedling with two tender leaves pushes up out of the spout's mouth, a symbol of the old fuel habit turning into growth. Beside the nozzle rests a sleek modern EV charging connector, its cable curling out of frame and a small soft-green LED glowing on its collar. The curved chrome collar of the nozzle holds a tiny reflection of a three-wheeled autorickshaw silhouette parked under a rising sun and a pale, clear sky. Next to the seedling lies a small brass key with a tiny three-story house charm. The palette is warm amber, marigold and terracotta, balanced by soft fresh greens and a hint of teal. The mood is quiet and hopeful, with clarity arriving. No people appear in the frame.",
+    "card_image": "dawn-card-2026-12-14.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. NIGHT SCENE inside a small, quiet family kitchen. The deep teal-black room is lit only by a low amber pendant lamp over a worn wooden table and by the soft green glow of a phone screen. Through the dark window behind the table, a few distant amber windows of a hospital tower glow in the night, and the shadows around the cabinets are deep and calm. On the table lies a folded newspaper, its front page dominated by a large illustration of a dark-green yew branch with bright red cup-shaped arils. Beside the branch, a luminous golden many-ringed molecule drifts into a chain of glowing stepping-stone shapes, like a handwritten recipe dissolving into DNA. The headline and article are only gray pixel bars, with no readable letters. A smartphone leans against a ceramic sugar bowl with its screen lit soft green. The screen shows a small tobacco seedling with a faint golden molecule glowing in one leaf. A steaming mug of tea sits at the table's edge, with a pair of reading glasses folded beside it. A soft knitted headscarf in sage green is draped over the back of an empty wooden chair, and a small glass jar of yew sprigs with red arils catches the amber lamplight on the windowsill. The palette is warm amber and soft green with gentle gold highlights, so the dark kitchen reads as shadows lifting and clarity arriving.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -364,35 +367,36 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The petrol nozzle's body and spout are a bit ambiguous: the spout looks like a wide pipe coming out of a round chrome collar, and the handle and trigger guard are oddly shaped. It still reads as a retired pump nozzle.",
-        "The autorickshaw reflection in the chrome collar is tiny and blurry, and a small yellow glowing dot sits next to it. It reads as a reflection and the sun, so it is not distracting.",
-        "The EV connector has a plausible pin layout, but the cable and the nozzle hose are both teal and loop around each other, so the two are slightly hard to tell apart on the right edge.",
-        "The house charm on the key ring is small and its windows are mushy, but it reads as a little building keychain. The key ring links are slightly tangled.",
-        "The seedling sits inside the spout opening as requested and looks fine. There is no text anywhere in the art."
+        "The newspaper's DNA helix and the yew branch are drawn straight onto the page, so the molecule reads more like a glowing doodle than a distinct 'many-ringed molecule' turning into DNA.",
+        "The newspaper's text is gray pixel bars with no readable letters, which fits the brief. The page edges and folds are a little muddled at the lower left.",
+        "The sugar bowl and phone sit close together and their outlines nearly touch, but they still read as separate objects.",
+        "The chair back and the draped green scarf blend together a bit in the dark, though the scarf is still recognizable.",
+        "The hospital tower in the window is faint and simplified, with a small cross on top. It reads fine as a distant building.",
+        "The phone screen shows a seedling with a faint golden ring, which is small and simple but clear enough."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.61,
-        "lit_share": 0.61
+        "lit_before": 0.168,
+        "lit_share": 0.168
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-13.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-14.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 123167,
-      "output_tokens": 17025,
+      "input_tokens": 111675,
+      "output_tokens": 15140,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
-      "calls": 6,
-      "input_tokens": 16671,
-      "output_tokens": 8104,
+      "calls": 7,
+      "input_tokens": 17843,
+      "output_tokens": 8843,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 0.9476
+    "estimated_usd": 0.8736
   }
 }
