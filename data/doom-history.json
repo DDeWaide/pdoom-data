@@ -47006,5 +47006,403 @@
       },
       "estimated_usd": 0.8736
     }
+  },
+  {
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T07:29:11.572745+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 63.6,
+      "raw_percentage": 58.7,
+      "blind_scores": [
+        57.1,
+        57.3,
+        59.1,
+        59.8,
+        60.3
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 1.45,
+        "min": 57.1,
+        "max": 60.3,
+        "se": 0.95
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 57.3,
+        "2": 60.3,
+        "3": 59.1,
+        "4": 57.1,
+        "5": 59.8
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 3,
+            "medium": 2
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 4,
+            "low": 1
+          }
+        },
+        "Geopolitics": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 5
+          }
+        },
+        "Alignment": {
+          "signal": "low",
+          "votes": {
+            "low": 3,
+            "medium": 2
+          }
+        },
+        "Wild Card": {
+          "signal": "medium",
+          "votes": {
+            "medium": 4,
+            "low": 1
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1 wears the sports-desk voice best, with a streak headline ('drops four straight') and a summary built on 'practice squad', 'timeout' and 'the game never really started', and it avoids the recent cards' stock moves, unlike Candidate 2's 'lovely right up until' and Candidate 3's tidy triple",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 40.3,
+            "scores": [
+              38.0,
+              38.0,
+              41.0,
+              42.0,
+              47.0
+            ]
+          },
+          "Alignment": {
+            "value": 18.3,
+            "scores": [
+              16.0,
+              17.0,
+              17.0,
+              21.0,
+              21.0
+            ]
+          },
+          "Governance": {
+            "value": 22.0,
+            "scores": [
+              19.0,
+              21.0,
+              22.0,
+              23.0,
+              26.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 55.0,
+            "scores": [
+              49.0,
+              53.0,
+              56.0,
+              56.0,
+              57.0
+            ]
+          },
+          "Nuclear": {
+            "value": 8.7,
+            "scores": [
+              7.0,
+              8.0,
+              9.0,
+              9.0,
+              10.0
+            ]
+          },
+          "Biotech": {
+            "value": 7.0,
+            "scores": [
+              6.0,
+              7.0,
+              7.0,
+              7.0,
+              9.0
+            ]
+          },
+          "Cyber": {
+            "value": 53.0,
+            "scores": [
+              51.0,
+              52.0,
+              53.0,
+              54.0,
+              54.0
+            ]
+          },
+          "Climate": {
+            "value": 11.0,
+            "scores": [
+              11.0,
+              11.0,
+              11.0,
+              11.0,
+              11.0
+            ]
+          },
+          "Wild Card": {
+            "value": 22.3,
+            "scores": [
+              19.0,
+              21.0,
+              23.0,
+              23.0,
+              23.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 58.7,
+            "sd": 1.45,
+            "se": 0.95,
+            "scores": [
+              57.1,
+              57.3,
+              59.1,
+              59.8,
+              60.3
+            ]
+          },
+          "power": {
+            "value": 38.7,
+            "sd": 1.19,
+            "se": 0.37,
+            "scores": [
+              37.0,
+              38.2,
+              38.7,
+              39.2,
+              40.2
+            ]
+          },
+          "mean": {
+            "value": 26.1,
+            "sd": 1.17,
+            "se": 0.57,
+            "scores": [
+              25.3,
+              25.3,
+              26.3,
+              26.8,
+              28.1
+            ]
+          },
+          "max": {
+            "value": 55.3,
+            "sd": 1.34,
+            "se": 0.82,
+            "scores": [
+              54.0,
+              54.0,
+              56.0,
+              56.0,
+              57.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 58.7,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 58.7,
+        "se": 0.95,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 6.41,
+        "K": 0.303,
+        "shock_p": 0.001,
+        "innovation": -7.1,
+        "prev": 65.8,
+        "noise_sd": 4.6,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "Australia\u2019s week of cyber chaos is a taste of things to come. A wave of crippling cyberattacks targeting Australia\u2019s largest food retailer, a major bank, government agencies and the national postal service illustrates how many organisations are vulnerable to criminals aided by AI",
+      "category": "Cyber",
+      "blurb": "AUSTRALIA DROPS FOUR STRAIGHT TO HACKERS",
+      "summary": "Grocer, bank, government, post office: Australia spent a week as the hackers' practice squad, and New Scientist calls it a preview rather than a fluke. Meanwhile OpenAI knocked off Schanuel's conjecture decades early, then handed ChatGPT the mouse via Skydive, which is a fun pairing alongside a Microsoft outage that grounded IndiGo. Trump's six-day Christmas ceasefire for Ukraine is the closest thing to a timeout, and Putin used his G20 airtime to insist the game never really started.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "A decades-ahead math proof, Skydive, Gemini Agent and DeepSeek-v4.1 all landed on the same day."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "The G20 splits on AI rules while ASML export curbs and open-model ID checks pick up heat."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "elevated",
+          "detail": "Ukraine's war rolls on under a promised six-day holiday ceasefire, with Iran and Nigeria still bleeding in the background."
+        },
+        {
+          "name": "Alignment",
+          "signal": "low",
+          "detail": "'Agency' is the word of the year, and a runaway CLI writing 287 GB is the season's mascot."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "Deadly quake in Gansu, a Serbian factory blast and a West Bengal mine disaster round out a rough day."
+        }
+      ],
+      "mood": [
+        "breached",
+        "accelerating",
+        "uneasy",
+        "festive-ish",
+        "rattled"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-15.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. An extreme low-angle ground-level view from the polished floor of a Woolworths fresh food aisle in Sydney, looking up at towering bare produce racks and open-front meat chillers that loom overhead like cliffs. The whole store is flooded with blood-red and furnace-orange glare pouring upward from the floor and from the chiller cases, with bruised violet shadows between the shelves and a hot orange-red ceiling of rows of fluorescent strip lights. The tilted vegetable stands are stripped bare, showing only green plastic grass lining, misting rails and rows of price tickets above nothing. The steel shelves of the chillers are empty except for a few lonely polystyrene trays and crumpled absorbent pads. A big green hanging \"fresh food\" sign, drawn as a blank green banner with a white apple-W emblem, hangs crooked from the ceiling. In the middle distance, a small cluster of whole Australian shoppers in singlets, shorts, sunhats and thongs stand with green reusable bags and empty trolleys, staring up at the bare racks. A uniformed Woolworths staff member in a green apron stands whole beside a rack of nothing, arms spread helplessly. Beyond the glass shopfront at the end of the aisle, a white delivery truck idles at a closed loading dock under a hellish orange-red sky. A single self-checkout screen glows with a red error symbol and a warning-amber triangle. Menacing, brightly lit, everything in plain view.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The camera is at normal eye level, not the extreme low angle the prompt described. This doesn't hurt how the image reads.",
+          "The right-hand meat chillers still look fairly stocked with pale trays, so they read as less empty than the left produce racks.",
+          "The delivery truck beyond the glass is hard to make out. It looks more like two lit panels with logos than a truck at a loading dock.",
+          "The shoppers in the middle distance overlap, and the fourth one is partly hidden behind the third. They still read as separate people.",
+          "The self-checkout screen uses only a red X and an amber warning triangle, with no text. That is fine and clear."
+        ],
+        "tone": {
+          "gain": 1.37,
+          "lit_before": 0.454,
+          "lit_share": 0.506
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 36.4,
+      "driver": "Somalia\u2019s national airline takes off again 35 years after outbreak of civil war. Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines\u2019 return to serviceSomali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.After a ceremony at Aden Abdulle international airport in the capital, ",
+      "category": "Human Spirit",
+      "blurb": "MOGADISHU SENDS ITS OWN WINGS ALOFT ONCE MORE",
+      "summary": "Somali Airlines is flying again: after a ceremony at Mogadishu's Aden Abdulle airport, the national carrier's inaugural passenger flight lifted off for Nairobi, its first in 35 years. A generation of Somalis can now board a plane bearing their own country's name. Elsewhere, high school students from across the US built prosthetic limbs as gifts for athletes at the Amputee Football World Cup, and Warren Buffett's will leaves at least $100,000 to every Berkshire Hathaway employee.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "Stanford researchers found that niobium phosphide wires conduct electricity better as they shrink, which could lead to smaller, faster and more energy-efficient computer chips."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "bright",
+          "detail": "Teenagers from schools across the US pooled their skills to build prosthetic limbs for athletes competing at the Amputee Football World Cup."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "blazing",
+          "detail": "Somali Airlines flew its first passengers in 35 years, from Mogadishu to Nairobi, restoring a proud national carrier."
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "Cosmic ray neutron sensors are giving farmers and land managers a precise new way to measure soil moisture and help crops thrive."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "bright",
+          "detail": "Warren Buffett's will gives every Berkshire Hathaway employee at least $100,000 and sends most of his fortune to charity."
+        }
+      ],
+      "mood": [
+        "soaring",
+        "homecoming",
+        "generous",
+        "proud",
+        "renewed"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3 avoids the 'HARK!'-style interjection used on 12-01, which Candidate 1's 'LO!' repeats, while still sounding grand and newsreel-like; it also names the story with the sharpest line ('a plane bearing their own country's name') and keeps its summary to good news only.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-15.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. INTERIOR SCENE inside the quiet departures hall of Aden Adde International Airport in Mogadishu on the morning after the relaunch, looking out through a tall glass wall and an open sliding doorway toward the apron. Clean, clear early morning light in warm amber and soft green: low amber sun streams across a pale terrazzo floor, shadows lifting and shortening, while soft green of palms and trimmed shrubs outside brightens the edges of the frame. Beyond the glass, a white-and-sky-blue Somali Airlines turboprop with visible propellers and a high wing sits parked on the sun-bleached tarmac, a single white star on its tail, with a fuel truck idle beside it. A faint Indian Ocean haze glows on the horizon. In the foreground hall: a cleaner in a pale uniform, fully visible, pushes a wide broom past rows of empty blue chairs, and fallen confetti and a few sky-blue paper streamers lie in small piles. A folded Somali flag, light blue with a white star, rests on a draped ceremony table beside a stack of unused boarding-pass holders and a ribbon that has been cut and left in a loose coil. A small vase of yellow flowers sits on the check-in counter. An elderly woman in a bright patterned dress and headscarf stands whole at the glass, quietly gazing out at the parked aircraft with a worn old suitcase at her side. The mood is calm, tender, and renewed, with clarity arriving after a long silence.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The fuel truck sits partly behind the plane's rear fuselage and wing, so the two shapes overlap a little awkwardly in the distance.",
+          "The turboprop's wings and the boarding stair near its nose are simplified and slightly muddled, but they read fine at phone size.",
+          "The cleaner's broom, the blue confetti and the ribbon coils are loosely drawn, but each still reads as what it is.",
+          "The glass wall, door frame and column cross in a busy way, but the perspective holds together."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.853,
+          "lit_share": 0.853
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 151189,
+        "output_tokens": 17489,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 6,
+        "input_tokens": 17963,
+        "output_tokens": 7340,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.0639
+    }
   }
 ]
