@@ -47802,5 +47802,411 @@
       },
       "estimated_usd": 1.0447
     }
+  },
+  {
+    "date": "2026-12-17",
+    "generated_at": "2026-12-17T10:38:02.914525+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 64.6,
+      "raw_percentage": 61.8,
+      "blind_scores": [
+        60.7,
+        61.7,
+        61.8,
+        61.9,
+        62.0
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 0.53,
+        "min": 60.7,
+        "max": 62.0,
+        "se": 0.07
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 61.8,
+        "2": 61.9,
+        "3": 62.0,
+        "4": 61.7,
+        "5": 60.7
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 4,
+            "elevated": 1
+          }
+        },
+        "Governance": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 4,
+            "medium": 1
+          }
+        },
+        "Geopolitics": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 5
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1 avoids the 'so the analog dangers are keeping up too' echo in 2 and the 'so the humans are\u2026' closer from yesterday's card in 3, and its blunt DRAG blurb plus the outnumbered-grown-ups-to-outnumbered-humans callback lands the tabloid directive with the sharpest wit.",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 38.0,
+            "scores": [
+              38.0,
+              38.0,
+              38.0,
+              38.0,
+              42.0
+            ]
+          },
+          "Alignment": {
+            "value": 29.0,
+            "scores": [
+              27.0,
+              27.0,
+              29.0,
+              31.0,
+              31.0
+            ]
+          },
+          "Governance": {
+            "value": 42.0,
+            "scores": [
+              38.0,
+              41.0,
+              42.0,
+              43.0,
+              43.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 58.0,
+            "scores": [
+              57.0,
+              58.0,
+              58.0,
+              58.0,
+              58.0
+            ]
+          },
+          "Nuclear": {
+            "value": 9.3,
+            "scores": [
+              9.0,
+              9.0,
+              9.0,
+              10.0,
+              13.0
+            ]
+          },
+          "Biotech": {
+            "value": 8.3,
+            "scores": [
+              7.0,
+              8.0,
+              8.0,
+              9.0,
+              11.0
+            ]
+          },
+          "Cyber": {
+            "value": 35.7,
+            "scores": [
+              33.0,
+              34.0,
+              36.0,
+              37.0,
+              41.0
+            ]
+          },
+          "Climate": {
+            "value": 21.0,
+            "scores": [
+              19.0,
+              19.0,
+              22.0,
+              22.0,
+              23.0
+            ]
+          },
+          "Wild Card": {
+            "value": 14.7,
+            "scores": [
+              14.0,
+              14.0,
+              14.0,
+              16.0,
+              16.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 61.8,
+            "sd": 0.53,
+            "se": 0.07,
+            "scores": [
+              60.7,
+              61.7,
+              61.8,
+              61.9,
+              62.0
+            ]
+          },
+          "power": {
+            "value": 38.2,
+            "sd": 0.48,
+            "se": 0.15,
+            "scores": [
+              37.6,
+              38.0,
+              38.1,
+              38.4,
+              38.9
+            ]
+          },
+          "mean": {
+            "value": 28.6,
+            "sd": 0.69,
+            "se": 0.27,
+            "scores": [
+              27.8,
+              28.3,
+              28.4,
+              29.0,
+              29.6
+            ]
+          },
+          "max": {
+            "value": 58.0,
+            "sd": 0.45,
+            "se": 0.0,
+            "scores": [
+              57.0,
+              58.0,
+              58.0,
+              58.0,
+              58.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 61.8,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 61.8,
+        "se": 0.07,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 8.59,
+        "K": 0.424,
+        "shock_p": 0.003,
+        "innovation": -4.8,
+        "prev": 66.6,
+        "noise_sd": 4.5,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development.",
+      "category": "Governance",
+      "blurb": "STATES DRAG AI GIANTS TO COURT",
+      "summary": "Four states have decided frontier AI belongs in the same legal drawer as dynamite and pet tigers, suing OpenAI, Anthropic, Google, Meta and SpaceX as 'ultrahazardous.' Meanwhile Washington is busy asking how $200m in Nvidia chips ends up in a California car chase, and Trump is offering Xi more of them. Add Israeli shells landing on UN peacekeepers and Allstate fending off round-the-clock AI attackers, and the grown-ups look badly outnumbered. Fittingly, so are the humans online, now that bots officially outnumber us.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "Mathematics was reportedly overrun by AI this year, and agents are now anticipating their users' needs before being asked."
+        },
+        {
+          "name": "Governance",
+          "signal": "elevated",
+          "detail": "Four states are suing to halt frontier AI development while the Nvidia smuggling scandal puts Lutnick in the Senate hot seat."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "elevated",
+          "detail": "The Iran war drags on, Israel killed four UN peacekeepers in Syria, and Cuba faces rising US military pressure."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "Singularity talk has gone mainstream, and lawmakers are now formally calling powerful AI a public-safety hazard."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "Nigeria went dark after a grid collapse and Houston sheltered in place from a chemical fire, but nothing is spiraling."
+        }
+      ],
+      "mood": [
+        "litigious",
+        "uneasy",
+        "outnumbered",
+        "smoldering"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-17.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no words, no antialiasing. An extreme close-up fills the whole frame with a crumpled newspaper front page lying on a sticky diner counter in Providence, Rhode Island. The paper is lit from below by a hellish furnace-orange glare spilling up from a glowing floor grate, and blood-red light floods every fold. Shadows are bruised violet and maroon, never black. The newspaper has no masthead and no headline: the top edge of the page is a plain folded strip of blank gray-beige newsprint, smudged and creased. The newspaper's top half is dominated by a large blocky pixel photo of a sprawling data-center campus with a giant yellow-orange radiation trefoil and a biohazard glyph burned into the sky above it. Below and beside the photo, the rest of the page is only smooth, blank, ink-smudged paper with a few flat gray rectangles and plain horizontal rule lines, with no letterforms of any kind. Beside the photo, a small halftone image shows two tiny figures in suits standing well apart, dwarfed by three looming monolithic server towers. A thick red marker circle is scrawled around the photo, and a gold anchor sticker, a Rhode Island emblem, is stuck to a corner. Resting on the paper is a chipped white diner mug of coffee, its surface reflecting a blood-red glowing server-rack window. At the top edge of the frame, a steel napkin dispenser mirrors a warped hazard-yellow sign on a server-room door, the sign blank except for a simple black-and-yellow diagonal stripe pattern and out of focus, with the door slightly ajar and a sickly orange light leaking out. A red emergency-stop button, its cable snapped and dangling, sits on the counter next to the mug. The whole frame is bright and saturated in blood red, furnace orange and hazard yellow, with violet shadows. The mood is malevolent and nothing is safe.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 2,
+        "used": 2,
+        "rejected": [
+          {
+            "image": 1,
+            "defects": [
+              "The newspaper masthead is large, readable gibberish. It reads roughly \"RNISFIALEE\" in big blocky letters across the top of the page. The prompt asked for no text, and a reader will notice the nonsense lettering right away.",
+              "A second, smaller headline block at the upper right of the page (\"BEAL1BES\" or similar) and the small caption headline at lower left (\"Pre....\") also show garbled pseudo-words that read as text."
+            ]
+          }
+        ],
+        "major": [],
+        "minor": [
+          "The napkin dispenser at top right shows a faint radiation trefoil on its face instead of a plain steel look, which is slightly odd but reads as a reflection or decal.",
+          "The hazard-stripe sign at the top is only a stripe pattern with no text, as intended; it reads clearly as a door or crate panel.",
+          "The red emergency-stop button is a squat orange button on a yellow box. Its cable runs off the frame and does not look visibly snapped.",
+          "The small pen or knife near the bottom of the paper is ambiguous.",
+          "The two tiny figures in the side halftone image are very small and indistinct, and the server towers look more like buildings.",
+          "The mug's coffee reflection looks like a window grid. This is acceptable.",
+          "The newspaper's text columns are only gray lines, with no legible writing, as intended."
+        ],
+        "tone": {
+          "gain": 1.13,
+          "lit_before": 0.477,
+          "lit_share": 0.509
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 35.4,
+      "driver": "Superconductor discovered that works at highest temperature yet. A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
+      "category": "Science",
+      "blurb": "ALMOST ICE WATER, ZERO RESISTANCE",
+      "summary": "A compound of hydrogen, lanthanum and scandium now carries electricity with perfect efficiency at temperatures close to the freezing point of water, the highest ever recorded for a superconductor and a real step toward lossless power. Elsewhere, X-rays, AI and a trace of lead in the ink are coaxing words out of the carbonized Herculaneum scrolls. At the University of Illinois, students answering Dial-a-Carol are singing requests down the phone line around the clock through finals week.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "blazing",
+          "detail": "A new hydrogen-lanthanum-scandium compound sets the temperature record for superconductivity, conducting perfectly near the freezing point of water."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "bright",
+          "detail": "India and the EU signed a landmark trade deal that opens markets and deepens ties between nearly two billion people."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "University of Illinois students keep the Dial-a-Carol tradition alive, taking carol requests by phone 24 hours a day during finals week."
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "NUS food scientists turned discarded red dragon fruit peel into a bread ingredient that boosts antioxidants and slows starch digestion."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "bright",
+          "detail": "Six rediscovered pages suggest Sir John Gage, one of Henry VIII's enforcers, quietly saved a manuscript he had been ordered to destroy."
+        }
+      ],
+      "mood": [
+        "electric",
+        "curious",
+        "festive",
+        "hopeful",
+        "wondering"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Its blurb 'ALMOST ICE WATER, ZERO RESISTANCE' best matches the terse two-beat field-notes form with a vivid physical image, and it closes on the concrete human detail of students singing carol requests down the phone line, while Candidate 2's blurb is wordier and Candidate 3 adds 'a little closer' f",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-17.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. SILHOUETTE COMPOSITION inside a high-pressure physics lab at clean early morning, where a tall frosted window wall glows with a huge sunrise of warm amber and soft green, and the whole room is lit by this strong backlight. The window frost is thawing in melting patterns at its lower edge, and past it a faint city skyline with power pylons stands in pale green haze. In the foreground, on a long lab bench, a diamond anvil cell is a small clamp-like metal device, drawn in dark silhouette with two diamond points meeting, and a single tiny golden spark glows at the gap between them. A thin unbroken thread of amber light runs from the spark across the room and out through the window toward the distant pylons, staying equally bright the whole way. Two whole researchers, both fully visible, stand in black silhouette on either side of the bench. One is a woman in a lab coat and safety glasses leaning toward the cell with a hand raised to her mouth in quiet disbelief. The other is an older man, standing upright and watching the glowing thread. Behind them a monitor shows a resistance curve as a bright amber line that falls like a cliff to a flat zero line. Three thin beams of golden light enter the room from the window and converge on the spark. Prismatic flecks of light scatter over the bench. The palette is warm amber, honey gold and soft sage green, with deep olive-brown silhouettes, and the shadows are lifting to a clear, hopeful calm.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The frost at the lower edge of the window looks like spiky grass or a jagged mountain range, so it doesn't clearly read as thawing frost.",
+          "The golden beams cross the window glass and the room at odd angles. One beam goes from the spark to the right and another rises toward the pylons, so the \"thread\" is a bit hard to follow.",
+          "The older man's face is a dark, slightly blobby profile, and his hands clasped behind his back are barely readable. This is acceptable in silhouette.",
+          "The woman's lab coat and the bench area around her hand on the tabletop blend together in the dark tones. They are still readable as separate shapes.",
+          "The monitor is cropped by the left edge and its curve is small. This is fine, and the screen carries no text."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.577,
+          "lit_share": 0.577
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 155807,
+        "output_tokens": 17859,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 8,
+        "input_tokens": 21258,
+        "output_tokens": 8413,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.1071
+    }
   }
 ]

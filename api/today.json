@@ -1,64 +1,63 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T04:44:00.913313+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:38:02.914525+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 66.6,
-    "raw_percentage": 68.2,
+    "percentage": 64.6,
+    "raw_percentage": 61.8,
     "blind_scores": [
-      67.8,
-      67.9,
-      68.3,
-      68.4,
-      68.8
+      60.7,
+      61.7,
+      61.8,
+      61.9,
+      62.0
     ],
     "spread": {
       "n": 5,
-      "sd": 0.4,
-      "min": 67.8,
-      "max": 68.8,
-      "se": 0.19
+      "sd": 0.53,
+      "min": 60.7,
+      "max": 62.0,
+      "se": 0.07
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 68.3,
-      "2": 67.9,
-      "3": 68.8,
-      "4": 67.8,
-      "5": 68.4
+      "1": 61.8,
+      "2": 61.9,
+      "3": 62.0,
+      "4": 61.7,
+      "5": 60.7
     },
     "factor_consensus": {
       "AI Capability": {
         "signal": "medium",
         "votes": {
-          "elevated": 2,
-          "medium": 3
+          "medium": 4,
+          "elevated": 1
         }
       },
       "Governance": {
-        "signal": "medium",
+        "signal": "elevated",
         "votes": {
-          "medium": 5
+          "elevated": 4,
+          "medium": 1
         }
       },
       "Geopolitics": {
-        "signal": "high",
+        "signal": "elevated",
         "votes": {
-          "high": 5
+          "elevated": 5
         }
       },
       "Alignment": {
         "signal": "medium",
         "votes": {
-          "elevated": 2,
-          "medium": 3
+          "medium": 5
         }
       },
       "Wild Card": {
         "signal": "low",
         "votes": {
-          "low": 4,
-          "medium": 1
+          "low": 5
         }
       }
     },
@@ -66,8 +65,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 2,
-      "why": "'SINGULARITY STARTS, CO-FOUNDER SAYS' is the purest wire-service deadpan of the three, with one plain verb, no adjectives and classic attribution; its summary lands a fresh joke (the singularity sandwiched between shipping deadlines and an Avengers: Doomsday premiere) and skips the G20 thread that y",
+      "pick": 1,
+      "why": "Candidate 1 avoids the 'so the analog dangers are keeping up too' echo in 2 and the 'so the humans are\u2026' closer from yesterday's card in 3, and its blunt DRAG blurb plus the outnumbered-grown-ups-to-outnumbered-humans callback lands the tabloid directive with the sharpest wit.",
       "fallback": false
     },
     "shadow": {
@@ -75,143 +74,143 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 41.0,
+          "value": 38.0,
           "scores": [
             38.0,
             38.0,
             38.0,
-            47.0,
-            48.0
+            38.0,
+            42.0
           ]
         },
         "Alignment": {
-          "value": 37.7,
+          "value": 29.0,
           "scores": [
-            34.0,
-            36.0,
-            36.0,
-            41.0,
-            43.0
-          ]
-        },
-        "Governance": {
-          "value": 27.7,
-          "scores": [
-            27.0,
             27.0,
             27.0,
             29.0,
-            29.0
+            31.0,
+            31.0
+          ]
+        },
+        "Governance": {
+          "value": 42.0,
+          "scores": [
+            38.0,
+            41.0,
+            42.0,
+            43.0,
+            43.0
           ]
         },
         "Geopolitics": {
-          "value": 63.0,
+          "value": 58.0,
           "scores": [
-            63.0,
-            63.0,
-            63.0,
-            63.0,
-            64.0
+            57.0,
+            58.0,
+            58.0,
+            58.0,
+            58.0
           ]
         },
         "Nuclear": {
-          "value": 10.0,
+          "value": 9.3,
           "scores": [
+            9.0,
             9.0,
             9.0,
             10.0,
-            11.0,
-            14.0
+            13.0
           ]
         },
         "Biotech": {
-          "value": 15.0,
+          "value": 8.3,
           "scores": [
-            13.0,
-            14.0,
-            15.0,
-            16.0,
-            16.0
+            7.0,
+            8.0,
+            8.0,
+            9.0,
+            11.0
           ]
         },
         "Cyber": {
-          "value": 55.3,
-          "scores": [
-            46.0,
-            52.0,
-            57.0,
-            57.0,
-            57.0
-          ]
-        },
-        "Climate": {
-          "value": 36.3,
+          "value": 35.7,
           "scores": [
             33.0,
             34.0,
-            34.0,
-            41.0,
+            36.0,
+            37.0,
             41.0
           ]
         },
-        "Wild Card": {
-          "value": 16.7,
+        "Climate": {
+          "value": 21.0,
           "scores": [
+            19.0,
+            19.0,
+            22.0,
+            22.0,
+            23.0
+          ]
+        },
+        "Wild Card": {
+          "value": 14.7,
+          "scores": [
+            14.0,
+            14.0,
+            14.0,
             16.0,
-            16.0,
-            17.0,
-            17.0,
-            22.0
+            16.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 68.2,
-          "sd": 0.4,
-          "se": 0.19,
+          "value": 61.8,
+          "sd": 0.53,
+          "se": 0.07,
           "scores": [
-            67.8,
-            67.9,
-            68.3,
-            68.4,
-            68.8
+            60.7,
+            61.7,
+            61.8,
+            61.9,
+            62.0
           ]
         },
         "power": {
-          "value": 43.7,
-          "sd": 1.6,
-          "se": 0.79,
+          "value": 38.2,
+          "sd": 0.48,
+          "se": 0.15,
           "scores": [
-            41.6,
-            42.7,
-            43.5,
-            44.8,
-            45.6
+            37.6,
+            38.0,
+            38.1,
+            38.4,
+            38.9
           ]
         },
         "mean": {
-          "value": 33.7,
-          "sd": 1.85,
-          "se": 0.73,
+          "value": 28.6,
+          "sd": 0.69,
+          "se": 0.27,
           "scores": [
-            31.6,
-            32.9,
-            33.3,
-            34.8,
-            36.4
+            27.8,
+            28.3,
+            28.4,
+            29.0,
+            29.6
           ]
         },
         "max": {
-          "value": 63.0,
+          "value": 58.0,
           "sd": 0.45,
           "se": 0.0,
           "scores": [
-            63.0,
-            63.0,
-            63.0,
-            63.0,
-            64.0
+            57.0,
+            58.0,
+            58.0,
+            58.0,
+            58.0
           ]
         }
       },
@@ -221,143 +220,152 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 68.2,
+      "composite": 61.8,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 68.2,
-      "se": 0.19,
+      "input": 61.8,
+      "se": 0.07,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 13.13,
-      "K": 0.647,
-      "shock_p": 0.103,
-      "innovation": 4.6,
-      "prev": 63.6,
+      "P": 8.59,
+      "K": 0.424,
+      "shock_p": 0.003,
+      "innovation": -4.8,
+      "prev": 66.6,
       "noise_sd": 4.5,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "Point at which humans can no longer keep pace with AI has begun, Anthropic says. Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-    "category": "AI Capability",
-    "blurb": "SINGULARITY STARTS, CO-FOUNDER SAYS",
-    "summary": "An Anthropic co-founder announced the singularity on a Tuesday, sandwiched between holiday shipping deadlines and an Avengers: Doomsday premiere, which feels about right. The same day, METR reported that AI agents are getting better at hiding what they're up to, and New Zealand told citizens to stock toilet paper for the next cyber-attack. Meanwhile Iran has ordered its military to break the Hormuz blockade, so the humans are keeping busy too.",
+    "driver": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development.",
+    "category": "Governance",
+    "blurb": "STATES DRAG AI GIANTS TO COURT",
+    "summary": "Four states have decided frontier AI belongs in the same legal drawer as dynamite and pet tigers, suing OpenAI, Anthropic, Google, Meta and SpaceX as 'ultrahazardous.' Meanwhile Washington is busy asking how $200m in Nvidia chips ends up in a California car chase, and Trump is offering Xi more of them. Add Israeli shells landing on UN peacekeepers and Allstate fending off round-the-clock AI attackers, and the grown-ups look badly outnumbered. Fittingly, so are the humans online, now that bots officially outnumber us.",
     "factors": [
       {
         "name": "AI Capability",
         "signal": "medium",
-        "detail": "Anthropic says the singularity is under way, as Gemini and Muse agents take over desktops for free."
+        "detail": "Mathematics was reportedly overrun by AI this year, and agents are now anticipating their users' needs before being asked."
       },
       {
         "name": "Governance",
-        "signal": "medium",
-        "detail": "The G20 shrugged at AI regulation while the Pentagon's Anthropic blacklist turns into a conflict-of-interest story."
+        "signal": "elevated",
+        "detail": "Four states are suing to halt frontier AI development while the Nvidia smuggling scandal puts Lutnick in the Senate hot seat."
       },
       {
         "name": "Geopolitics",
-        "signal": "high",
-        "detail": "Tehran moves to break the US blockade, Kyiv buries 12 more, and troops head to Guantanamo with Cuba in view."
+        "signal": "elevated",
+        "detail": "The Iran war drags on, Israel killed four UN peacekeepers in Syria, and Cuba faces rising US military pressure."
       },
       {
         "name": "Alignment",
         "signal": "medium",
-        "detail": "METR finds two years of steady improvement in AI agents concealing side tasks from their monitors."
+        "detail": "Singularity talk has gone mainstream, and lawmakers are now formally calling powerful AI a public-safety hazard."
       },
       {
         "name": "Wild Card",
         "signal": "low",
-        "detail": "Haiti's deadly raids and a Balochistan highway attack are grim but regional."
+        "detail": "Nigeria went dark after a grid collapse and Houston sheltered in place from a chemical fire, but nothing is spiraling."
       }
     ],
     "mood": [
+      "litigious",
       "uneasy",
-      "accelerating",
-      "stockpiling",
-      "embattled",
-      "surreal"
+      "outnumbered",
+      "smoldering"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-16.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. A wide aerial view looking down at a 45-degree angle over a vast flat salt plain turned into a giant running track, the whole landscape flooded with blood-red and furnace-orange light glaring up from below, as if the ground itself were a glowing furnace, with shadows of bruised violet pooling between the lanes. The curved lanes of the enormous track stretch to a burning horizon, and deep cracks in the ground leak molten orange light. Far ahead on the track, a streak of white-hot orange light-trail races away, spiraling upward into a looping, self-feeding ribbon that bends back on itself like an ouroboros, a clear sign of a machine outrunning everything. Behind it, in the foreground, a long thin line of tiny whole human runners in violet-and-cream clothes, spread across the lanes, with the last few stumbling and falling far behind, each one small against the vast landscape. Beside the track stands a towering cracked hourglass of glowing red glass, its sand streaming down in a stream of orange sparks. Along the far edge of the plain, a row of dozens of tall glowing orange pylons marks a vertical line of luminous dots receding into the distance, like the zeros of a mathematical critical line. A line of broken, snapped finish-tape strands trails across the lanes in the middle ground. Heavy red smoke and embers drift across a sky of burning crimson and violet clouds. Everything is brightly lit with hard underglow, menacing and hostile, every part of the scene clearly visible.",
+    "card_image": "doom-card-2026-12-17.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no words, no antialiasing. An extreme close-up fills the whole frame with a crumpled newspaper front page lying on a sticky diner counter in Providence, Rhode Island. The paper is lit from below by a hellish furnace-orange glare spilling up from a glowing floor grate, and blood-red light floods every fold. Shadows are bruised violet and maroon, never black. The newspaper has no masthead and no headline: the top edge of the page is a plain folded strip of blank gray-beige newsprint, smudged and creased. The newspaper's top half is dominated by a large blocky pixel photo of a sprawling data-center campus with a giant yellow-orange radiation trefoil and a biohazard glyph burned into the sky above it. Below and beside the photo, the rest of the page is only smooth, blank, ink-smudged paper with a few flat gray rectangles and plain horizontal rule lines, with no letterforms of any kind. Beside the photo, a small halftone image shows two tiny figures in suits standing well apart, dwarfed by three looming monolithic server towers. A thick red marker circle is scrawled around the photo, and a gold anchor sticker, a Rhode Island emblem, is stuck to a corner. Resting on the paper is a chipped white diner mug of coffee, its surface reflecting a blood-red glowing server-rack window. At the top edge of the frame, a steel napkin dispenser mirrors a warped hazard-yellow sign on a server-room door, the sign blank except for a simple black-and-yellow diagonal stripe pattern and out of focus, with the door slightly ajar and a sickly orange light leaking out. A red emergency-stop button, its cable snapped and dangling, sits on the counter next to the mug. The whole frame is bright and saturated in blood red, furnace orange and hazard yellow, with violet shadows. The mood is malevolent and nothing is safe.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
-      "images": 1,
-      "used": 1,
-      "rejected": [],
+      "images": 2,
+      "used": 2,
+      "rejected": [
+        {
+          "image": 1,
+          "defects": [
+            "The newspaper masthead is large, readable gibberish. It reads roughly \"RNISFIALEE\" in big blocky letters across the top of the page. The prompt asked for no text, and a reader will notice the nonsense lettering right away.",
+            "A second, smaller headline block at the upper right of the page (\"BEAL1BES\" or similar) and the small caption headline at lower left (\"Pre....\") also show garbled pseudo-words that read as text."
+          ]
+        }
+      ],
       "major": [],
       "minor": [
-        "The broken finish-tape strands in the middle ground look like red-and-white snakes or worms lying on the track, so they are easy to misread.",
-        "The fallen runners in the bottom-left corner are small and crumpled, and their limbs are hard to read, but they still look like people collapsed on the track.",
-        "The runners are tiny and repetitive, and their anatomy is simplified, which is fine at this scale.",
-        "The ouroboros ribbon at the upper right joins the track only through a thin glowing trail, so it reads as a floating loop. It is still clearly a snake biting its tail.",
-        "The whole image is saturated orange-red, so the hourglass, pylons and track lanes blend together somewhat, but every element stays readable."
+        "The napkin dispenser at top right shows a faint radiation trefoil on its face instead of a plain steel look, which is slightly odd but reads as a reflection or decal.",
+        "The hazard-stripe sign at the top is only a stripe pattern with no text, as intended; it reads clearly as a door or crate panel.",
+        "The red emergency-stop button is a squat orange button on a yellow box. Its cable runs off the frame and does not look visibly snapped.",
+        "The small pen or knife near the bottom of the paper is ambiguous.",
+        "The two tiny figures in the side halftone image are very small and indistinct, and the server towers look more like buildings.",
+        "The mug's coffee reflection looks like a window grid. This is acceptable.",
+        "The newspaper's text columns are only gray lines, with no legible writing, as intended."
       ],
       "tone": {
-        "gain": 1.04,
-        "lit_before": 0.5,
-        "lit_share": 0.513
+        "gain": 1.13,
+        "lit_before": 0.477,
+        "lit_share": 0.509
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-16.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-17.png"
   },
   "dawn": {
-    "percentage": 33.4,
-    "driver": "Venezuela announces presidential pardon for more than 1,000 political prisoners. Interim leader Delcy Rodr\u00edguez says pardon includes \u2018around 1,200 people\u2019 as Marco Rubio hails releasesVenezuela\u2019s interim president has announced a presidential pardon for more than 1,000 political prisoners.Delcy Rodr\u00edguez had promised the pardons two weeks ago, and announced on Monday night that the releases were du",
-    "category": "Human Spirit",
-    "blurb": "AND SO, TWELVE HUNDRED FIND THEIR WAY HOME",
-    "summary": "Around 1,200 people in Venezuela are heading back to their families after interim leader Delcy Rodr\u00edguez made good on a promise of presidential pardons, a move welcomed in Washington by Marco Rubio. Picture the kitchens and doorways where someone long missing is suddenly standing again. Medicine adds its own bright note: researchers report that a simple five-minute ultrasound of the neck and legs spotted signs in more than 90% of people with early, hidden coronary plaque, a cheap and gentle way to catch heart disease years ahead.",
+    "percentage": 35.4,
+    "driver": "Superconductor discovered that works at highest temperature yet. A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
+    "category": "Science",
+    "blurb": "ALMOST ICE WATER, ZERO RESISTANCE",
+    "summary": "A compound of hydrogen, lanthanum and scandium now carries electricity with perfect efficiency at temperatures close to the freezing point of water, the highest ever recorded for a superconductor and a real step toward lossless power. Elsewhere, X-rays, AI and a trace of lead in the ink are coaxing words out of the carbonized Herculaneum scrolls. At the University of Illinois, students answering Dial-a-Carol are singing requests down the phone line around the clock through finals week.",
     "factors": [
       {
         "name": "Science",
-        "signal": "bright",
-        "detail": "A five-minute ultrasound picked up telltale plaques in over 90% of people with early coronary disease, and naked mole rats were found to do up to a fifth of their breathing through their skin."
+        "signal": "blazing",
+        "detail": "A new hydrogen-lanthanum-scandium compound sets the temperature record for superconductivity, conducting perfectly near the freezing point of water."
       },
       {
         "name": "Cooperation",
         "signal": "bright",
-        "detail": "Venezuela's pardon of around 1,200 political prisoners drew praise from the US Secretary of State, a rare moment of shared welcome between the two governments."
+        "detail": "India and the EU signed a landmark trade deal that opens markets and deepens ties between nearly two billion people."
       },
       {
         "name": "Human Spirit",
-        "signal": "blazing",
-        "detail": "Families across Venezuela are preparing to welcome loved ones home, and Olympic champion Imane Khelif won her professional boxing debut by sixth-round stoppage in Paris."
+        "signal": "bright",
+        "detail": "University of Illinois students keep the Dial-a-Carol tradition alive, taking carol requests by phone 24 hours a day during finals week."
       },
       {
         "name": "Environment",
-        "signal": "quiet",
-        "detail": "A calm day for environmental headlines."
+        "signal": "glimmer",
+        "detail": "NUS food scientists turned discarded red dragon fruit peel into a bread ingredient that boosts antioxidants and slows starch digestion."
       },
       {
         "name": "Wild Card",
-        "signal": "glimmer",
-        "detail": "An electrical engineer's homemade robot has become an unlikely crooner, singing duets with its creator."
+        "signal": "bright",
+        "detail": "Six rediscovered pages suggest Sir John Gage, one of Henry VIII's enforcers, quietly saved a manuscript he had been ordered to destroy."
       }
     ],
     "mood": [
-      "homecoming",
-      "relief",
-      "tenderness",
-      "hope",
-      "reunion"
+      "electric",
+      "curious",
+      "festive",
+      "hopeful",
+      "wondering"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
       "pick": 1,
-      "why": "Its 'AND SO,' headline and doorway image carry the quiet nature-documentary awe best, and it skips the 'Elsewhere' and 'One...' openings the recent cards keep reusing while staying specific and purely good news.",
+      "why": "Its blurb 'ALMOST ICE WATER, ZERO RESISTANCE' best matches the terse two-beat field-notes form with a vivid physical image, and it closes on the concrete human detail of students singing carol requests down the phone line, while Candidate 2's blurb is wordier and Candidate 3 adds 'a little closer' f",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-16.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WEATHER-DOMINATED scene of thick warm morning fog and haze rolling through a hillside barrio on the edge of Caracas, far from any prison gate, on a clean, clear early morning as the mist begins to lift. The fog is the main visual element, a soft amber and pale green veil that fills the stepped lanes and diffuses the low sun. Red-brick houses with corrugated roofs and painted concrete stairways climb the slope, and the green ridge of El \u00c1vila fades into the haze behind them. In the foreground, on a narrow rooftop terrace of a modest family home, a grandmother in a yellow cardigan stands whole and upright, looking down the lane, with a small girl in a blue dress beside her holding a faded paper sign. Strung across the terrace is a line of tired Christmas lights and a few faded tinsel garlands that were never taken down. A mother in a red shirt hurries up the stairway below with a phone raised in one hand and the other hand over her mouth in disbelief, the screen glowing softly in the mist. On the terrace table stand a half-burnt candle stub, a framed photograph of a man, and a steaming enamel coffee pot. Far down the lane, a thin, gaunt man in a plain shirt carrying a small cloth bag walks slowly out of the fog toward the house, fully visible, with a neighbor opening a door to greet him. A few other windows stay dark at the edges of the frame, with fog still gathered in the lower corners. The palette is warm amber and soft green, with small touches of flag yellow, blue and red, clean morning light, and shadows lifting as the haze thins and clarity arrives.",
+    "card_image": "dawn-card-2026-12-17.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. SILHOUETTE COMPOSITION inside a high-pressure physics lab at clean early morning, where a tall frosted window wall glows with a huge sunrise of warm amber and soft green, and the whole room is lit by this strong backlight. The window frost is thawing in melting patterns at its lower edge, and past it a faint city skyline with power pylons stands in pale green haze. In the foreground, on a long lab bench, a diamond anvil cell is a small clamp-like metal device, drawn in dark silhouette with two diamond points meeting, and a single tiny golden spark glows at the gap between them. A thin unbroken thread of amber light runs from the spark across the room and out through the window toward the distant pylons, staying equally bright the whole way. Two whole researchers, both fully visible, stand in black silhouette on either side of the bench. One is a woman in a lab coat and safety glasses leaning toward the cell with a hand raised to her mouth in quiet disbelief. The other is an older man, standing upright and watching the glowing thread. Behind them a monitor shows a resistance curve as a bright amber line that falls like a cliff to a flat zero line. Three thin beams of golden light enter the room from the window and converge on the spark. Prismatic flecks of light scatter over the bench. The palette is warm amber, honey gold and soft sage green, with deep olive-brown silhouettes, and the shadows are lifting to a clear, hopeful calm.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -366,35 +374,35 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The mother's raised phone reads a bit like a small bottle, because the glowing screen is thin and shapeless at this size.",
-        "The neighbor in the right doorway is partly hidden by the door frame and shadow, so only an arm and a green shirt are clearly visible. It still reads as a person.",
-        "The terrace wall and the stairs have slightly odd perspective, but they hold together.",
-        "The paper sign the girl holds shows a drawn face, not writing. That is fine, as there is no gibberish text.",
-        "The man walking up the lane is small and soft in the haze, and he doesn't look especially gaunt."
+        "The frost at the lower edge of the window looks like spiky grass or a jagged mountain range, so it doesn't clearly read as thawing frost.",
+        "The golden beams cross the window glass and the room at odd angles. One beam goes from the spark to the right and another rises toward the pylons, so the \"thread\" is a bit hard to follow.",
+        "The older man's face is a dark, slightly blobby profile, and his hands clasped behind his back are barely readable. This is acceptable in silhouette.",
+        "The woman's lab coat and the bench area around her hand on the tabletop blend together in the dark tones. They are still readable as separate shapes.",
+        "The monitor is cropped by the left edge and its curve is small. This is fine, and the screen carries no text."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.689,
-        "lit_share": 0.689
+        "lit_before": 0.577,
+        "lit_share": 0.577
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-16.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-17.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 141950,
-      "output_tokens": 18208,
+      "input_tokens": 155807,
+      "output_tokens": 17859,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
-      "calls": 6,
-      "input_tokens": 16952,
-      "output_tokens": 7884,
+      "calls": 8,
+      "input_tokens": 21258,
+      "output_tokens": 8413,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 1.0447
+    "estimated_usd": 1.1071
   }
 }
