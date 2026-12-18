@@ -1,51 +1,49 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T10:38:02.914525+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:38:01.804104+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 64.6,
-    "raw_percentage": 61.8,
+    "percentage": 65.4,
+    "raw_percentage": 66.3,
     "blind_scores": [
-      60.7,
-      61.7,
-      61.8,
-      61.9,
-      62.0
+      64.0,
+      66.0,
+      66.4,
+      66.5,
+      66.7
     ],
     "spread": {
       "n": 5,
-      "sd": 0.53,
-      "min": 60.7,
-      "max": 62.0,
-      "se": 0.07
+      "sd": 1.1,
+      "min": 64.0,
+      "max": 66.7,
+      "se": 0.19
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 61.8,
-      "2": 61.9,
-      "3": 62.0,
-      "4": 61.7,
-      "5": 60.7
+      "1": 66.7,
+      "2": 66.5,
+      "3": 64.0,
+      "4": 66.0,
+      "5": 66.4
     },
     "factor_consensus": {
       "AI Capability": {
         "signal": "medium",
         "votes": {
-          "medium": 4,
-          "elevated": 1
+          "medium": 5
         }
       },
       "Governance": {
-        "signal": "elevated",
+        "signal": "medium",
         "votes": {
-          "elevated": 4,
-          "medium": 1
+          "medium": 5
         }
       },
       "Geopolitics": {
-        "signal": "elevated",
+        "signal": "high",
         "votes": {
-          "elevated": 5
+          "high": 5
         }
       },
       "Alignment": {
@@ -65,8 +63,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 1,
-      "why": "Candidate 1 avoids the 'so the analog dangers are keeping up too' echo in 2 and the 'so the humans are\u2026' closer from yesterday's card in 3, and its blunt DRAG blurb plus the outnumbered-grown-ups-to-outnumbered-humans callback lands the tabloid directive with the sharpest wit.",
+      "pick": 3,
+      "why": "Candidate 3 has the freshest opening ('Tokyo just told\u2026') and avoids the recently overused 'When a\u2026' setup and the 'officially' phrasing. Its headline, THE RISING SUN ORDERS ITS PEOPLE TO BRACE, still fits the 1940s newsreel voice, and it ends on a sharp, specific PIN-reading line rather than generi",
       "fallback": false
     },
     "shadow": {
@@ -74,143 +72,143 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 38.0,
+          "value": 33.7,
           "scores": [
-            38.0,
-            38.0,
-            38.0,
-            38.0,
-            42.0
+            31.0,
+            33.0,
+            34.0,
+            34.0,
+            38.0
           ]
         },
         "Alignment": {
-          "value": 29.0,
+          "value": 21.7,
+          "scores": [
+            21.0,
+            21.0,
+            22.0,
+            22.0,
+            23.0
+          ]
+        },
+        "Governance": {
+          "value": 28.3,
           "scores": [
             27.0,
             27.0,
-            29.0,
+            27.0,
             31.0,
             31.0
           ]
         },
-        "Governance": {
+        "Geopolitics": {
+          "value": 63.0,
+          "scores": [
+            61.0,
+            63.0,
+            63.0,
+            63.0,
+            63.0
+          ]
+        },
+        "Nuclear": {
+          "value": 11.0,
+          "scores": [
+            8.0,
+            9.0,
+            11.0,
+            13.0,
+            13.0
+          ]
+        },
+        "Biotech": {
+          "value": 16.0,
+          "scores": [
+            14.0,
+            16.0,
+            16.0,
+            16.0,
+            17.0
+          ]
+        },
+        "Cyber": {
           "value": 42.0,
           "scores": [
             38.0,
             41.0,
             42.0,
             43.0,
-            43.0
-          ]
-        },
-        "Geopolitics": {
-          "value": 58.0,
-          "scores": [
-            57.0,
-            58.0,
-            58.0,
-            58.0,
-            58.0
-          ]
-        },
-        "Nuclear": {
-          "value": 9.3,
-          "scores": [
-            9.0,
-            9.0,
-            9.0,
-            10.0,
-            13.0
-          ]
-        },
-        "Biotech": {
-          "value": 8.3,
-          "scores": [
-            7.0,
-            8.0,
-            8.0,
-            9.0,
-            11.0
-          ]
-        },
-        "Cyber": {
-          "value": 35.7,
-          "scores": [
-            33.0,
-            34.0,
-            36.0,
-            37.0,
-            41.0
+            47.0
           ]
         },
         "Climate": {
-          "value": 21.0,
+          "value": 19.0,
           "scores": [
             19.0,
             19.0,
-            22.0,
-            22.0,
-            23.0
+            19.0,
+            19.0,
+            21.0
           ]
         },
         "Wild Card": {
-          "value": 14.7,
+          "value": 13.0,
           "scores": [
-            14.0,
-            14.0,
-            14.0,
-            16.0,
-            16.0
+            9.0,
+            11.0,
+            13.0,
+            15.0,
+            17.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 61.8,
-          "sd": 0.53,
-          "se": 0.07,
+          "value": 66.3,
+          "sd": 1.1,
+          "se": 0.19,
           "scores": [
-            60.7,
-            61.7,
-            61.8,
-            61.9,
-            62.0
+            64.0,
+            66.0,
+            66.4,
+            66.5,
+            66.7
           ]
         },
         "power": {
-          "value": 38.2,
-          "sd": 0.48,
-          "se": 0.15,
+          "value": 39.3,
+          "sd": 1.0,
+          "se": 0.35,
           "scores": [
             37.6,
-            38.0,
-            38.1,
-            38.4,
-            38.9
+            38.9,
+            39.1,
+            39.8,
+            40.2
           ]
         },
         "mean": {
-          "value": 28.6,
-          "sd": 0.69,
-          "se": 0.27,
+          "value": 27.5,
+          "sd": 1.27,
+          "se": 0.77,
           "scores": [
-            27.8,
+            26.2,
+            26.3,
+            27.9,
             28.3,
-            28.4,
-            29.0,
-            29.6
+            29.1
           ]
         },
         "max": {
-          "value": 58.0,
-          "sd": 0.45,
+          "value": 63.0,
+          "sd": 0.89,
           "se": 0.0,
           "scores": [
-            57.0,
-            58.0,
-            58.0,
-            58.0,
-            58.0
+            61.0,
+            63.0,
+            63.0,
+            63.0,
+            63.0
           ]
         }
       },
@@ -220,152 +218,67 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 61.8,
+      "composite": 66.3,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 61.8,
-      "se": 0.07,
+      "input": 66.3,
+      "se": 0.19,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 8.59,
-      "K": 0.424,
-      "shock_p": 0.003,
-      "innovation": -4.8,
-      "prev": 66.6,
+      "P": 9.98,
+      "K": 0.492,
+      "shock_p": 0.035,
+      "innovation": 1.7,
+      "prev": 64.6,
       "noise_sd": 4.5,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development.",
-    "category": "Governance",
-    "blurb": "STATES DRAG AI GIANTS TO COURT",
-    "summary": "Four states have decided frontier AI belongs in the same legal drawer as dynamite and pet tigers, suing OpenAI, Anthropic, Google, Meta and SpaceX as 'ultrahazardous.' Meanwhile Washington is busy asking how $200m in Nvidia chips ends up in a California car chase, and Trump is offering Xi more of them. Add Israeli shells landing on UN peacekeepers and Allstate fending off round-the-clock AI attackers, and the grown-ups look badly outnumbered. Fittingly, so are the humans online, now that bots officially outnumber us.",
+    "driver": "Japan announces record defence spending as it tells citizens to prepare for conflict. New security plan cites China as \u2018greatest strategic challenge\u2019 amid rising tensions over Taiwan StraitJapan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and renewed Chinese pressure on Taiwan fuelling t",
+    "category": "Geopolitics",
+    "blurb": "THE RISING SUN ORDERS ITS PEOPLE TO BRACE",
+    "summary": "Tokyo just told its citizens to get comfortable with the idea of a long war, which is not the sort of thing pacifist constitutions usually say out loud. Meanwhile Iranian tanker attacks have wandered past Hormuz, Washington is sketching a Cuba operation, and the BBC says hacking has never been this busy. GPT-6.3 reading your PIN off a video almost feels cozy by comparison.",
     "factors": [
       {
         "name": "AI Capability",
         "signal": "medium",
-        "detail": "Mathematics was reportedly overrun by AI this year, and agents are now anticipating their users' needs before being asked."
+        "detail": "GPT-6.3 Astra's lip-reading, shred-rebuilding party tricks and Claude's biology conjectures show capability creeping into uncomfortable corners."
       },
       {
         "name": "Governance",
-        "signal": "elevated",
-        "detail": "Four states are suing to halt frontier AI development while the Nvidia smuggling scandal puts Lutnick in the Senate hot seat."
+        "signal": "medium",
+        "detail": "Senators grilled Lutnick over smuggled Nvidia chips while Europe fined TikTok a record $2B, so regulation has teeth that mostly miss the frontier."
       },
       {
         "name": "Geopolitics",
-        "signal": "elevated",
-        "detail": "The Iran war drags on, Israel killed four UN peacekeepers in Syria, and Cuba faces rising US military pressure."
+        "signal": "high",
+        "detail": "Japan's prepare-for-conflict plan lands atop spreading Iranian tanker attacks, a struck Crimea bridge and US planning for Cuba."
       },
       {
         "name": "Alignment",
         "signal": "medium",
-        "detail": "Singularity talk has gone mainstream, and lawmakers are now formally calling powerful AI a public-safety hazard."
+        "detail": "Lab insiders want AI agents to police AI models, which is either clever oversight or a very elegant hall of mirrors."
       },
       {
         "name": "Wild Card",
         "signal": "low",
-        "detail": "Nigeria went dark after a grid collapse and Houston sheltered in place from a chemical fire, but nothing is spiraling."
+        "detail": "Industrial blasts in Serbia and India and the Epstein veto override are grim but contained."
       }
     ],
     "mood": [
-      "litigious",
+      "braced",
       "uneasy",
-      "outnumbered",
-      "smoldering"
+      "smoldering",
+      "watchful"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-17.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no words, no antialiasing. An extreme close-up fills the whole frame with a crumpled newspaper front page lying on a sticky diner counter in Providence, Rhode Island. The paper is lit from below by a hellish furnace-orange glare spilling up from a glowing floor grate, and blood-red light floods every fold. Shadows are bruised violet and maroon, never black. The newspaper has no masthead and no headline: the top edge of the page is a plain folded strip of blank gray-beige newsprint, smudged and creased. The newspaper's top half is dominated by a large blocky pixel photo of a sprawling data-center campus with a giant yellow-orange radiation trefoil and a biohazard glyph burned into the sky above it. Below and beside the photo, the rest of the page is only smooth, blank, ink-smudged paper with a few flat gray rectangles and plain horizontal rule lines, with no letterforms of any kind. Beside the photo, a small halftone image shows two tiny figures in suits standing well apart, dwarfed by three looming monolithic server towers. A thick red marker circle is scrawled around the photo, and a gold anchor sticker, a Rhode Island emblem, is stuck to a corner. Resting on the paper is a chipped white diner mug of coffee, its surface reflecting a blood-red glowing server-rack window. At the top edge of the frame, a steel napkin dispenser mirrors a warped hazard-yellow sign on a server-room door, the sign blank except for a simple black-and-yellow diagonal stripe pattern and out of focus, with the door slightly ajar and a sickly orange light leaking out. A red emergency-stop button, its cable snapped and dangling, sits on the counter next to the mug. The whole frame is bright and saturated in blood red, furnace orange and hazard yellow, with violet shadows. The mood is malevolent and nothing is safe.",
-    "image_check": {
-      "model": "claude-sonnet-5-5",
-      "verdict": "pass",
-      "images": 2,
-      "used": 2,
-      "rejected": [
-        {
-          "image": 1,
-          "defects": [
-            "The newspaper masthead is large, readable gibberish. It reads roughly \"RNISFIALEE\" in big blocky letters across the top of the page. The prompt asked for no text, and a reader will notice the nonsense lettering right away.",
-            "A second, smaller headline block at the upper right of the page (\"BEAL1BES\" or similar) and the small caption headline at lower left (\"Pre....\") also show garbled pseudo-words that read as text."
-          ]
-        }
-      ],
-      "major": [],
-      "minor": [
-        "The napkin dispenser at top right shows a faint radiation trefoil on its face instead of a plain steel look, which is slightly odd but reads as a reflection or decal.",
-        "The hazard-stripe sign at the top is only a stripe pattern with no text, as intended; it reads clearly as a door or crate panel.",
-        "The red emergency-stop button is a squat orange button on a yellow box. Its cable runs off the frame and does not look visibly snapped.",
-        "The small pen or knife near the bottom of the paper is ambiguous.",
-        "The two tiny figures in the side halftone image are very small and indistinct, and the server towers look more like buildings.",
-        "The mug's coffee reflection looks like a window grid. This is acceptable.",
-        "The newspaper's text columns are only gray lines, with no legible writing, as intended."
-      ],
-      "tone": {
-        "gain": 1.13,
-        "lit_before": 0.477,
-        "lit_share": 0.509
-      }
-    },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-17.png"
-  },
-  "dawn": {
-    "percentage": 35.4,
-    "driver": "Superconductor discovered that works at highest temperature yet. A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
-    "category": "Science",
-    "blurb": "ALMOST ICE WATER, ZERO RESISTANCE",
-    "summary": "A compound of hydrogen, lanthanum and scandium now carries electricity with perfect efficiency at temperatures close to the freezing point of water, the highest ever recorded for a superconductor and a real step toward lossless power. Elsewhere, X-rays, AI and a trace of lead in the ink are coaxing words out of the carbonized Herculaneum scrolls. At the University of Illinois, students answering Dial-a-Carol are singing requests down the phone line around the clock through finals week.",
-    "factors": [
-      {
-        "name": "Science",
-        "signal": "blazing",
-        "detail": "A new hydrogen-lanthanum-scandium compound sets the temperature record for superconductivity, conducting perfectly near the freezing point of water."
-      },
-      {
-        "name": "Cooperation",
-        "signal": "bright",
-        "detail": "India and the EU signed a landmark trade deal that opens markets and deepens ties between nearly two billion people."
-      },
-      {
-        "name": "Human Spirit",
-        "signal": "bright",
-        "detail": "University of Illinois students keep the Dial-a-Carol tradition alive, taking carol requests by phone 24 hours a day during finals week."
-      },
-      {
-        "name": "Environment",
-        "signal": "glimmer",
-        "detail": "NUS food scientists turned discarded red dragon fruit peel into a bread ingredient that boosts antioxidants and slows starch digestion."
-      },
-      {
-        "name": "Wild Card",
-        "signal": "bright",
-        "detail": "Six rediscovered pages suggest Sir John Gage, one of Henry VIII's enforcers, quietly saved a manuscript he had been ordered to destroy."
-      }
-    ],
-    "mood": [
-      "electric",
-      "curious",
-      "festive",
-      "hopeful",
-      "wondering"
-    ],
-    "copy_pick": {
-      "model": "claude-opus-5-5",
-      "candidates": 3,
-      "lookback_days": 30,
-      "pick": 1,
-      "why": "Its blurb 'ALMOST ICE WATER, ZERO RESISTANCE' best matches the terse two-beat field-notes form with a vivid physical image, and it closes on the concrete human detail of students singing carol requests down the phone line, while Candidate 2's blurb is wordier and Candidate 3 adds 'a little closer' f",
-      "fallback": false
-    },
-    "sober_retry": false,
-    "tier": 4,
-    "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-17.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. SILHOUETTE COMPOSITION inside a high-pressure physics lab at clean early morning, where a tall frosted window wall glows with a huge sunrise of warm amber and soft green, and the whole room is lit by this strong backlight. The window frost is thawing in melting patterns at its lower edge, and past it a faint city skyline with power pylons stands in pale green haze. In the foreground, on a long lab bench, a diamond anvil cell is a small clamp-like metal device, drawn in dark silhouette with two diamond points meeting, and a single tiny golden spark glows at the gap between them. A thin unbroken thread of amber light runs from the spark across the room and out through the window toward the distant pylons, staying equally bright the whole way. Two whole researchers, both fully visible, stand in black silhouette on either side of the bench. One is a woman in a lab coat and safety glasses leaning toward the cell with a hand raised to her mouth in quiet disbelief. The other is an older man, standing upright and watching the glowing thread. Behind them a monitor shows a resistance curve as a bright amber line that falls like a cliff to a flat zero line. Three thin beams of golden light enter the room from the window and converge on the spark. Prismatic flecks of light scatter over the bench. The palette is warm amber, honey gold and soft sage green, with deep olive-brown silhouettes, and the shadows are lifting to a clear, hopeful calm.",
+    "card_image": "doom-card-2026-12-18.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no antialiasing. A wide night view across the empty front plaza of the Diet in Nagatach\u014d, Tokyo, the night after the cabinet approved the record defence plan. The sky is a deep violet-blue and glows with a furnace-red haze low on the horizon. The stepped pyramid-topped tower of the Diet Building fills the middle distance, its pale granite walls lit blood red and orange from below by ground floodlights. Beyond it, on a far hill, the tall Ministry of Defense antenna mast pulses with a red beacon. Wide pools of hot orange light from tall streetlamps lie across the wet paving stones and carry the whole scene, with nothing important outside them. Bruised-violet shadows fall between the pools. In the foreground a single municipal worker in a light-blue uniform and hard hat, shown whole, sweeps ginkgo leaves with a bamboo broom, and the leaves glow like embers. Beside him a long folding table holds neat rows of orange emergency go-bags, water jugs and hand-crank radios, all laid out for citizens to collect. A glowing vending machine casts a red-orange rectangle of light on the pavement beside the table. A Hinomaru flag on a tall pole hangs limp, its red disc blazing under the floodlights. The mood is calm but menacing, a city quietly told to brace for war.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -374,35 +287,110 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The frost at the lower edge of the window looks like spiky grass or a jagged mountain range, so it doesn't clearly read as thawing frost.",
-        "The golden beams cross the window glass and the room at odd angles. One beam goes from the spark to the right and another rises toward the pylons, so the \"thread\" is a bit hard to follow.",
-        "The older man's face is a dark, slightly blobby profile, and his hands clasped behind his back are barely readable. This is acceptable in silhouette.",
-        "The woman's lab coat and the bench area around her hand on the tabletop blend together in the dark tones. They are still readable as separate shapes.",
-        "The monitor is cropped by the left edge and its curve is small. This is fine, and the screen carries no text."
+        "The worker's face is hidden under the hat brim and shows only a few pixels, but the figure is whole and reads clearly as someone sweeping.",
+        "The table's perspective is slightly odd: it has a lower shelf, and the go-bags, jugs and radios blur together in a few spots.",
+        "A faint band of marks across the Diet pediment stands in for lettering and is not legible text.",
+        "The flag hangs limp and its red disc looks more orange-pink than a clear Hinomaru.",
+        "The tall pole with the red beacon sits on a hill that merges into the dark buildings, so it reads only loosely as an antenna mast."
+      ],
+      "tone": {
+        "gain": 3.5,
+        "lit_before": 0.266,
+        "lit_share": 0.514
+      }
+    },
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-18.png"
+  },
+  "dawn": {
+    "percentage": 34.6,
+    "driver": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease. Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
+    "category": "Medicine",
+    "blurb": "THE HUMBLE B3 PULLS ITS WEIGHT",
+    "summary": "High-dose vitamin B3, a cheap and familiar nutrient, may help children with a rare genetic disorder come through ordinary childhood illnesses safely, opening a treatment path for a condition long thought to have none. Jessica Tawil, unable to walk for 12 years, is back on her feet with Eve, a hands-free robotic exoskeleton. Far overhead, Japan's SLIM lander has turned up the first known rock from the moon's mantle.",
+    "factors": [
+      {
+        "name": "Science",
+        "signal": "blazing",
+        "detail": "Physicists directly measured a long-suspected electromagnetic force in charged liquids for the first time, and astronomers stumbled onto the most chemically pristine galaxy ever seen."
+      },
+      {
+        "name": "Cooperation",
+        "signal": "glimmer",
+        "detail": "Fusion company Xcimer Energy opened its power plant design to peer review, publishing the science behind it for other researchers to check."
+      },
+      {
+        "name": "Human Spirit",
+        "signal": "bright",
+        "detail": "An 80-year-old former tailor and lifelong Zen practitioner built a wisdom playground on his iPad, and a team of airport staff made sure a five-year-old's stuffed otter got home."
+      },
+      {
+        "name": "Environment",
+        "signal": "bright",
+        "detail": "Scientists engineered bacteria to grow a biodegradable, transparent material that rivals some metals in strength, a promising stand-in for plastic."
+      },
+      {
+        "name": "Wild Card",
+        "signal": "glimmer",
+        "detail": "Chemists assembled 39 carbon atoms into a nanoscale Christmas tree, quite possibly the world's smallest holiday decoration."
+      }
+    ],
+    "mood": [
+      "hopeful",
+      "steady",
+      "curious",
+      "warm",
+      "quietly triumphant"
+    ],
+    "copy_pick": {
+      "model": "claude-opus-5-5",
+      "candidates": 3,
+      "lookback_days": 30,
+      "pick": 3,
+      "why": "Candidate 3 has the freshest summary, skipping the overused 'Elsewhere' transition that Candidates 1 and 2 both repeat; its blurb, 'THE HUMBLE B3 PULLS ITS WEIGHT', wears the understatement directive cleanly without echoing the recent 'NOT-UNHELPFUL' shape, and it names the B3 story tightly with no ",
+      "fallback": false
+    },
+    "sober_retry": false,
+    "tier": 4,
+    "tier_name": "Rays Breaking",
+    "card_image": "dawn-card-2026-12-18.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. GROUND-LEVEL VIEW looking steeply upward from the dewy lawn of a modest suburban backyard on a clean, clear early morning. Blades of soft-green grass and a few dandelion stems frame the bottom edge in the foreground. Above them rises the weathered wooden back porch, its underside, rafters and eave dominating the upper frame against a pale, washed-clear sky. Strung from the eave on thin threads hang nine small paper cranes. Five are cream and pale green, and four glow warm amber like tiny lanterns, a quiet symbol of the children who came through. On the top step stands a school-age child in pajamas, wrapped in a patchwork blanket, looking up at the cranes with a tired but real smile and a faded flush on the cheeks. Beside the child stands a parent in a rumpled cardigan, whole and relaxed, with shoulders dropped in relief, gazing at the child instead of the sky. On the porch rail sit a small amber glass bottle, a little cup, and a thermometer, all ordinary and humble. A clothesline at the side is hung with a night's worth of washed sheets and pajamas drifting in the breeze. Tiny golden motes of light float up from the grass like cells re-igniting. Warm amber and honey light rakes across the wood, with soft green foliage and clean morning air. The last cool blue-teal shadows retreat beneath the porch, and clarity arrives.",
+    "image_check": {
+      "model": "claude-sonnet-5-5",
+      "verdict": "pass",
+      "images": 1,
+      "used": 1,
+      "rejected": [],
+      "major": [],
+      "minor": [
+        "The clothesline's left end stops in mid-air near the porch post with no clear anchor.",
+        "Only about eight cranes are visible, not nine, and the colors are not clearly split into five cool and four amber. Readers won't notice.",
+        "The parent's face is small and turned away, so it is a little vague. It still reads as a face.",
+        "The porch rail and the items on it (bottle, cup, thermometer) are tiny and muddy, and the rail merges a little with the window behind it.",
+        "The steps and the porch floor blend together in the foreground, so the depth is slightly unclear."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.577,
-        "lit_share": 0.577
+        "lit_before": 0.632,
+        "lit_share": 0.632
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-17.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-18.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 155807,
-      "output_tokens": 17859,
+      "input_tokens": 152637,
+      "output_tokens": 18444,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
-      "calls": 8,
-      "input_tokens": 21258,
-      "output_tokens": 8413,
+      "calls": 6,
+      "input_tokens": 18687,
+      "output_tokens": 9155,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 1.1071
+    "estimated_usd": 1.1084
   }
 }
