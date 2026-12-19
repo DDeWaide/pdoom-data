@@ -48602,5 +48602,401 @@
       },
       "estimated_usd": 1.1084
     }
+  },
+  {
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T10:37:46.872100+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 64.1,
+      "raw_percentage": 62.0,
+      "blind_scores": [
+        61.5,
+        61.9,
+        62.0,
+        62.1,
+        62.3
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 0.3,
+        "min": 61.5,
+        "max": 62.3,
+        "se": 0.07
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 62.0,
+        "2": 61.5,
+        "3": 61.9,
+        "4": 62.3,
+        "5": 62.1
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 5
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "It leads with a fresh, consequential story (Cuba planning already appeared on yesterday's card), wears the nature-documentary voice best by casting Trump as a tribute-demanding silverback, and lands one sharp line about the alliance being 'itemized like a Mar-a-Lago bar tab'.",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 31.3,
+            "scores": [
+              31.0,
+              31.0,
+              31.0,
+              32.0,
+              33.0
+            ]
+          },
+          "Alignment": {
+            "value": 37.3,
+            "scores": [
+              34.0,
+              36.0,
+              38.0,
+              38.0,
+              38.0
+            ]
+          },
+          "Governance": {
+            "value": 23.0,
+            "scores": [
+              22.0,
+              22.0,
+              23.0,
+              24.0,
+              26.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 58.0,
+            "scores": [
+              57.0,
+              58.0,
+              58.0,
+              58.0,
+              58.0
+            ]
+          },
+          "Nuclear": {
+            "value": 14.3,
+            "scores": [
+              10.0,
+              13.0,
+              14.0,
+              16.0,
+              17.0
+            ]
+          },
+          "Biotech": {
+            "value": 16.7,
+            "scores": [
+              14.0,
+              16.0,
+              17.0,
+              17.0,
+              19.0
+            ]
+          },
+          "Cyber": {
+            "value": 43.0,
+            "scores": [
+              41.0,
+              43.0,
+              43.0,
+              43.0,
+              44.0
+            ]
+          },
+          "Climate": {
+            "value": 37.3,
+            "scores": [
+              34.0,
+              36.0,
+              38.0,
+              38.0,
+              41.0
+            ]
+          },
+          "Wild Card": {
+            "value": 10.0,
+            "scores": [
+              9.0,
+              9.0,
+              10.0,
+              11.0,
+              13.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 62.0,
+            "sd": 0.3,
+            "se": 0.07,
+            "scores": [
+              61.5,
+              61.9,
+              62.0,
+              62.1,
+              62.3
+            ]
+          },
+          "power": {
+            "value": 38.5,
+            "sd": 0.41,
+            "se": 0.2,
+            "scores": [
+              38.1,
+              38.3,
+              38.3,
+              38.8,
+              39.1
+            ]
+          },
+          "mean": {
+            "value": 30.0,
+            "sd": 0.89,
+            "se": 0.45,
+            "scores": [
+              29.1,
+              29.4,
+              30.0,
+              30.6,
+              31.3
+            ]
+          },
+          "max": {
+            "value": 58.0,
+            "sd": 0.45,
+            "se": 0.0,
+            "scores": [
+              57.0,
+              58.0,
+              58.0,
+              58.0,
+              58.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 62.0,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 62.0,
+        "se": 0.07,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 7.66,
+        "K": 0.378,
+        "shock_p": 0.005,
+        "innovation": -3.4,
+        "prev": 65.4,
+        "noise_sd": 4.5,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "Trump threatens to pull US troops from South Korea over trade and military costs. President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
+      "category": "Geopolitics",
+      "blurb": "THE SILVERBACK DEMANDS TRIBUTE FROM SEOUL",
+      "summary": "Seventy years of alliance just got itemized like a Mar-a-Lago bar tab, with Trump pricing out the Korean peninsula's security guarantee while promising Kim Jong-un a date next year. Elsewhere, Ukraine dented the Crimea bridge, Israel locked down the West Bank, and the State Department quietly unplugged itself mid-hack. Meanwhile, ex-employees testify that the AI labs traded safety for speed, on the same day Gemini Helium arrives to make last month's model obsolete.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "Gemini Helium, GPT-Live-1.2 and an open-weight 30B model drop within a day, and Claude now mass-produces biology hypotheses for humans to check."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "Regulators chase acquihires and chip smugglers while Washington weighs remote-bricking GPUs, a cure that security experts call its own disease."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "elevated",
+          "detail": "The Crimea bridge is hit, the West Bank is sealed, Cuba invasion plans are updated, and South Korea's tripwire troops are put up for renegotiation."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "Whistleblowers allege OpenAI and Anthropic loosened safety pledges, while chatbots turn up in a runaway-teen lawsuit and a celebrity attack case."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "The universe is apparently missing something, but it has been missing it for a while."
+        }
+      ],
+      "mood": [
+        "transactional",
+        "jittery",
+        "overheated",
+        "leaky",
+        "waterlogged"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-19.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no antialiasing. An interior view from inside a small Korean diner in the GI-town streets of Anjeong-ri, Pyeongtaek, looking out through a big steamed-up front window and an open glass door at the main road to the Camp Humphreys gate. Outside, the whole sky is a furnace of blood red and burning orange, with long white missile contrails arcing across it from the west. A hellish orange glare floods up from the street and pours through the glass across the checkered linoleum floor. Violet and maroon shadows pool under the tables, and every object stays plainly visible. In the middle distance a long convoy of olive-green Stryker vehicles and tank-hauler trucks idles bumper to bumper past the base's chain-link fence and watchtower, their headlights glaring. Rows of neon bar signs in pure shapes (stars, beer mugs, arrows) buzz hot pink and orange along the shuttered shopfronts. Inside, in the foreground, stand red plastic stools, a steel table with green soju bottles and a sizzling grill pan, and a cash register with a fan of pastel yellow-orange and green won banknotes. A small American flag and a Korean Taegukgi flag are taped side by side on the wall, both curling in the heat. One whole figure, the elderly owner in an apron, stands at the window with her back to us, silhouetted in violet against the red glare. She watches the idling convoy with her arms crossed. The mood is hostile and ominous, as if the street itself is about to be abandoned.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The neon signs on the right use tiny symbols and pseudo-glyphs that don't read as real text, which is acceptable at this size.",
+          "The woman's head is a dark, rounded blob of hair, and her arms-crossed pose is only loosely readable from behind.",
+          "The banknotes in the cash drawer have smudgy marks standing in for writing.",
+          "The armored vehicles are slightly muddled, with the front Stryker's wheels and hull blending together, but they still read as military vehicles.",
+          "The glass door frame and the window rail overlap awkwardly, so the perspective is a little confusing.",
+          "The missile contrails look more like golden light streaks, but they are still readable as streaks across the sky."
+        ],
+        "tone": {
+          "gain": 1.94,
+          "lit_before": 0.377,
+          "lit_share": 0.508
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 35.9,
+      "driver": "Chemists turn carbon dioxide from the air into recyclable plastic. During recycling, the carbon dioxide gets captured into a mineral.",
+      "category": "Environment",
+      "blurb": "CHEMISTS 1, THIN AIR 0",
+      "summary": "Chemists have pulled carbon dioxide straight out of the air and turned it into a recyclable plastic, and when that plastic is recycled, the carbon gets locked away in a mineral. In Florida, Roger the chimpanzee became the first of his kind to receive a pacemaker. And the family of Dave the Potter, an enslaved artisan of the 1800s, now holds his celebrated work in their own hands.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "UC Riverside researchers found that male honeybees carry protective acids in their seminal fluid that help shield colonies from the Nosema parasite, a promising lead for keeping hives healthy."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "glimmer",
+          "detail": "Anthropic is offering up to $100 million in grants for human scientists to test biology ideas generated by AI in real laboratories."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "Moments after his cochlear implant was switched on, Dr. Reid Kelly heard his girlfriend Kyra's voice and asked her to marry him."
+        },
+        {
+          "name": "Environment",
+          "signal": "blazing",
+          "detail": "A new plastic made from airborne carbon dioxide stores that carbon as a mineral when it is recycled, so the material keeps working for the planet."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "Roger the chimp in Florida now has a steady heartbeat thanks to a first-of-its-kind pacemaker procedure."
+        }
+      ],
+      "mood": [
+        "inventive",
+        "triumphant",
+        "hopeful",
+        "tender",
+        "fresh"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 3,
+        "why": "Candidate 3 wears the scoreboard directive with the wittiest line (CHEMISTS 1, THIN AIR 0 plays on making something from thin air), leads with the strongest real story, and avoids the overused 'Elsewhere' transition that Candidate 1 repeats from recent cards.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-19.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WIDE AERIAL VIEW looking down at a 45-degree angle over a vast Japanese countryside valley on a clean, clear early morning. Warm amber light spills over soft-green rice terraces, cedar-covered hills and a pale limestone quarry carved into a mountainside. The vast landscape dominates the frame and every human is tiny. This is the aftermath of the breakthrough, not the chemistry itself. An old plastic landfill pit in the lower left has been mostly emptied and is now being regrassed with fresh green. A small community recycling depot sits at the center, a long low shed with a flat roof and a row of round lime-water tanks. A looping gravel service road circles the depot, and a line of small trucks drives around it. Trucks heading in carry crates of mixed used plastic, such as bottles, bins and film bales. A single amber tanker truck rolls back out toward the hills, a hint of the recovered liquid starting the loop again. Beside the depot, heaps of snow-white chalky mineral are being tipped by a yellow dump truck into the terraced steps of the old quarry. The white fill glows against the green and amber hillside, the carbon now locked in stone. A few tiny, whole workers in hi-vis vests and helmets stand by the tanks. On a grassy ridge path above, a small family walks together beneath a lone cherry tree with a few soft pink blossoms. A thin, clear sky is dotted with faint pale-blue pixel specks drifting upward and thinning out. Long gentle shadows lift off the valley, and the palette is warm amber, soft green and milky white, with a feeling of clarity arriving.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The emptied landfill pit at lower left reads more like a walled sports field or stadium than a regrassed plastic dump, so its meaning is unclear.",
+          "The small trucks on the gravel road have blobby, indistinct crates and cabs. The two trucks stacked at the left edge of the depot loop nearly blend into each other.",
+          "The tiny workers by the round tanks are only colored specks, so they are hard to read as people.",
+          "The pale specks in the sky look like stray noise rather than clearly rising particles.",
+          "The family under the cherry tree is very small but reads as an adult and a child holding hands."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.876,
+          "lit_share": 0.876
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 145544,
+        "output_tokens": 18396,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 6,
+        "input_tokens": 17512,
+        "output_tokens": 8535,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.0705
+    }
   }
 ]
