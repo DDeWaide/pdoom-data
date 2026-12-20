@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T10:37:46.872100+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:38:19.635025+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 64.1,
-    "raw_percentage": 62.0,
+    "percentage": 61.4,
+    "raw_percentage": 55.3,
     "blind_scores": [
-      61.5,
-      61.9,
-      62.0,
-      62.1,
-      62.3
+      54.5,
+      54.7,
+      55.5,
+      55.6,
+      61.1
     ],
     "spread": {
       "n": 5,
-      "sd": 0.3,
-      "min": 61.5,
-      "max": 62.3,
-      "se": 0.07
+      "sd": 2.74,
+      "min": 54.5,
+      "max": 61.1,
+      "se": 0.36
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 62.0,
-      "2": 61.5,
-      "3": 61.9,
-      "4": 62.3,
-      "5": 62.1
+      "1": 61.1,
+      "2": 55.6,
+      "3": 55.5,
+      "4": 54.5,
+      "5": 54.7
     },
     "factor_consensus": {
       "AI Capability": {
@@ -37,7 +37,8 @@
       "Governance": {
         "signal": "medium",
         "votes": {
-          "medium": 5
+          "medium": 4,
+          "low": 1
         }
       },
       "Geopolitics": {
@@ -49,7 +50,8 @@
       "Alignment": {
         "signal": "medium",
         "votes": {
-          "medium": 5
+          "medium": 3,
+          "low": 2
         }
       },
       "Wild Card": {
@@ -63,8 +65,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 3,
-      "why": "It leads with a fresh, consequential story (Cuba planning already appeared on yesterday's card), wears the nature-documentary voice best by casting Trump as a tribute-demanding silverback, and lands one sharp line about the alliance being 'itemized like a Mar-a-Lago bar tab'.",
+      "pick": 1,
+      "why": "Candidate 1 wears the field-notes directive with a clipped, first-hand blurb anchored by one concrete detail (Constanta) without copying the comma-list shape of the 11-29 and 12-14 cards, and its summary lands the sharpest line, NATO reading its own fine print, while closing with a specific, unrecyc",
       "fallback": false
     },
     "shadow": {
@@ -72,142 +74,142 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 31.3,
+          "value": 27.0,
           "scores": [
-            31.0,
-            31.0,
-            31.0,
-            32.0,
-            33.0
+            24.0,
+            27.0,
+            27.0,
+            27.0,
+            31.0
           ]
         },
         "Alignment": {
-          "value": 37.3,
+          "value": 20.0,
           "scores": [
-            34.0,
-            36.0,
-            38.0,
-            38.0,
-            38.0
+            16.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0
           ]
         },
         "Governance": {
-          "value": 23.0,
+          "value": 22.3,
           "scores": [
+            19.0,
             22.0,
             22.0,
             23.0,
-            24.0,
-            26.0
+            25.0
           ]
         },
         "Geopolitics": {
-          "value": 58.0,
+          "value": 52.7,
           "scores": [
-            57.0,
-            58.0,
-            58.0,
-            58.0,
+            52.0,
+            52.0,
+            53.0,
+            53.0,
             58.0
           ]
         },
         "Nuclear": {
-          "value": 14.3,
+          "value": 8.7,
           "scores": [
-            10.0,
-            13.0,
-            14.0,
-            16.0,
-            17.0
+            8.0,
+            8.0,
+            9.0,
+            9.0,
+            9.0
           ]
         },
         "Biotech": {
-          "value": 16.7,
+          "value": 10.7,
           "scores": [
-            14.0,
-            16.0,
-            17.0,
-            17.0,
-            19.0
-          ]
-        },
-        "Cyber": {
-          "value": 43.0,
-          "scores": [
-            41.0,
-            43.0,
-            43.0,
-            43.0,
-            44.0
-          ]
-        },
-        "Climate": {
-          "value": 37.3,
-          "scores": [
-            34.0,
-            36.0,
-            38.0,
-            38.0,
-            41.0
-          ]
-        },
-        "Wild Card": {
-          "value": 10.0,
-          "scores": [
-            9.0,
             9.0,
             10.0,
             11.0,
-            13.0
+            11.0,
+            11.0
+          ]
+        },
+        "Cyber": {
+          "value": 35.0,
+          "scores": [
+            33.0,
+            33.0,
+            34.0,
+            38.0,
+            38.0
+          ]
+        },
+        "Climate": {
+          "value": 26.7,
+          "scores": [
+            26.0,
+            26.0,
+            27.0,
+            27.0,
+            29.0
+          ]
+        },
+        "Wild Card": {
+          "value": 13.3,
+          "scores": [
+            13.0,
+            13.0,
+            13.0,
+            14.0,
+            16.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 62.0,
-          "sd": 0.3,
-          "se": 0.07,
+          "value": 55.3,
+          "sd": 2.74,
+          "se": 0.36,
           "scores": [
-            61.5,
-            61.9,
-            62.0,
-            62.1,
-            62.3
+            54.5,
+            54.7,
+            55.5,
+            55.6,
+            61.1
           ]
         },
         "power": {
-          "value": 38.5,
-          "sd": 0.41,
-          "se": 0.2,
+          "value": 33.0,
+          "sd": 1.58,
+          "se": 0.11,
           "scores": [
-            38.1,
-            38.3,
-            38.3,
-            38.8,
-            39.1
+            32.3,
+            32.9,
+            33.0,
+            33.2,
+            36.3
           ]
         },
         "mean": {
-          "value": 30.0,
-          "sd": 0.89,
-          "se": 0.45,
+          "value": 23.8,
+          "sd": 1.12,
+          "se": 0.23,
           "scores": [
-            29.1,
-            29.4,
-            30.0,
-            30.6,
-            31.3
+            23.4,
+            23.4,
+            23.9,
+            24.0,
+            26.1
           ]
         },
         "max": {
-          "value": 58.0,
-          "sd": 0.45,
-          "se": 0.0,
+          "value": 52.7,
+          "sd": 2.51,
+          "se": 0.41,
           "scores": [
-            57.0,
-            58.0,
-            58.0,
-            58.0,
+            52.0,
+            52.0,
+            53.0,
+            53.0,
             58.0
           ]
         }
@@ -218,68 +220,68 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 62.0,
+      "composite": 55.3,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 62.0,
-      "se": 0.07,
+      "input": 55.3,
+      "se": 0.36,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 7.66,
-      "K": 0.378,
-      "shock_p": 0.005,
-      "innovation": -3.4,
-      "prev": 65.4,
-      "noise_sd": 4.5,
+      "P": 6.15,
+      "K": 0.302,
+      "shock_p": 0.001,
+      "innovation": -8.8,
+      "prev": 64.1,
+      "noise_sd": 4.51,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "Trump threatens to pull US troops from South Korea over trade and military costs. President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
+    "driver": "Romania accuses Russia of attacking three cargo ships in Nato country's waters. Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
     "category": "Geopolitics",
-    "blurb": "THE SILVERBACK DEMANDS TRIBUTE FROM SEOUL",
-    "summary": "Seventy years of alliance just got itemized like a Mar-a-Lago bar tab, with Trump pricing out the Korean peninsula's security guarantee while promising Kim Jong-un a date next year. Elsewhere, Ukraine dented the Crimea bridge, Israel locked down the West Bank, and the State Department quietly unplugged itself mid-hack. Meanwhile, ex-employees testify that the AI labs traded safety for speed, on the same day Gemini Helium arrives to make last month's model obsolete.",
+    "blurb": "THREE FREIGHTERS STRUCK OFF CONSTANTA",
+    "summary": "Romania says Russia went after three cargo ships inside NATO waters, which is quite a way to test whether the alliance reads its own fine print. Meanwhile a Houthi drone found a Jeddah gas plant, Serbia is counting 16 dead with fingers pointing at Moscow, and Australia's cyber siege has now reached Home Affairs. The machines are fine, thanks: OpenAI's Skydive spent the day haggling over Doc Martens.",
     "factors": [
       {
         "name": "AI Capability",
         "signal": "medium",
-        "detail": "Gemini Helium, GPT-Live-1.2 and an open-weight 30B model drop within a day, and Claude now mass-produces biology hypotheses for humans to check."
+        "detail": "Agents now run phones faster than their owners can follow, and an uncensored DeepSeek variant is cheap enough to hand out like candy."
       },
       {
         "name": "Governance",
         "signal": "medium",
-        "detail": "Regulators chase acquihires and chip smugglers while Washington weighs remote-bricking GPUs, a cure that security experts call its own disease."
+        "detail": "The NDAA died for the first time in 65 years while methane rules quietly loosened."
       },
       {
         "name": "Geopolitics",
         "signal": "elevated",
-        "detail": "The Crimea bridge is hit, the West Bank is sealed, Cuba invasion plans are updated, and South Korea's tripwire troops are put up for renegotiation."
+        "detail": "Russia is accused of hitting ships in NATO waters, Houthis struck Saudi energy, and a Kyiv car bomb killed a general."
       },
       {
         "name": "Alignment",
-        "signal": "medium",
-        "detail": "Whistleblowers allege OpenAI and Anthropic loosened safety pledges, while chatbots turn up in a runaway-teen lawsuit and a celebrity attack case."
+        "signal": "low",
+        "detail": "Anthropic's bio and pretraining guardrails drew a developer backlash rather than any sign of a rogue model."
       },
       {
         "name": "Wild Card",
         "signal": "low",
-        "detail": "The universe is apparently missing something, but it has been missing it for a while."
+        "detail": "A Brooklyn sinkhole and Tel Aviv bonfires add chaos without much global consequence."
       }
     ],
     "mood": [
-      "transactional",
+      "brackish",
       "jittery",
-      "overheated",
-      "leaky",
-      "waterlogged"
+      "contested",
+      "grey-zone",
+      "restless"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-19.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no antialiasing. An interior view from inside a small Korean diner in the GI-town streets of Anjeong-ri, Pyeongtaek, looking out through a big steamed-up front window and an open glass door at the main road to the Camp Humphreys gate. Outside, the whole sky is a furnace of blood red and burning orange, with long white missile contrails arcing across it from the west. A hellish orange glare floods up from the street and pours through the glass across the checkered linoleum floor. Violet and maroon shadows pool under the tables, and every object stays plainly visible. In the middle distance a long convoy of olive-green Stryker vehicles and tank-hauler trucks idles bumper to bumper past the base's chain-link fence and watchtower, their headlights glaring. Rows of neon bar signs in pure shapes (stars, beer mugs, arrows) buzz hot pink and orange along the shuttered shopfronts. Inside, in the foreground, stand red plastic stools, a steel table with green soju bottles and a sizzling grill pan, and a cash register with a fan of pastel yellow-orange and green won banknotes. A small American flag and a Korean Taegukgi flag are taped side by side on the wall, both curling in the heat. One whole figure, the elderly owner in an apron, stands at the window with her back to us, silhouetted in violet against the red glare. She watches the idling convoy with her arms crossed. The mood is hostile and ominous, as if the street itself is about to be abandoned.",
+    "card_image": "doom-card-2026-12-20.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no antialiasing. A wide view from just above the waves of the western Black Sea off Romania's coast on a winter afternoon. The whole scene is swallowed by thick sea fog and rolling smoke haze. The haze glows blood red and furnace orange, lit from below by a burning ship, and the sky is a bright smeared band of crimson and amber. The short, steep chop of the sea is slate-violet with orange fire reflections streaking across every wave crest. Shadows are bruised violet and maroon, never black. Mid-frame, a mid-size bulk carrier with a dark rust-streaked hull sits low in the water. Its white stern accommodation block and bridge are engulfed in roaring orange flames. Buckled, scorched plating, blown-out bridge windows and a column of oily smoke rise into the fog. Yellow deck cranes and box-shaped hatch covers stretch forward, fading into the red haze, and the stern's lifeboat davits hang empty. At a gap in the stern railing stands one whole figure, a soot-faced first engineer in oil-stained coveralls and a hard hat. He looks down at the water where the captain vanished. In the foreground, riding the waves in the hot glare, a hazard-orange life ring and a lone white captain's cap float on the water. High in the fog, three small pale delta-wing drone silhouettes drift in a loose line, trailing thin exhaust. Farther off, a Romanian Puma rescue helicopter hangs in the haze with a pale searchlight beam cutting through the red mist. Everything is clearly visible and lit by the hellish glow from below. The mood is ominous and malevolent, with nothing safe in sight.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -288,74 +290,74 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The neon signs on the right use tiny symbols and pseudo-glyphs that don't read as real text, which is acceptable at this size.",
-        "The woman's head is a dark, rounded blob of hair, and her arms-crossed pose is only loosely readable from behind.",
-        "The banknotes in the cash drawer have smudgy marks standing in for writing.",
-        "The armored vehicles are slightly muddled, with the front Stryker's wheels and hull blending together, but they still read as military vehicles.",
-        "The glass door frame and the window rail overlap awkwardly, so the perspective is a little confusing.",
-        "The missile contrails look more like golden light streaks, but they are still readable as streaks across the sky."
+        "The figure on the stern is a dark, soot-covered silhouette in a hard hat. It reads as a firefighter or engineer, and the figure seems whole and attached to the body.",
+        "The ship's stern is shown from an odd angle: a rounded hull at left and a superstructure close to midship. This is still readable as a burning bulk carrier.",
+        "The three delta-wing drones look like small jets with red trails. They are slightly ambiguous but acceptable.",
+        "The captain's cap floating in the water has a tiny emblem that is hard to read. It is a mark, not writing.",
+        "The helicopter's searchlight beam is red rather than pale, which fits the color grade.",
+        "Parts of the ship's rear and hull blend into the haze and dark red tones, which is acceptable atmospheric loss of detail."
       ],
       "tone": {
-        "gain": 1.94,
-        "lit_before": 0.377,
-        "lit_share": 0.508
+        "gain": 1.0,
+        "lit_before": 0.515,
+        "lit_share": 0.515
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-19.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-20.png"
   },
   "dawn": {
-    "percentage": 35.9,
-    "driver": "Chemists turn carbon dioxide from the air into recyclable plastic. During recycling, the carbon dioxide gets captured into a mineral.",
-    "category": "Environment",
-    "blurb": "CHEMISTS 1, THIN AIR 0",
-    "summary": "Chemists have pulled carbon dioxide straight out of the air and turned it into a recyclable plastic, and when that plastic is recycled, the carbon gets locked away in a mineral. In Florida, Roger the chimpanzee became the first of his kind to receive a pacemaker. And the family of Dave the Potter, an enslaved artisan of the 1800s, now holds his celebrated work in their own hands.",
+    "percentage": 38.6,
+    "driver": "Wawrinka bids farewell to tennis in doubles exhibition with Federer. The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
+    "category": "Human Spirit",
+    "blurb": "WAWRINKA RETIRES IN CHARITY DOUBLES WITH FEDERER",
+    "summary": "Stan Wawrinka closed his career the way friends close a long evening: side by side with Roger Federer, trading shots with Andy Murray and Gael Monfils, and raising money for charity in the process. Four of the game's great competitors shared one last court for a good cause. Elsewhere, a soldier named David Aylor walked into his six-year-old daughter Leilani's school library for their first hug since last Christmas, and Sydney was named host of the 2027 Earthshot Prize.",
     "factors": [
       {
         "name": "Science",
-        "signal": "bright",
-        "detail": "UC Riverside researchers found that male honeybees carry protective acids in their seminal fluid that help shield colonies from the Nosema parasite, a promising lead for keeping hives healthy."
+        "signal": "glimmer",
+        "detail": "New features built into Android and iOS help ease motion sickness, so people can read, game and text comfortably on the move."
       },
       {
         "name": "Cooperation",
-        "signal": "glimmer",
-        "detail": "Anthropic is offering up to $100 million in grants for human scientists to test biology ideas generated by AI in real laboratories."
+        "signal": "bright",
+        "detail": "Wawrinka, Federer, Murray and Monfils turned a farewell match into a fundraiser, longtime rivals playing together for charity."
       },
       {
         "name": "Human Spirit",
         "signal": "bright",
-        "detail": "Moments after his cochlear implant was switched on, Dr. Reid Kelly heard his girlfriend Kyra's voice and asked her to marry him."
+        "detail": "Soldier David Aylor surprised his daughter Leilani at her school library, the two together again for the holidays."
       },
       {
         "name": "Environment",
-        "signal": "blazing",
-        "detail": "A new plastic made from airborne carbon dioxide stores that carbon as a mineral when it is recycled, so the material keeps working for the planet."
+        "signal": "glimmer",
+        "detail": "Sydney will host the 2027 Earthshot Prize, bringing a global showcase of planet-repairing ideas to the region."
       },
       {
         "name": "Wild Card",
         "signal": "glimmer",
-        "detail": "Roger the chimp in Florida now has a steady heartbeat thanks to a first-of-its-kind pacemaker procedure."
+        "detail": "A widely shared essay by a blind programmer showed readers how code sounds and feels to someone who writes it without sight."
       }
     ],
     "mood": [
-      "inventive",
-      "triumphant",
-      "hopeful",
-      "tender",
-      "fresh"
+      "gracious",
+      "warm",
+      "grateful",
+      "reunited",
+      "generous"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 3,
-      "why": "Candidate 3 wears the scoreboard directive with the wittiest line (CHEMISTS 1, THIN AIR 0 plays on making something from thin air), leads with the strongest real story, and avoids the overused 'Elsewhere' transition that Candidate 1 repeats from recent cards.",
+      "pick": 1,
+      "why": "Candidate 1 is the only text with no bad-news hits, and its headline 'WAWRINKA RETIRES IN CHARITY DOUBLES WITH FEDERER' matches today's wire-service-plain directive while naming the real story and avoiding the recent cards' openings and jokes.",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-19.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WIDE AERIAL VIEW looking down at a 45-degree angle over a vast Japanese countryside valley on a clean, clear early morning. Warm amber light spills over soft-green rice terraces, cedar-covered hills and a pale limestone quarry carved into a mountainside. The vast landscape dominates the frame and every human is tiny. This is the aftermath of the breakthrough, not the chemistry itself. An old plastic landfill pit in the lower left has been mostly emptied and is now being regrassed with fresh green. A small community recycling depot sits at the center, a long low shed with a flat roof and a row of round lime-water tanks. A looping gravel service road circles the depot, and a line of small trucks drives around it. Trucks heading in carry crates of mixed used plastic, such as bottles, bins and film bales. A single amber tanker truck rolls back out toward the hills, a hint of the recovered liquid starting the loop again. Beside the depot, heaps of snow-white chalky mineral are being tipped by a yellow dump truck into the terraced steps of the old quarry. The white fill glows against the green and amber hillside, the carbon now locked in stone. A few tiny, whole workers in hi-vis vests and helmets stand by the tanks. On a grassy ridge path above, a small family walks together beneath a lone cherry tree with a few soft pink blossoms. A thin, clear sky is dotted with faint pale-blue pixel specks drifting upward and thinning out. Long gentle shadows lift off the valley, and the palette is warm amber, soft green and milky white, with a feeling of clarity arriving.",
+    "card_image": "dawn-card-2026-12-20.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. EXTREME CLOSE-UP filling the entire frame, a symbolic still life on the court of an empty indoor tennis arena on a clean, clear early morning. The environment is implied only at the edges. A soft-green hard court fills the lower half with fine dithered texture. Its crisp white baseline runs diagonally across the frame. Behind it, in the upper corners, rows of empty arena seats dissolve into chunky blocks of out-of-focus soft green and amber. Warm amber light enters low from one side. It lifts the shadows and throws long, gentle, clean-edged shadows across the court. The main subject is a single worn tennis ball resting on the white baseline, its felt drawn in detailed dithered pixels in faded yellow-green. A tiny bright green sprout pushes up out of its curved seam, with two small unfurling leaves catching the amber light. This is the metaphor of a career closing and a new chapter growing. Around the ball are a few dew droplets and a light dusting of orange clay, a quiet nod to Roland Garros. At the left edge of the frame, the curved oval frame of a classic racket lies on the court, its taut strings forming a crisp grid that reflects tiny amber glints. A faint warm halo of golden light around the ball suggests gratitude and charity. No people appear. The mood is calm and hopeful, with clarity arriving. The palette is warm amber, honey gold and soft fresh green, with cream white highlights.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -364,35 +366,35 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The emptied landfill pit at lower left reads more like a walled sports field or stadium than a regrassed plastic dump, so its meaning is unclear.",
-        "The small trucks on the gravel road have blobby, indistinct crates and cabs. The two trucks stacked at the left edge of the depot loop nearly blend into each other.",
-        "The tiny workers by the round tanks are only colored specks, so they are hard to read as people.",
-        "The pale specks in the sky look like stray noise rather than clearly rising particles.",
-        "The family under the cherry tree is very small but reads as an adult and a child holding hands."
+        "The racket at the left edge has an oddly thick, ornate rim with dark oval holes, and the strings are a skewed grid. It reads as a racket, but the construction is a little off.",
+        "The sprout grows from the seam at the top of the ball, so the ball looks slightly like an apple. This fits the symbolism.",
+        "The white baseline widens and shifts at the lower right, and the court shading there forms blocky, slightly inconsistent patches.",
+        "The shadow under the ball is a blocky rectangle that doesn't match the ball's round shape or the direction of the light.",
+        "The dew droplets look like glassy bubbles, and the clay specks are scattered unevenly. Both are minor."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.876,
-        "lit_share": 0.876
+        "lit_before": 0.931,
+        "lit_share": 0.931
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-19.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-20.png"
   },
   "usage": {
     "claude-opus-5-5": {
-      "calls": 10,
-      "input_tokens": 145544,
-      "output_tokens": 18396,
+      "calls": 11,
+      "input_tokens": 115088,
+      "output_tokens": 16961,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
       "calls": 6,
-      "input_tokens": 17512,
-      "output_tokens": 8535,
+      "input_tokens": 17917,
+      "output_tokens": 9023,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 1.0705
+    "estimated_usd": 0.9256
   }
 }
