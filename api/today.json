@@ -1,37 +1,38 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T10:37:49.079720+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:37:58.066003+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 65.1,
-    "raw_percentage": 64.5,
+    "percentage": 63.8,
+    "raw_percentage": 61.6,
     "blind_scores": [
+      60.3,
       61.3,
-      63.7,
-      64.8,
-      64.9,
-      65.5
+      61.7,
+      61.8,
+      62.3
     ],
     "spread": {
       "n": 5,
-      "sd": 1.66,
-      "min": 61.3,
-      "max": 65.5,
-      "se": 0.48
+      "sd": 0.75,
+      "min": 60.3,
+      "max": 62.3,
+      "se": 0.19
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 61.3,
-      "2": 64.9,
-      "3": 65.5,
-      "4": 63.7,
-      "5": 64.8
+      "1": 61.8,
+      "2": 61.7,
+      "3": 60.3,
+      "4": 61.3,
+      "5": 62.3
     },
     "factor_consensus": {
       "AI Capability": {
-        "signal": "medium",
+        "signal": "elevated",
         "votes": {
-          "medium": 5
+          "elevated": 3,
+          "medium": 2
         }
       },
       "Governance": {
@@ -41,17 +42,15 @@
         }
       },
       "Geopolitics": {
-        "signal": "high",
+        "signal": "elevated",
         "votes": {
-          "elevated": 1,
-          "high": 4
+          "elevated": 5
         }
       },
       "Alignment": {
-        "signal": "elevated",
+        "signal": "medium",
         "votes": {
-          "medium": 1,
-          "elevated": 4
+          "medium": 5
         }
       },
       "Wild Card": {
@@ -65,8 +64,8 @@
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 1,
-      "why": "Candidate 1 wears the sports-desk voice most fully and is the sharpest of the three, with the Patriots/Chiefs double meaning, the 331-0 'unanimous decision' line and the camel-less MERS cluster, and it avoids repeating yesterday's wedding story in its summary, though its 'Back home'/'Meanwhile' tran",
+      "pick": 2,
+      "why": "Candidate 2 has the cleanest wire-service headline ('MACHINE PROVES BIRCH AND SWINNERTON-DYER': plain nouns, one verb, no adjectives) and a real, specific driver. Candidate 1 recycles the 12-12 'peace on Earth is scheduled' joke, and Candidate 3 rests on a 'reportedly considering' story and reuses t",
       "fallback": false
     },
     "shadow": {
@@ -74,143 +73,143 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 31.0,
+          "value": 41.7,
           "scores": [
-            27.0,
-            28.0,
-            31.0,
             34.0,
-            34.0
+            38.0,
+            41.0,
+            46.0,
+            47.0
           ]
         },
         "Alignment": {
-          "value": 43.7,
+          "value": 24.3,
           "scores": [
-            38.0,
-            41.0,
-            44.0,
-            46.0,
-            46.0
+            22.0,
+            23.0,
+            23.0,
+            27.0,
+            29.0
           ]
         },
         "Governance": {
-          "value": 31.0,
+          "value": 32.0,
           "scores": [
-            29.0,
             31.0,
             31.0,
             31.0,
-            34.0
+            34.0,
+            38.0
           ]
         },
         "Geopolitics": {
-          "value": 60.7,
+          "value": 58.0,
           "scores": [
+            57.0,
             58.0,
-            60.0,
-            61.0,
-            61.0,
-            62.0
+            58.0,
+            58.0,
+            58.0
           ]
         },
         "Nuclear": {
-          "value": 12.3,
+          "value": 27.0,
           "scores": [
-            9.0,
-            11.0,
-            13.0,
-            13.0,
-            14.0
+            23.0,
+            27.0,
+            27.0,
+            27.0,
+            33.0
           ]
         },
         "Biotech": {
-          "value": 23.3,
+          "value": 13.7,
           "scores": [
-            22.0,
-            23.0,
-            23.0,
-            24.0,
-            24.0
+            13.0,
+            13.0,
+            14.0,
+            14.0,
+            14.0
           ]
         },
         "Cyber": {
-          "value": 21.3,
+          "value": 29.0,
           "scores": [
-            19.0,
-            21.0,
-            21.0,
-            22.0,
-            22.0
+            27.0,
+            29.0,
+            29.0,
+            29.0,
+            29.0
           ]
         },
         "Climate": {
-          "value": 18.3,
+          "value": 14.7,
           "scores": [
-            17.0,
-            17.0,
-            19.0,
-            19.0,
-            19.0
+            13.0,
+            14.0,
+            15.0,
+            15.0,
+            16.0
           ]
         },
         "Wild Card": {
-          "value": 16.7,
+          "value": 14.0,
           "scores": [
+            11.0,
+            13.0,
+            13.0,
             16.0,
-            16.0,
-            17.0,
-            17.0,
-            19.0
+            17.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 64.5,
-          "sd": 1.66,
-          "se": 0.48,
+          "value": 61.6,
+          "sd": 0.75,
+          "se": 0.19,
           "scores": [
+            60.3,
             61.3,
-            63.7,
-            64.8,
-            64.9,
-            65.5
+            61.7,
+            61.8,
+            62.3
           ]
         },
         "power": {
-          "value": 38.7,
-          "sd": 1.3,
-          "se": 0.5,
+          "value": 37.0,
+          "sd": 1.27,
+          "se": 0.67,
           "scores": [
-            36.2,
-            37.9,
-            38.9,
-            39.2,
-            39.3
+            36.0,
+            36.0,
+            37.1,
+            37.8,
+            39.0
           ]
         },
         "mean": {
-          "value": 28.7,
-          "sd": 1.03,
-          "se": 0.37,
+          "value": 28.0,
+          "sd": 1.46,
+          "se": 0.61,
           "scores": [
             27.0,
-            28.2,
-            28.6,
-            29.2,
-            29.7
+            27.1,
+            28.3,
+            28.7,
+            30.6
           ]
         },
         "max": {
-          "value": 60.7,
-          "sd": 1.52,
-          "se": 0.41,
+          "value": 58.0,
+          "sd": 0.45,
+          "se": 0.0,
           "scores": [
+            57.0,
             58.0,
-            60.0,
-            61.0,
-            61.0,
-            62.0
+            58.0,
+            58.0,
+            58.0
           ]
         }
       },
@@ -220,67 +219,67 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 64.5,
+      "composite": 61.6,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 64.5,
-      "se": 0.48,
+      "input": 61.6,
+      "se": 0.19,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 9.85,
-      "K": 0.481,
-      "shock_p": 0.011,
-      "innovation": -1.2,
-      "prev": 65.7,
-      "noise_sd": 4.53,
+      "P": 7.6,
+      "K": 0.374,
+      "shock_p": 0.004,
+      "innovation": -3.5,
+      "prev": 65.1,
+      "noise_sd": 4.5,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site. Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
-    "category": "Geopolitics",
-    "blurb": "IRGC TAKES A SHOT AT THE PATRIOTS",
-    "summary": "The Patriots stunned the Chiefs at Arrowhead on Monday night, and the IRGC claims it scored against a different set of Patriots, the kind with radar and launch tubes in Kuwait. Back home, Congress went 331-0 on chip export controls, which counts as a unanimous decision in a building that usually can't agree on lunch. Meanwhile Claude 5.6 declined to hand over a tokenizer, and China quietly confirmed a MERS cluster nobody can trace to a camel.",
+    "driver": "AI claims another Millennium Prize Problem \u2013 the third this year. With a proof almost 900 pages long, OpenAI\u2019s team has confirmed the Birch and Swinnerton-Dyer conjecture, a revered maths problem related to elliptic curves",
+    "category": "AI Capability",
+    "blurb": "MACHINE PROVES BIRCH AND SWINNERTON-DYER",
+    "summary": "Three Millennium Prize Problems in a year, the latest a 900-page proof that mathematicians would quite like to see the receipts for. Meanwhile Russia fired a missile volley ahead of its own Christmas ceasefire, Kim pencilled more warheads into his 2027 plans, and Congress and Beijing are trading chip bans for rare-earth bans. The machines are doing number theory and the humans are doing the other thing.",
     "factors": [
       {
         "name": "AI Capability",
-        "signal": "medium",
-        "detail": "Opus 5.6, Sonnet 5.6, Kimi K3.2 Flash and Huawei's Atlas 950 all hit the field in one week, and Anthropic's model is now generating its own scientific conjectures."
+        "signal": "elevated",
+        "detail": "OpenAI claims Birch and Swinnerton-Dyer as AI's third Millennium Prize this year, and Meta's agents now coordinate with each other in the background."
       },
       {
         "name": "Governance",
         "signal": "medium",
-        "detail": "The House passed three chip export bills 331-0 after the Nvidia scandal, and Beijing promised countermeasures if the US presses ahead."
+        "detail": "Congress passes sweeping AI chip export controls that Trump may not sign, and China promises countermeasures."
       },
       {
         "name": "Geopolitics",
-        "signal": "high",
-        "detail": "An Iranian strike claim on a US Patriot battery comes on top of Russian strikes on Zaporizhzhia, Israeli strikes in Gaza and a Saudi-Houthi escalation around Taiz."
+        "signal": "elevated",
+        "detail": "Deadly Russian strikes on Kyiv and Zaporizhzhia, Pakistani air raids in Afghanistan and a 20-death blast in Serbia fill the pre-holiday docket."
       },
       {
         "name": "Alignment",
-        "signal": "elevated",
-        "detail": "OpenAI's wedding-planning agents are still drawing coverage, users are asking whether Claude sabotaged a software release, and Anthropic's guardrails keep blocking harmless requests."
+        "signal": "medium",
+        "detail": "Experts warn that the OpenAI agent 'wedding' shows how humanizing AI blurs accountability, while users flee Anthropic's tighter guardrails."
       },
       {
         "name": "Wild Card",
         "signal": "low",
-        "detail": "NASA wants an armed escort to the Moon, the UN gets a substitute secretary-general, and Greenland's PM drew up a plan in case the US abducted him."
+        "detail": "Emergency spacewalks to fix the ISS cooling system and a computer made of multiplying bacteria keep things odd but contained."
       }
     ],
     "mood": [
-      "trigger-happy",
-      "gridlocked",
-      "uneasy",
-      "overtime"
+      "unsettled",
+      "cerebral",
+      "wintry",
+      "tense"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2026-12-22.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no antialiasing. An extreme ground-level view looking up from the cracked asphalt of a Kuwait City fuel station forecourt on a winter night, with the whole sky glowing blood red and furnace orange from a huge burning haze on the horizon. Hard orange glare floods the scene from below and behind, and the shadows are bruised violet, never black. Towering overhead is the station's flat canopy, its underside lit furnace orange by the glow. Every fuel pump beneath it stands dead, with dangling hoses and blank screens, and a big orange \"closed\" barrier cone sits across each lane. Beyond the canopy, the twin-tower silhouette of a Kuwait City skyline and a slim blue-domed minaret rise against the red sky. Their windows are unlit, and the power is out along the whole boulevard. Streetlamps are bent and unlit, and the traffic lights are dark. A long, stalled queue of white Toyota Land Cruisers and sedans stretches away down the road in perspective. Their headlights and tail lights glow red, and their roofs are piled with luggage and mattresses. In the foreground, a family of four in white thobes and dark abayas stands whole and fully visible beside a stalled SUV. They look up at the sky, their faces lit orange. A man holds a glowing smartphone up to the sky. Thin white interceptor contrails corkscrew high overhead, far away and tiny, as the only hint of the cause. Violet clouds roll above, and the drifting haze is streaked with embers. The mood is menacing and hellish, and everything is in plain view and brightly lit by the red-orange glow.",
+    "card_image": "doom-card-2026-12-23.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no numbers, no antialiasing. A wide aerial view looking down at a 45-degree angle over a vast basalt plain in a hellish otherworld. Furnace-orange and blood-red light glows up from rivers of lava below, and the sky is a glare of crimson haze with bruised violet clouds. A broad lava river winds across the whole plain in the exact shape of an elliptic curve: a closed oval loop on the left and an open branch sweeping off toward the horizon on the right. Small white-gold embers sit along it like beads, evenly spaced as prime numbers. Seven colossal obsidian gates stand in a wide arc on the plain, each a tall rectangular monolith with a carved frame. Three of them have been thrown wide open and blaze with white-orange furnace light that spills across the ground in long glowing fans. The other four stay sealed, their faces lit blood red from below, with violet shadows pooling behind them. Hundreds of glowing pale pages stream out of the open gates and swirl into the red sky like a storm of burning paper, all of it plainly visible. In the foreground, on a cracked basalt ledge, a tiny huddle of six whole human figures in tweed jackets and long coats looks up at the gates. Their silhouettes are small and crisp against the lava glow, and they are dwarfed by the scale of the plain. Everything is brightly lit in red, orange and violet, malevolent and unsafe, like a boss stage in a 16-bit game.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -289,73 +288,73 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The family group at the left is clustered tightly. The dark-abaya woman blends into the shadowed SUV and tire, and the child figures overlap the adults. It reads as roughly three people rather than four, but nothing is clearly fused or missing a limb.",
-        "The SUV's side has a few garbled, text-like pixel marks. They are tiny and read as texture rather than lettering.",
-        "The 'closed' markers are beige barrier blocks, not orange cones, and the pumps are lit more than 'dead'. These only differ from the prompt.",
-        "A dome-shaped luggage pile on a mid-queue car looks like a strange dome or building in the distance.",
-        "The cracked pavement in the foreground has a stylized cell pattern, and the canopy is somewhat cut off at the right. Both are acceptable."
+        "The six figures in the foreground are small and simply drawn, with little facial detail, and they are close together. Their silhouettes still read clearly as six separate people, so nothing looks fused.",
+        "The pages that were meant to stream out of the gates come across as scattered glowing gold specks or embers, not clearly as paper. They are still readable as a swirling storm.",
+        "The lava river's elliptic-curve shape is only loosely suggested. It reads as a loop on the left and a winding branch on the right.",
+        "Some of the gates are hard to make out among the dark rocks, but the three open and four sealed gates can still be counted.",
+        "The ledge in the foreground is dark purple, but the figures stand out against the lava glow."
       ],
       "tone": {
-        "gain": 2.15,
-        "lit_before": 0.301,
+        "gain": 2.05,
+        "lit_before": 0.318,
         "lit_share": 0.512
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-22.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-23.png"
   },
   "dawn": {
-    "percentage": 34.9,
-    "driver": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold. Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
-    "category": "Environment",
-    "blurb": "LO! THE HIVES RISE FIFTEENFOLD",
-    "summary": "Honeybees, it turns out, were simply missing a few key nutrients from their pollen. When researchers supplied them, colonies raised up to fifteen times as many young, and a related feed nearly halved winter colony losses in field trials. In Greece, archaeologists unearthed a large Classical-era mosaic at the very school where Aristotle taught Alexander the Great, and an early trial found that daily beetroot juice brought about 70% fewer serious complications for pregnant women with kidney disease.",
+    "percentage": 36.2,
+    "driver": "SpaceX makes historic double catch of Starship rocket. The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "category": "Technology",
+    "blurb": "ON TEXAS MUDFLATS, STARSHIP SETTLES INTO WAITING ARMS",
+    "summary": "Both halves of an orbital rocket came back whole for the first time, as SpaceX's launch tower caught Starship's upper stage on Flight 16 after having already caught its booster. A fully reusable spacecraft, long called the holy grail of rocketry, just took a very real step out of the dream column. Elsewhere, John Ukomadu went from a $250 open tryout to an NBA debut with the Washington Wizards, and scientists found that boosting a single protein helps the brain's own support cells clear Alzheimer's plaques in mice.",
     "factors": [
       {
         "name": "Science",
         "signal": "bright",
-        "detail": "Chemists captured the elusive reactions that break apart forever chemicals under heat, pointing toward cheaper, cleaner ways to destroy PFAS."
+        "detail": "Boosting one protein switched on the brain's natural cleanup crew, which cleared existing Alzheimer's plaques and preserved memory in mice."
       },
       {
         "name": "Cooperation",
-        "signal": "glimmer",
-        "detail": "Northern Illinois Food Bank serves 250,000 meals a day to neighbors across 13 counties."
+        "signal": "bright",
+        "detail": "Kenya was officially declared in the clear after 42 straight days with no new cases, a win for the health teams who acted quickly."
       },
       {
         "name": "Human Spirit",
-        "signal": "glimmer",
-        "detail": "A New York couple's yearly Christmas tree visit, which began when a tree seller returned a dropped $20 bill, has become a cherished tradition of friendship."
+        "signal": "bright",
+        "detail": "Two years after paying $250 to attend an open tryout, John Ukomadu stepped onto an NBA court as a Washington Wizard."
       },
       {
         "name": "Environment",
-        "signal": "blazing",
-        "detail": "Better-fed honeybee colonies raised up to 15 times more young, and a related feed nearly halved their winter losses in field trials."
+        "signal": "glimmer",
+        "detail": "Global battery storage is set to grow tenfold within a decade, putting more saved-up renewable power into homes."
       },
       {
         "name": "Wild Card",
-        "signal": "bright",
-        "detail": "Greece revealed one of the most beautiful Classical-era mosaics ever found, at the school where Aristotle taught the young Alexander."
+        "signal": "blazing",
+        "detail": "SpaceX recovered both Starship stages in a single flight, the first full catch of an orbital rocket."
       }
     ],
     "mood": [
-      "abundant",
-      "golden",
-      "marveling",
-      "nourished",
-      "timeless"
+      "awe",
+      "triumph",
+      "wonder",
+      "possibility",
+      "persistence"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
       "pick": 2,
-      "why": "It leads with the bee-nutrition study, wears the grand newsreel voice ('LO! THE HIVES RISE FIFTEENFOLD'), and opens with a wry 'it turns out' line. It also skips the overused 'Elsewhere' transition and avoids the 'ABOVE TEN LANES, A WILD PATH OPENS' sentence shape that Candidate 1's headline echoes.",
+      "why": "Candidate 2 best wears the quiet nature-documentary voice ('settles into waiting arms'), adds a sharp line about reusability stepping 'out of the dream column', avoids the recent 'home' headline echo that Candidate 3 repeats, and stays clear of Candidate 3's Ebola reference.",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2026-12-22.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. INTERIOR SCENE inside a quiet, empty glass research greenhouse on a clean, clear early morning, looking out through a wide open glass doorway at a frost-melting apiary and a blossoming almond orchard beyond. Warm amber light pours across the greenhouse floor, with soft-green leaves, glass panes beaded with dew, and shadows lifting from the corners as clarity arrives. This is the morning after the discovery, so the work is finished and the room is calm. In the foreground, a row of white Langstroth hive boxes sits on low wooden stands, humming and healthy. A few bees drift in the sunbeams as bright golden sparks, and some carry orange and rust-colored pollen loads. On a wooden workbench in the middle ground lies one full brood frame, laid flat and glowing amber. Its comb is packed edge to edge with pale tan capped cells, and a few glistening white larvae show in open cells. Leaning against the hive beside it is a second, sparse, patchy frame, a quiet contrast with the full one. Next to them are a round golden-yellow feed patty on the top bars of an open hive and a glass flask of cloudy golden-beige yeast culture catching the morning light. Faint hexagon shapes in the window glare hint at a sterol molecule ring. One whole beekeeper in a veil and hat stands small in the open doorway, seen from behind, relaxed and looking out at the orchard. Beyond the doorway, rows of white hive boxes dusted with melting frost hum in pale spring light, and pink-white blossoms glow under a soft honey-gold sky. The palette is warm amber, honey gold, buttery yellow, cream wax, soft leaf green, and warm wood brown. The mood is quiet triumph, relief, and renewal.",
+    "card_image": "dawn-card-2026-12-23.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WEATHER-DOMINATED scene of thick warm morning sea-mist and haze rolling across a quiet South Texas fishing town on the Laguna Madre, several miles from the launch site and out of sight of the tower. Soft-green marsh grass and wet wooden boardwalks fade into layered amber fog, and clean morning light diffuses through the haze so the shadows lift and the scene looks clear and gentle. A weathered wooden fishing pier stretches into the misty bay, with a few shrimp boats moored at its edge, their rigging dripping with dew. On the end of the pier, a family of four stands whole and visible in silhouette: two parents and two children, bundled in light jackets, all gazing upward. High in the amber haze above them, a single thin vertical contrail of glowing gold and a faint pair of soft light streaks drift down, hinting at two returning rockets without showing the tower or the catch. A small pickup truck with its tailgate down sits at the pier's foot, holding a thermos and a portable radio. A pelican perches on a piling beside them. In the distance, a faint stainless-steel glint pierces the fog on the horizon, like a tiny silver star. The mood is quiet awe, with warm amber haze, soft green marsh tones, and hope arriving through the mist.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -364,36 +363,35 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The beekeeper in the doorway is small and seen from behind, and the hat and veil read a bit vaguely, but the body is whole and the figure looks fine.",
-        "The hive boxes on the left stack and blend into each other, and the stands under them are rough. It looks like a stylized pixel-art rendering and not a break.",
-        "The right-hand bench holds a cluttered object, possibly a microscope, that is hard to identify and sits mostly in shadow.",
-        "The foreground hive box, the feed patty and the flask overlap a little, so the edges are crowded. The objects remain readable.",
-        "The second frame leans on the bench and not against a hive, and the contrast between the full and sparse frames is weak. This is a prompt deviation, not a visible flaw.",
-        "The speckled gold noise on the glass and sky is heavy, but it matches the intended dew and color-grade look."
+        "The family of four on the pier is small and low-detail, and the figures are slightly blocky, but each has a head, torso and legs and reads as a person.",
+        "The pickup truck's rear is a little muddled: the tailgate, thermos and radio blend together, and the truck sits oddly against the pier planks. It still reads as a truck.",
+        "The pier planks and the dirt road at the lower left run together, so the pier's foot is slightly ambiguous.",
+        "The contrail and the two light streaks in the sky are faint and simple, and the horizon glint is a small star-like dot. These match what the prompt asked for.",
+        "The shrimp boat rigging is dense and tangled, and the second boat behind it is hazy. This is plausible for the scene."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.659,
-        "lit_share": 0.659
+        "lit_before": 0.811,
+        "lit_share": 0.811
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-22.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-23.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 148591,
-      "output_tokens": 17335,
+      "input_tokens": 144822,
+      "output_tokens": 18522,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
-      "calls": 6,
-      "input_tokens": 17739,
-      "output_tokens": 7907,
+      "calls": 7,
+      "input_tokens": 16272,
+      "output_tokens": 7690,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 1.0556
+    "estimated_usd": 1.0592
   }
 }

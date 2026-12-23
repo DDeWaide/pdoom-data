@@ -50189,5 +50189,400 @@
       },
       "estimated_usd": 1.0556
     }
+  },
+  {
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T10:37:58.066003+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 63.8,
+      "raw_percentage": 61.6,
+      "blind_scores": [
+        60.3,
+        61.3,
+        61.7,
+        61.8,
+        62.3
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 0.75,
+        "min": 60.3,
+        "max": 62.3,
+        "se": 0.19
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 61.8,
+        "2": 61.7,
+        "3": 60.3,
+        "4": 61.3,
+        "5": 62.3
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 3,
+            "medium": 2
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "elevated",
+          "votes": {
+            "elevated": 5
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 2,
+        "why": "Candidate 2 has the cleanest wire-service headline ('MACHINE PROVES BIRCH AND SWINNERTON-DYER': plain nouns, one verb, no adjectives) and a real, specific driver. Candidate 1 recycles the 12-12 'peace on Earth is scheduled' joke, and Candidate 3 rests on a 'reportedly considering' story and reuses t",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 41.7,
+            "scores": [
+              34.0,
+              38.0,
+              41.0,
+              46.0,
+              47.0
+            ]
+          },
+          "Alignment": {
+            "value": 24.3,
+            "scores": [
+              22.0,
+              23.0,
+              23.0,
+              27.0,
+              29.0
+            ]
+          },
+          "Governance": {
+            "value": 32.0,
+            "scores": [
+              31.0,
+              31.0,
+              31.0,
+              34.0,
+              38.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 58.0,
+            "scores": [
+              57.0,
+              58.0,
+              58.0,
+              58.0,
+              58.0
+            ]
+          },
+          "Nuclear": {
+            "value": 27.0,
+            "scores": [
+              23.0,
+              27.0,
+              27.0,
+              27.0,
+              33.0
+            ]
+          },
+          "Biotech": {
+            "value": 13.7,
+            "scores": [
+              13.0,
+              13.0,
+              14.0,
+              14.0,
+              14.0
+            ]
+          },
+          "Cyber": {
+            "value": 29.0,
+            "scores": [
+              27.0,
+              29.0,
+              29.0,
+              29.0,
+              29.0
+            ]
+          },
+          "Climate": {
+            "value": 14.7,
+            "scores": [
+              13.0,
+              14.0,
+              15.0,
+              15.0,
+              16.0
+            ]
+          },
+          "Wild Card": {
+            "value": 14.0,
+            "scores": [
+              11.0,
+              13.0,
+              13.0,
+              16.0,
+              17.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 61.6,
+            "sd": 0.75,
+            "se": 0.19,
+            "scores": [
+              60.3,
+              61.3,
+              61.7,
+              61.8,
+              62.3
+            ]
+          },
+          "power": {
+            "value": 37.0,
+            "sd": 1.27,
+            "se": 0.67,
+            "scores": [
+              36.0,
+              36.0,
+              37.1,
+              37.8,
+              39.0
+            ]
+          },
+          "mean": {
+            "value": 28.0,
+            "sd": 1.46,
+            "se": 0.61,
+            "scores": [
+              27.0,
+              27.1,
+              28.3,
+              28.7,
+              30.6
+            ]
+          },
+          "max": {
+            "value": 58.0,
+            "sd": 0.45,
+            "se": 0.0,
+            "scores": [
+              57.0,
+              58.0,
+              58.0,
+              58.0,
+              58.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 61.6,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 61.6,
+        "se": 0.19,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 7.6,
+        "K": 0.374,
+        "shock_p": 0.004,
+        "innovation": -3.5,
+        "prev": 65.1,
+        "noise_sd": 4.5,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "AI claims another Millennium Prize Problem \u2013 the third this year. With a proof almost 900 pages long, OpenAI\u2019s team has confirmed the Birch and Swinnerton-Dyer conjecture, a revered maths problem related to elliptic curves",
+      "category": "AI Capability",
+      "blurb": "MACHINE PROVES BIRCH AND SWINNERTON-DYER",
+      "summary": "Three Millennium Prize Problems in a year, the latest a 900-page proof that mathematicians would quite like to see the receipts for. Meanwhile Russia fired a missile volley ahead of its own Christmas ceasefire, Kim pencilled more warheads into his 2027 plans, and Congress and Beijing are trading chip bans for rare-earth bans. The machines are doing number theory and the humans are doing the other thing.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "elevated",
+          "detail": "OpenAI claims Birch and Swinnerton-Dyer as AI's third Millennium Prize this year, and Meta's agents now coordinate with each other in the background."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "Congress passes sweeping AI chip export controls that Trump may not sign, and China promises countermeasures."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "elevated",
+          "detail": "Deadly Russian strikes on Kyiv and Zaporizhzhia, Pakistani air raids in Afghanistan and a 20-death blast in Serbia fill the pre-holiday docket."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "Experts warn that the OpenAI agent 'wedding' shows how humanizing AI blurs accountability, while users flee Anthropic's tighter guardrails."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "Emergency spacewalks to fix the ISS cooling system and a computer made of multiplying bacteria keep things odd but contained."
+        }
+      ],
+      "mood": [
+        "unsettled",
+        "cerebral",
+        "wintry",
+        "tense"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-23.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no numbers, no antialiasing. A wide aerial view looking down at a 45-degree angle over a vast basalt plain in a hellish otherworld. Furnace-orange and blood-red light glows up from rivers of lava below, and the sky is a glare of crimson haze with bruised violet clouds. A broad lava river winds across the whole plain in the exact shape of an elliptic curve: a closed oval loop on the left and an open branch sweeping off toward the horizon on the right. Small white-gold embers sit along it like beads, evenly spaced as prime numbers. Seven colossal obsidian gates stand in a wide arc on the plain, each a tall rectangular monolith with a carved frame. Three of them have been thrown wide open and blaze with white-orange furnace light that spills across the ground in long glowing fans. The other four stay sealed, their faces lit blood red from below, with violet shadows pooling behind them. Hundreds of glowing pale pages stream out of the open gates and swirl into the red sky like a storm of burning paper, all of it plainly visible. In the foreground, on a cracked basalt ledge, a tiny huddle of six whole human figures in tweed jackets and long coats looks up at the gates. Their silhouettes are small and crisp against the lava glow, and they are dwarfed by the scale of the plain. Everything is brightly lit in red, orange and violet, malevolent and unsafe, like a boss stage in a 16-bit game.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The six figures in the foreground are small and simply drawn, with little facial detail, and they are close together. Their silhouettes still read clearly as six separate people, so nothing looks fused.",
+          "The pages that were meant to stream out of the gates come across as scattered glowing gold specks or embers, not clearly as paper. They are still readable as a swirling storm.",
+          "The lava river's elliptic-curve shape is only loosely suggested. It reads as a loop on the left and a winding branch on the right.",
+          "Some of the gates are hard to make out among the dark rocks, but the three open and four sealed gates can still be counted.",
+          "The ledge in the foreground is dark purple, but the figures stand out against the lava glow."
+        ],
+        "tone": {
+          "gain": 2.05,
+          "lit_before": 0.318,
+          "lit_share": 0.512
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 36.2,
+      "driver": "SpaceX makes historic double catch of Starship rocket. The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "category": "Technology",
+      "blurb": "ON TEXAS MUDFLATS, STARSHIP SETTLES INTO WAITING ARMS",
+      "summary": "Both halves of an orbital rocket came back whole for the first time, as SpaceX's launch tower caught Starship's upper stage on Flight 16 after having already caught its booster. A fully reusable spacecraft, long called the holy grail of rocketry, just took a very real step out of the dream column. Elsewhere, John Ukomadu went from a $250 open tryout to an NBA debut with the Washington Wizards, and scientists found that boosting a single protein helps the brain's own support cells clear Alzheimer's plaques in mice.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "Boosting one protein switched on the brain's natural cleanup crew, which cleared existing Alzheimer's plaques and preserved memory in mice."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "bright",
+          "detail": "Kenya was officially declared in the clear after 42 straight days with no new cases, a win for the health teams who acted quickly."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "Two years after paying $250 to attend an open tryout, John Ukomadu stepped onto an NBA court as a Washington Wizard."
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "Global battery storage is set to grow tenfold within a decade, putting more saved-up renewable power into homes."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "blazing",
+          "detail": "SpaceX recovered both Starship stages in a single flight, the first full catch of an orbital rocket."
+        }
+      ],
+      "mood": [
+        "awe",
+        "triumph",
+        "wonder",
+        "possibility",
+        "persistence"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 2,
+        "why": "Candidate 2 best wears the quiet nature-documentary voice ('settles into waiting arms'), adds a sharp line about reusability stepping 'out of the dream column', avoids the recent 'home' headline echo that Candidate 3 repeats, and stays clear of Candidate 3's Ebola reference.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-23.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. WEATHER-DOMINATED scene of thick warm morning sea-mist and haze rolling across a quiet South Texas fishing town on the Laguna Madre, several miles from the launch site and out of sight of the tower. Soft-green marsh grass and wet wooden boardwalks fade into layered amber fog, and clean morning light diffuses through the haze so the shadows lift and the scene looks clear and gentle. A weathered wooden fishing pier stretches into the misty bay, with a few shrimp boats moored at its edge, their rigging dripping with dew. On the end of the pier, a family of four stands whole and visible in silhouette: two parents and two children, bundled in light jackets, all gazing upward. High in the amber haze above them, a single thin vertical contrail of glowing gold and a faint pair of soft light streaks drift down, hinting at two returning rockets without showing the tower or the catch. A small pickup truck with its tailgate down sits at the pier's foot, holding a thermos and a portable radio. A pelican perches on a piling beside them. In the distance, a faint stainless-steel glint pierces the fog on the horizon, like a tiny silver star. The mood is quiet awe, with warm amber haze, soft green marsh tones, and hope arriving through the mist.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The family of four on the pier is small and low-detail, and the figures are slightly blocky, but each has a head, torso and legs and reads as a person.",
+          "The pickup truck's rear is a little muddled: the tailgate, thermos and radio blend together, and the truck sits oddly against the pier planks. It still reads as a truck.",
+          "The pier planks and the dirt road at the lower left run together, so the pier's foot is slightly ambiguous.",
+          "The contrail and the two light streaks in the sky are faint and simple, and the horizon glint is a small star-like dot. These match what the prompt asked for.",
+          "The shrimp boat rigging is dense and tangled, and the second boat behind it is hazy. This is plausible for the scene."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.811,
+          "lit_share": 0.811
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 144822,
+        "output_tokens": 18522,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 7,
+        "input_tokens": 16272,
+        "output_tokens": 7690,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 1.0592
+    }
   }
 ]
