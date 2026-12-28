@@ -52827,5 +52827,402 @@
       },
       "estimated_usd": 0.9196
     }
+  },
+  {
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T12:33:42.722708+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 65.9,
+      "raw_percentage": 67.4,
+      "blind_scores": [
+        66.9,
+        67.1,
+        67.6,
+        67.6,
+        67.8
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 0.38,
+        "min": 66.9,
+        "max": 67.8,
+        "se": 0.2
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 67.6,
+        "2": 66.9,
+        "3": 67.6,
+        "4": 67.1,
+        "5": 67.8
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 3,
+            "low": 2
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "high",
+          "votes": {
+            "high": 5
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1's 'A BRIEF CORRESPONDENCE WITH HAVANA' wears the dry-understatement directive most closely, and its summary avoids recent tics: no 'Washington spent' opener, no 'which is a sentence' kicker. It names the Cuba strike plainly and lands two quiet jokes, the drills as 'good preparation' and ",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 20.7,
+            "scores": [
+              16.0,
+              19.0,
+              21.0,
+              22.0,
+              22.0
+            ]
+          },
+          "Alignment": {
+            "value": 35.3,
+            "scores": [
+              34.0,
+              34.0,
+              34.0,
+              38.0,
+              38.0
+            ]
+          },
+          "Governance": {
+            "value": 27.0,
+            "scores": [
+              26.0,
+              27.0,
+              27.0,
+              27.0,
+              29.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 63.0,
+            "scores": [
+              63.0,
+              63.0,
+              63.0,
+              63.0,
+              63.0
+            ]
+          },
+          "Nuclear": {
+            "value": 26.7,
+            "scores": [
+              26.0,
+              26.0,
+              27.0,
+              27.0,
+              31.0
+            ]
+          },
+          "Biotech": {
+            "value": 46.7,
+            "scores": [
+              37.0,
+              46.0,
+              47.0,
+              47.0,
+              47.0
+            ]
+          },
+          "Cyber": {
+            "value": 19.0,
+            "scores": [
+              9.0,
+              17.0,
+              19.0,
+              21.0,
+              22.0
+            ]
+          },
+          "Climate": {
+            "value": 33.0,
+            "scores": [
+              33.0,
+              33.0,
+              33.0,
+              33.0,
+              38.0
+            ]
+          },
+          "Wild Card": {
+            "value": 14.0,
+            "scores": [
+              14.0,
+              14.0,
+              14.0,
+              14.0,
+              16.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 67.4,
+            "sd": 0.38,
+            "se": 0.2,
+            "scores": [
+              66.9,
+              67.1,
+              67.6,
+              67.6,
+              67.8
+            ]
+          },
+          "power": {
+            "value": 40.8,
+            "sd": 0.76,
+            "se": 0.15,
+            "scores": [
+              39.3,
+              40.6,
+              40.9,
+              41.0,
+              41.2
+            ]
+          },
+          "mean": {
+            "value": 31.6,
+            "sd": 1.32,
+            "se": 0.75,
+            "scores": [
+              29.9,
+              30.4,
+              32.1,
+              32.3,
+              33.0
+            ]
+          },
+          "max": {
+            "value": 63.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "scores": [
+              63.0,
+              63.0,
+              63.0,
+              63.0,
+              63.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 67.4,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 67.4,
+        "se": 0.2,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 13.16,
+        "K": 0.649,
+        "shock_p": 0.096,
+        "innovation": 4.4,
+        "prev": 63.0,
+        "noise_sd": 4.5,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "Trump said the U.S. struck a Cuban military site he says built attack drones, warning of a harsher response if Cuba acts offensively.",
+      "category": "Geopolitics",
+      "blurb": "A BRIEF CORRESPONDENCE WITH HAVANA",
+      "summary": "Two days of air-raid drills turned out to be good preparation: Washington has struck Havana's drone and missile sites, the president says he is 'locked and loaded,' and Moscow is already calling it unprovoked. Meanwhile Congo's Ebola count passes 14,000, Iran says its nuclear work is stronger than ever and inspectors can stay home, and Hacker News is busy arguing over whether Claude has been issued a trojan and a license to kill. A festive week, all told.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "Nvidia's share of global EUV capacity has jumped from 1% to as much as 9%, a sign of how much hardware the AI race is swallowing."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "The chip export-control bill will become law without Trump's signature, as Singapore becomes the first country to charge Megaspeed."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "US strikes on Cuba, condemned by the Kremlin and much of the world, land on top of fighting in Lebanon, Yemen and Gaza."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "Allegations of a trojan in Claude Desktop and debate over 'kill authority' have rattled trust in a safety-branded lab."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "A deadly concert crush in Cameroon and a presidential feud with the Fed add noise but not doom."
+        }
+      ],
+      "mood": [
+        "tense",
+        "smoky",
+        "Caribbean",
+        "uneasy",
+        "escalatory"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-28.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no numbers, no antialiasing. A silhouette composition on a flat rooftop terrace in Regla, across Havana Bay from Old Havana, in the hour before dawn. The whole sky is a vast wall of blood-red and furnace-orange glare. A towering column of smoke on the far shore of the bay glows from below, with violet-bruised edges, and the water of the bay is a sheet of molten orange reflecting it. Along the horizon the Morro castle and its lighthouse stand as sharp violet silhouettes. Beyond them the pastel colonial skyline of Old Havana and the Capitolio dome are mostly unlit, with a few tiny yellow windows, since the blackout has taken the rest. In the foreground a middle-aged Cuban woman and her teenage grandson stand whole and full-length at the low parapet, rendered as bold violet-maroon silhouettes against the glow. She clutches a shawl at her throat, and he has an arm around her shoulders. Both face the burning shore with rigid, frozen posture. Beside them are a rusted water tank, a clothesline of sheets glowing orange, and a rooftop antenna. A few stray pigeons scatter across the red sky. Hot orange light rakes up from the bay onto their outlines and the rooftop tiles, so every shape is clearly readable, and the shadows are saturated violet and maroon, never black. The mood is malevolent and hellish, with a sense that nothing here is safe.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The birds in the sky are tiny X-shaped blobs that read more like planes or debris than pigeons.",
+          "The boy's arm around the woman's shoulders merges into the shawl, and both figures are dark silhouettes, so the contact point is slightly muddy.",
+          "The woman's shawl-clutching gesture can't be seen because both figures face away from the viewer.",
+          "The foreground tiles and the parapet's red stains are noisy, but they read as rooftop wear."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.543,
+          "lit_share": 0.543
+        }
+      },
+      "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-28.png"
+    },
+    "dawn": {
+      "percentage": 34.1,
+      "driver": "The student-led movement in Serbia claims it won the presidential election, with candidate Radomir Sai\u010di\u0107 at 83.7% in preliminary figures from pollster CRTA.",
+      "category": "Peace",
+      "blurb": "STUDENTS SWEEP A CHEMIST INTO SERBIA'S PRESIDENCY",
+      "summary": "Serbia has a new president: chemistry professor Radomir Sai\u010di\u0107, carried by a student-led movement to a first-round win with about 83.7% of the vote. Young people organized, campaigned and won at the ballot box, a peaceful handover powered by a generation that decided to show up. In medicine, U.S. five-year cancer survival has reached 70%, and New Scientist reports that landmark approvals of psychedelic treatments for hard-to-treat anxiety and depression are expected in 2027.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "bright",
+          "detail": "Researchers found that blocking a single protein can reprogram immune cells to recognize and destroy cancer far more effectively."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "blazing",
+          "detail": "Serbia's student movement united voters behind a professor and won the presidency outright in the first round."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "An Arizona neighborhood built 'Arches for Ava,' a glowing tunnel of Christmas lights outside the home of an 11-year-old girl."
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "Almost 1.7 million animal species now have DNA barcodes in a global registry that is cataloguing life on Earth."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "Cheerful self-driving trash cans are rolling through Japan's busiest train station, proving that clever machines can also be cute."
+        }
+      ],
+      "mood": [
+        "hopeful",
+        "energized",
+        "proud",
+        "renewed",
+        "bright"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1 pairs a big, single-verb triumph headline with the witty 'chemist' twist. It also skips the overused 'Elsewhere' transition that Candidates 2 and 3 borrow from recent cards, and it stays purely positive without hinting at corruption.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-28.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. NIGHT SCENE on a quiet Belgrade side street after the polls have closed. Deep indigo-black shadows fill the sky and doorways, and every bit of light comes from artificial sources. The cobblestones are wet and reflect pools of warm amber. A soft green glow from a pharmacy's neon cross spills across the lower left of the street. On the right, a small newspaper kiosk glows from within, its shutter half raised. Inside, rows of identical newspaper front pages show the same photo: a silver-haired, kindly professor with round glasses, framed by a tiny flask icon and a thin red, blue and white stripe, with no legible text, only abstract gray lines. On the cracked plaster wall beside it, layers of wheatpasted posters repeat that same gentle portrait. Some are torn at the corners, and one has a hand-drawn green flask doodle and a stenciled red handprint. Below the posters, a row of small candles in glass jars flickers along the curb, and a few wilted carnations lie beside them. A single iron streetlamp with a green-tinted shade throws a warm amber cone onto the wall. A stray ginger cat sits whole and calm in the light, looking up at the posters. A small tricolor flag is taped to the kiosk window. Some shadows near the wall are lifting into soft green-amber haze, as if clarity were arriving. The mood is quiet, dignified and hopeful. The palette is warm amber, soft sage green and deep blue-black.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The four wall posters and the kiosk front pages repeat the same portrait. The faces are soft and slightly smudged from the pixelation, but they read as a deliberate repeated image.",
+          "The red handprint and green flask doodle on the lower right poster are small painted marks, not a detached body part, so they read as graffiti.",
+          "A dark post or bollard stands behind the cat at the curb. It blends into the shadow and makes the cat's silhouette a little hard to read.",
+          "The pharmacy's neon cross and the left-hand buildings are heavily darkened and low-detail, but they read as background.",
+          "The kiosk interior is a cluster of overlapping pages with no clear structure, though it reads as a newspaper display."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.261,
+          "lit_share": 0.261
+        }
+      },
+      "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-28.png"
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 125850,
+        "output_tokens": 17218,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 7,
+        "input_tokens": 17520,
+        "output_tokens": 9655,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 0.9793
+    }
   }
 ]
