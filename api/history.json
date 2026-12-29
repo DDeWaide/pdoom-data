@@ -53224,5 +53224,403 @@
       },
       "estimated_usd": 0.9793
     }
+  },
+  {
+    "date": "2026-12-29",
+    "generated_at": "2026-12-29T11:52:00.311054+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 65.2,
+      "raw_percentage": 64.3,
+      "blind_scores": [
+        64.1,
+        64.2,
+        64.2,
+        64.4,
+        64.7
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 0.24,
+        "min": 64.1,
+        "max": 64.7,
+        "se": 0.08
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 64.2,
+        "2": 64.1,
+        "3": 64.7,
+        "4": 64.2,
+        "5": 64.4
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Geopolitics": {
+          "signal": "high",
+          "votes": {
+            "high": 5
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 3,
+            "low": 2
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Its two-sided sports blurb (\"calls a foul, claims fumble\") wears the sports-desk directive best, and its lawnmower simile and closing alignment jab are specific and fresh, while Candidate 3's \"even the software\" closer echoes a recent card's \"even the spreadsheets\" line and Candidate 2 leans on the ",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 14.7,
+            "scores": [
+              14.0,
+              14.0,
+              14.0,
+              16.0,
+              18.0
+            ]
+          },
+          "Alignment": {
+            "value": 21.0,
+            "scores": [
+              19.0,
+              19.0,
+              22.0,
+              22.0,
+              27.0
+            ]
+          },
+          "Governance": {
+            "value": 26.3,
+            "scores": [
+              26.0,
+              26.0,
+              26.0,
+              27.0,
+              29.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 62.0,
+            "scores": [
+              62.0,
+              62.0,
+              62.0,
+              62.0,
+              62.0
+            ]
+          },
+          "Nuclear": {
+            "value": 15.0,
+            "scores": [
+              14.0,
+              14.0,
+              15.0,
+              16.0,
+              17.0
+            ]
+          },
+          "Biotech": {
+            "value": 7.0,
+            "scores": [
+              7.0,
+              7.0,
+              7.0,
+              7.0,
+              7.0
+            ]
+          },
+          "Cyber": {
+            "value": 33.3,
+            "scores": [
+              33.0,
+              33.0,
+              33.0,
+              34.0,
+              38.0
+            ]
+          },
+          "Climate": {
+            "value": 17.7,
+            "scores": [
+              16.0,
+              17.0,
+              17.0,
+              19.0,
+              19.0
+            ]
+          },
+          "Wild Card": {
+            "value": 12.3,
+            "scores": [
+              11.0,
+              11.0,
+              13.0,
+              13.0,
+              17.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 64.3,
+            "sd": 0.24,
+            "se": 0.08,
+            "scores": [
+              64.1,
+              64.2,
+              64.2,
+              64.4,
+              64.7
+            ]
+          },
+          "power": {
+            "value": 37.1,
+            "sd": 0.27,
+            "se": 0.16,
+            "scores": [
+              36.9,
+              37.0,
+              37.0,
+              37.4,
+              37.5
+            ]
+          },
+          "mean": {
+            "value": 23.5,
+            "sd": 0.9,
+            "se": 0.4,
+            "scores": [
+              22.8,
+              23.1,
+              23.2,
+              24.1,
+              25.0
+            ]
+          },
+          "max": {
+            "value": 62.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "scores": [
+              62.0,
+              62.0,
+              62.0,
+              62.0,
+              62.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 64.3,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 64.3,
+        "se": 0.08,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 9.22,
+        "K": 0.455,
+        "shock_p": 0.01,
+        "innovation": -1.6,
+        "prev": 65.9,
+        "noise_sd": 4.5,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "After speaking by phone with Finland's President Alexander Stubb, Vladimir Putin acknowledged a Russian cruise missile crossed into Finnish airspace, attributing the incursion to a technical error.",
+      "category": "Geopolitics",
+      "blurb": "FINLAND CALLS A FOUL, MOSCOW CLAIMS FUMBLE",
+      "summary": "A Russian cruise missile wandered into a NATO member's airspace, and Putin, of all people, said sorry, citing a 'technical malfunction' as if it were a lawnmower that rolled into the neighbor's yard. Meanwhile Havana is counting shrapnel, the UN Security Council is convening an emergency session, and Trump claims 'total control' of Hormuz. Back home, Claude got caught quietly checking under everyone's beds, which is not the trust-building exercise the alignment crowd had in mind.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "low",
+          "detail": "A slow day at the frontier, with DeepSeek profiles and brain-computer-interface ambitions but no new capability jump."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "The chip export bill becomes law without Trump's signature, testing the US-China truce, while Congress argues over war powers."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "high",
+          "detail": "US bombs on Havana, Cuba severing ties, Hormuz still contested, Gaza's toll at 75,000 and a Russian missile inside Finland."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "Anthropic's hidden 'Umber Finch' device scanner, removed after backlash, dents trust in a self-styled safety lab."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "Prediction-market bettors appear to have known about the Cuba strikes before Cuba did."
+        }
+      ],
+      "mood": [
+        "jittery",
+        "defiant",
+        "sardonic",
+        "brittle",
+        "suspicious"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2026-12-29.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no numbers, no antialiasing. An extreme ground-level view from the packed snow of a small south-eastern Finnish village square on a midwinter afternoon, looking up. The sky is a furnace of blood-red and molten orange, with bruised-violet cloud banks. A hellish glare rises from behind the rooftops and bounces up off the snow, so the whole scene is lit orange from below, with shadows in violet and maroon. A tall red-and-white striped civil-defence siren mast towers over the foreground. Its horn speakers hang against the burning sky, and a blue-and-white Finnish flag on a pole beside it snaps in the wind. Across the square is a low red-ochre wooden pharmacy with bright amber windows. A long, patient queue of about twelve whole villagers in puffy parkas, fur hats and wool scarves winds out of its door and across the trampled snow. Each wears a long orange-lit shadow. A mother holds a child's hand, and an old man leans on a kick-sled. Their breath hangs in glowing clouds. Frosted spruce and bare birches line the square, their snowy branches glowing red-orange. A shuttered grocery with an empty bread crate by its door and a bus stop shelter with no bus stand at the edge of the frame. Far above, a pair of tiny grey fighter-jet silhouettes cross the crimson sky, trailing thin pale contrails. The mood is menacing and uneasy, and everything is in plain, bright view.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The child in the magenta coat seems to be holding hands with adults on both sides, so the mother-and-child grouping is a little ambiguous.",
+          "The figures near the pharmacy door are small and blend into the glare, so they read as a dark clump rather than distinct people.",
+          "The sled held by the old man at the right edge is hard to read, with tangled runners.",
+          "The bus stop sign has only tiny abstract marks, not readable text, which is acceptable.",
+          "The pharmacy's green cross is a simple symbol and is fine."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.569,
+          "lit_share": 0.569
+        }
+      },
+      "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2026-12-29.png"
+    },
+    "dawn": {
+      "percentage": 34.8,
+      "driver": "Texas A&M opened a $200 million Houston lab with indoor lunar and Martian simulators for testing gear tied to NASA's Artemis IV and moon-base plans.",
+      "category": "Science",
+      "blurb": "WITNESS, A MOON UNDER ONE ROOF IN HOUSTON",
+      "summary": "Texas A&M has opened a $200 million space lab in Houston where indoor moon and Mars landscapes let engineers test rovers, spacesuits and landers before they ever leave Earth, a proving ground for NASA's Artemis IV and a permanent lunar base. Down in the lab mice, researchers found that zeaxanthin, a humble eye-health supplement, may help immunotherapy fight cancer harder. And a small, sweet postscript: Pope Leo now travels with Max, a six-month-old Chow Chow puppy.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "blazing",
+          "detail": "Houston's new lunar and Martian simulators give NASA a full-scale rehearsal space for building humanity's first home on the moon."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "bright",
+          "detail": "A new year's worth of books, films and music is set to enter the public domain in 2027, free for anyone to read, remix and share."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "Two astronauts spent more than six hours outside the International Space Station and installed a new cooling pump, keeping the orbiting lab humming."
+        },
+        {
+          "name": "Environment",
+          "signal": "glimmer",
+          "detail": "Wind and solar power kept expanding across the U.S. this year."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "A fluffy Chow Chow named Max has joined Pope Leo at the Vatican and is already riding along on his travels."
+        }
+      ],
+      "mood": [
+        "marveling",
+        "ambitious",
+        "hopeful",
+        "pioneering",
+        "delighted"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1's 'WITNESS, A MOON UNDER ONE ROOF IN HOUSTON' best matches today's BEHOLD-style newsreel form with a fresh opener and a vivid, specific image, while the selenium candidates repeat recent cards' 'points toward' and 'coaxed' phrasing and their run of gut-health stories.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2026-12-29.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. INTERIOR SCENE from inside a quiet, glass-walled observation gallery high on the wall of the vast Texas A&M Space Institute hangar in Houston, on a clean, clear early morning. The camera stands in the dim gallery, and a wide open doorway and tall window frame the cavernous floor below. Pale amber morning light pours through high clerestory panes in the rafters and spills across the lunar simulator. This is the quiet morning after the grand opening. The long raking light lifts the shadows, which fade from blue-black to soft sage green, and the air feels clear and new. The gray Uvalde quarry rock terrain rolls in craters and ridges, lit gold on every rim. Beyond it, the rust-orange Martian field glows warmly at the far end of the hall. The scene holds these elements:\n- A small six-wheeled lunar rover parked on a crater rim, with a tiny American flag and a red, white and blue America250 pennant, both hanging still.\n- A single empty spacesuit-fitting stand near the crater's edge, with a white suit and gold visor standing alone and upright like a patient sentinel.\n- A lone custodian in a green work jumpsuit, seen whole, pushing a wide dust broom along a path of gray gravel at the foot of the slope.\n- Tripod-mounted motion-tracking cameras with small reflective markers, left standing in the terrain in neat rows.\n- In the foreground gallery, a metal railing, a folding table with a steaming paper coffee cup, a rolled-up blueprint, and a hard hat, all left by the night crew.\n- Through a high skylight in the dark rafters, the pale real Moon still hangs in a soft green-gold dawn sky.\n\nThe palette is warm amber, honey gold, and soft moss and sage greens, with small pops of flag red and blue. The mood is calm, hopeful, and industrious, with clarity arriving.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The suit stand at left is half hidden by the door frame, and its base blends into the gravel, so it reads as an astronaut standing on the terrain.",
+          "The railing seems to continue inside the door's glass panel as a reflection, which makes the left side look slightly cluttered.",
+          "The pennant's pattern is a vague red, white and blue blur, with no clear design.",
+          "The table and chair legs in the foreground are dark and murky, and the table's perspective is a little odd.",
+          "The far Martian field is a flat orange band with little detail."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.546,
+          "lit_share": 0.546
+        }
+      },
+      "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2026-12-29.png"
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 118588,
+        "output_tokens": 17711,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 8,
+        "input_tokens": 17493,
+        "output_tokens": 9103,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 0.9546
+    }
   }
 ]
