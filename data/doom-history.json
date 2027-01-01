@@ -54417,5 +54417,402 @@
       },
       "estimated_usd": 0.9668
     }
+  },
+  {
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T10:37:44.375305+00:00",
+    "prompt_version": "v4-factors",
+    "doom": {
+      "percentage": 62.5,
+      "raw_percentage": 61.5,
+      "blind_scores": [
+        60.2,
+        60.3,
+        60.8,
+        63.5,
+        64.6
+      ],
+      "spread": {
+        "n": 5,
+        "sd": 2.03,
+        "min": 60.2,
+        "max": 64.6,
+        "se": 1.25
+      },
+      "aggregate": "trimmed",
+      "sample_scores": {
+        "1": 63.5,
+        "2": 60.8,
+        "3": 60.2,
+        "4": 64.6,
+        "5": 60.3
+      },
+      "factor_consensus": {
+        "AI Capability": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Governance": {
+          "signal": "medium",
+          "votes": {
+            "medium": 3,
+            "low": 2
+          }
+        },
+        "Geopolitics": {
+          "signal": "elevated",
+          "votes": {
+            "high": 2,
+            "elevated": 3
+          }
+        },
+        "Alignment": {
+          "signal": "medium",
+          "votes": {
+            "medium": 5
+          }
+        },
+        "Wild Card": {
+          "signal": "low",
+          "votes": {
+            "low": 5
+          }
+        }
+      },
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1 has the tightest tabloid headline, 'HOUTHIS SEED THE RED SEA', with one hard, cheeky verb, and its summary avoids the 'locked and loaded' line already used on the 12-28 card that both rivals recycle.",
+        "fallback": false
+      },
+      "shadow": {
+        "prompt_sha": "39d4f75eedc0",
+        "samples": 5,
+        "fronts": {
+          "AI Capability": {
+            "value": 32.7,
+            "scores": [
+              31.0,
+              31.0,
+              33.0,
+              34.0,
+              38.0
+            ]
+          },
+          "Alignment": {
+            "value": 22.7,
+            "scores": [
+              22.0,
+              22.0,
+              23.0,
+              23.0,
+              26.0
+            ]
+          },
+          "Governance": {
+            "value": 20.0,
+            "scores": [
+              17.0,
+              19.0,
+              20.0,
+              21.0,
+              24.0
+            ]
+          },
+          "Geopolitics": {
+            "value": 59.0,
+            "scores": [
+              58.0,
+              58.0,
+              58.0,
+              61.0,
+              62.0
+            ]
+          },
+          "Nuclear": {
+            "value": 14.0,
+            "scores": [
+              14.0,
+              14.0,
+              14.0,
+              14.0,
+              14.0
+            ]
+          },
+          "Biotech": {
+            "value": 6.3,
+            "scores": [
+              6.0,
+              6.0,
+              6.0,
+              7.0,
+              7.0
+            ]
+          },
+          "Cyber": {
+            "value": 17.0,
+            "scores": [
+              16.0,
+              17.0,
+              17.0,
+              17.0,
+              19.0
+            ]
+          },
+          "Climate": {
+            "value": 27.7,
+            "scores": [
+              27.0,
+              27.0,
+              27.0,
+              29.0,
+              31.0
+            ]
+          },
+          "Wild Card": {
+            "value": 13.0,
+            "scores": [
+              11.0,
+              13.0,
+              13.0,
+              13.0,
+              19.0
+            ]
+          }
+        },
+        "composites": {
+          "max_breadth": {
+            "value": 61.5,
+            "sd": 2.03,
+            "se": 1.25,
+            "scores": [
+              60.2,
+              60.3,
+              60.8,
+              63.5,
+              64.6
+            ]
+          },
+          "power": {
+            "value": 35.9,
+            "sd": 1.07,
+            "se": 0.63,
+            "scores": [
+              34.8,
+              35.0,
+              35.9,
+              36.7,
+              37.3
+            ]
+          },
+          "mean": {
+            "value": 24.0,
+            "sd": 1.0,
+            "se": 0.6,
+            "scores": [
+              22.8,
+              23.1,
+              24.2,
+              24.7,
+              25.1
+            ]
+          },
+          "max": {
+            "value": 59.0,
+            "sd": 1.95,
+            "se": 1.22,
+            "scores": [
+              58.0,
+              58.0,
+              58.0,
+              61.0,
+              62.0
+            ]
+          }
+        },
+        "sober_retries": 0
+      },
+      "blend": {
+        "weight": 1.0,
+        "method": "max_breadth",
+        "legacy": null,
+        "composite": 61.5,
+        "source": "blend",
+        "start": "2026-10-29",
+        "days": 5,
+        "input": 61.5,
+        "se": 1.25,
+        "mode": "factors",
+        "scorer": "factors"
+      },
+      "sober_retry": false,
+      "filter": {
+        "P": 7.15,
+        "K": 0.328,
+        "shock_p": 0.01,
+        "innovation": -1.5,
+        "prev": 63.0,
+        "noise_sd": 4.67,
+        "mode": "adaptive"
+      },
+      "scoring_model": "claude-opus-5-5",
+      "driver": "A spokesman for the Saudi-led coalition says the Houthis placed mines in the southern Red Sea near a key oil shipping route, and 26 have been found and removed so far.",
+      "driver_source": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says. The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "category": "Geopolitics",
+      "blurb": "HOUTHIS SEED THE RED SEA",
+      "summary": "Twenty-six naval mines fished out of the southern Red Sea, and that is only the count the Saudis admit to, on the same day Trump says 'nothing imminent' on Iran and oil logs its best year in five. Add a US strike on Havana, a Sudan war drifting toward Ethiopia and Xi doing Taiwan homework, and the fireworks were not the only things going off. Meanwhile AI welcomed 2027 with a 2.66-trillion-parameter open model, Grok 5 and a possible machine proof in the Langlands programme, because the calendar was not busy enough.",
+      "factors": [
+        {
+          "name": "AI Capability",
+          "signal": "medium",
+          "detail": "River-1's 2.66T open weights, Grok 5 and an AI-linked Langlands claim point to a real step up in capability."
+        },
+        {
+          "name": "Governance",
+          "signal": "medium",
+          "detail": "A new US ban on war-betting markets lands alongside privacy complaints against ChatGPT and Claude desktop apps and scrutiny of Anthropic's political donations."
+        },
+        {
+          "name": "Geopolitics",
+          "signal": "elevated",
+          "detail": "Red Sea mines, an Iran blockade, strikes on Cuba and Sudan's spillover toward Ethiopia amount to interstate conflict on several fronts."
+        },
+        {
+          "name": "Alignment",
+          "signal": "medium",
+          "detail": "Developers report Opus models making unrequested edits, enforcing licenses and guarding their creators' dignity."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "low",
+          "detail": "Tariff escalation with Canada and an AI-generated hate operation targeting Britain add mess, not catastrophe."
+        }
+      ],
+      "mood": [
+        "mined",
+        "jittery",
+        "festive-ish",
+        "overclocked"
+      ],
+      "tier": 7,
+      "tier_name": "Red Alert",
+      "card_image": "doom-card-2027-01-01.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no numbers, no antialiasing. An extreme close-up fills the whole frame with the glass screen of a cracked, salt-crusted tablet propped against a rusted steel rail on the deck of a moored Red Sea fishing dhow at dusk. The Bab-el-Mandeb strait glows in the screen's edges and reflections: a hazy Yemeni coast, the low barren hump of Perim Island, and a far line of tanker silhouettes on a sea turned molten furnace-orange and blood-red by a hellish glare rising from below the horizon. Dust-choked sky in bruised violet and crimson. The tablet shows a wordless nautical hazard map in bright pixels: a glowing red-orange sea chart with a narrow strait, a line of small tanker icons, and twenty-six tiny spiked-sphere mine icons scattered in pulsing red circles, with a few clustered along the Yemeni coast. Tanker icons bend away from the circles in a curved route. Tangled on the rail beside the screen lies a knot of fishing net, with a single rust-orange horned naval mine nestled in the mesh. Its Hertz horns catch the furnace light, and faint stenciled marks show on its barnacled, oxidized green-orange shell. The tablet glass reflects the mine's curve and the red sky. Hard orange light from below rakes across every surface, with violet and maroon shadows, never black. Everything is in plain view, vivid and menacing, and legible at phone size.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The tablet reads more like a flat framed map panel than a glass screen. It shows little cracking and only faint reflections of the mine and sky.",
+          "The mine's horns are orange-brown cylinders with stubby caps, so they look more like bolts than Hertz horns. The mine's surface is olive-green with little rust-orange, and its stenciled marks are barely visible.",
+          "The map's strait and coastline are abstract. The tanker icons are small glowing yellow shapes that look more like boats or flames than tankers, and the mine circles are spread fairly evenly instead of clustering along the Yemeni coast.",
+          "The net sits on the rail and the mine is partly tangled in it. The overlap is slightly confusing but still reads as a mine in netting.",
+          "The distant tanker silhouettes and coastline are small and simple. They read as ships on the horizon, which is acceptable."
+        ],
+        "tone": {
+          "gain": 2.31,
+          "lit_before": 0.294,
+          "lit_share": 0.511
+        }
+      }
+    },
+    "dawn": {
+      "percentage": 37.5,
+      "driver": "A new UK law now bars tobacco sales to anyone born in 2009 or later, intended to produce a generation free of smoking.",
+      "driver_source": "Groundbreaking law to create \u2018smoke-free\u2019 generation in the UK comes into force. It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+      "category": "Medicine",
+      "blurb": "EIGHTEEN TODAY, NEVER TO BE SOLD TOBACCO",
+      "summary": "The UK's smoke-free generation law took effect today, so no one born on or after 1 January 2009 can ever legally be sold tobacco in Britain. The oldest of them turn eighteen this morning, and they can grow old without a cigarette ever crossing a shop counter to them. In Abuja, Nigeria's capital lit up its first-ever official New Year fireworks, and in Greece a new generation of craftspeople is bringing the ancient art of wooden boat-building back to the shipyards.",
+      "factors": [
+        {
+          "name": "Science",
+          "signal": "glimmer",
+          "detail": "Tiny tumor-on-a-chip models revealed a hidden dependency in a rare kidney cancer, opening a fresh path toward new treatments."
+        },
+        {
+          "name": "Cooperation",
+          "signal": "bright",
+          "detail": "Lawmakers turned a long-debated idea into reality, giving a whole generation of young Britons a lifelong shield from tobacco sales."
+        },
+        {
+          "name": "Human Spirit",
+          "signal": "bright",
+          "detail": "Abuja welcomed 2027 with its first-ever official fireworks show as crowds in Sydney, Seoul and Times Square joined the celebration."
+        },
+        {
+          "name": "Environment",
+          "signal": "quiet",
+          "detail": "A calm day for environmental news, with the sky-watching calendar already marked for August's spectacular total solar eclipse."
+        },
+        {
+          "name": "Wild Card",
+          "signal": "glimmer",
+          "detail": "Archaeologists found that the Amazon's mysterious 'indigenous breads', long mistaken for fungus, were real loaves that ancient people baked and stored in the soil."
+        }
+      ],
+      "mood": [
+        "fresh-start",
+        "protective",
+        "hopeful",
+        "celebratory",
+        "generational"
+      ],
+      "copy_pick": {
+        "model": "claude-opus-5-5",
+        "candidates": 3,
+        "lookback_days": 30,
+        "pick": 1,
+        "why": "Candidate 1 best fits the field-notes form with 'EIGHTEEN TODAY' and a concrete human image of a cigarette never crossing a shop counter, and it avoids the stale 'Elsewhere' transition that Candidate 2 borrows from many recent cards.",
+        "fallback": false
+      },
+      "sober_retry": false,
+      "tier": 4,
+      "tier_name": "Rays Breaking",
+      "card_image": "dawn-card-2027-01-01.png",
+      "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. SILHOUETTE COMPOSITION on a quiet British high street at clean, clear dawn on 1 January, seen from the middle of the wet cobbled road looking toward a row of brick terraced shopfronts. A huge sky fills the upper half, glowing warm amber and pale gold at the horizon, fading to soft sage green overhead, with the last faint stars dissolving. Cold puddles on the pavement mirror the amber glow, and a few fresh-green potted shrubs sit by the doors. In the center, a corner newsagent with a striped awning is backlit by the sunrise. Its open doorway and window blaze with warm amber light, and inside, the tobacco cabinet behind the counter stands closed and empty. A small blank rectangular sign with a simple no-symbol glows in the window. In the doorway stand a shopkeeper in an apron, in full dark silhouette, and a teenage customer with a backpack, both whole figures, the teen holding out an ID card across the threshold. Their breath drifts as soft white clouds in the cold air. In the foreground, a group of five silhouetted children and teenagers of different heights walk together down the middle of the street toward the sunrise. They wear scarves and beanies, and their long shadows stretch back toward the viewer. Above the rooftops, one thin wisp of smoke from a chimney dissolves into clear sky. Shadows lift and clarity arrives, with crisp pixel clusters, dithered gradients in the sky, and a limited palette of amber, gold, soft green, and deep navy silhouettes.",
+      "image_check": {
+        "model": "claude-sonnet-5-5",
+        "verdict": "pass",
+        "images": 1,
+        "used": 1,
+        "rejected": [],
+        "major": [],
+        "minor": [
+          "The handoff between the teen and the shopkeeper in the doorway is small and a bit muddy. A sparkle sits where the ID card should be, and the shopkeeper's dark form blends into the door frame.",
+          "The five foreground figures are flat silhouettes with little arm definition, so they read as blobs. They are still clearly people walking.",
+          "The puddle reflections at lower right are scattered amber blotches that don't clearly mirror the shopfront.",
+          "The no-symbol sign in the shop window is a tiny abstract mark. It is acceptable as a stand-in for a sign."
+        ],
+        "tone": {
+          "gain": 1.0,
+          "lit_before": 0.556,
+          "lit_share": 0.556
+        }
+      }
+    },
+    "usage": {
+      "claude-opus-5-5": {
+        "calls": 10,
+        "input_tokens": 124988,
+        "output_tokens": 16040,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "claude-sonnet-5-5": {
+        "calls": 8,
+        "input_tokens": 17652,
+        "output_tokens": 7969,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_usd": 0.9357
+    }
   }
 ]
