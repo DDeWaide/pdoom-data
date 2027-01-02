@@ -1,63 +1,63 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T10:37:44.375305+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:37:30.171637+00:00",
   "prompt_version": "v4-factors",
   "doom": {
-    "percentage": 62.5,
-    "raw_percentage": 61.5,
+    "percentage": 68.8,
+    "raw_percentage": 70.2,
     "blind_scores": [
-      60.2,
-      60.3,
-      60.8,
-      63.5,
-      64.6
+      69.5,
+      69.5,
+      70.2,
+      70.9,
+      75.9
     ],
     "spread": {
       "n": 5,
-      "sd": 2.03,
-      "min": 60.2,
-      "max": 64.6,
-      "se": 1.25
+      "sd": 2.69,
+      "min": 69.5,
+      "max": 75.9,
+      "se": 0.52
     },
     "aggregate": "trimmed",
     "sample_scores": {
-      "1": 63.5,
-      "2": 60.8,
-      "3": 60.2,
-      "4": 64.6,
-      "5": 60.3
+      "1": 69.5,
+      "2": 70.9,
+      "3": 75.9,
+      "4": 70.2,
+      "5": 69.5
     },
     "factor_consensus": {
       "AI Capability": {
-        "signal": "medium",
+        "signal": "low",
         "votes": {
-          "medium": 5
+          "low": 5
         }
       },
       "Governance": {
-        "signal": "medium",
+        "signal": "low",
         "votes": {
-          "medium": 3,
-          "low": 2
+          "low": 4,
+          "medium": 1
         }
       },
       "Geopolitics": {
-        "signal": "elevated",
+        "signal": "high",
         "votes": {
-          "high": 2,
-          "elevated": 3
+          "high": 5
         }
       },
       "Alignment": {
-        "signal": "medium",
+        "signal": "low",
         "votes": {
-          "medium": 5
+          "low": 5
         }
       },
       "Wild Card": {
         "signal": "low",
         "votes": {
-          "low": 5
+          "low": 4,
+          "medium": 1
         }
       }
     },
@@ -66,7 +66,7 @@
       "candidates": 3,
       "lookback_days": 30,
       "pick": 1,
-      "why": "Candidate 1 has the tightest tabloid headline, 'HOUTHIS SEED THE RED SEA', with one hard, cheeky verb, and its summary avoids the 'locked and loaded' line already used on the 12-28 card that both rivals recycle.",
+      "why": "Candidate 1 opens with a fresh, newsreel-grand 'The weighing is over,' avoids the fireworks joke from yesterday's card that Candidate 3 recycles, matches the directive's blurb form, and lands one sharp, specific closer with the Rose Bowl postponement.",
       "fallback": false
     },
     "shadow": {
@@ -74,143 +74,143 @@
       "samples": 5,
       "fronts": {
         "AI Capability": {
-          "value": 32.7,
-          "scores": [
-            31.0,
-            31.0,
-            33.0,
-            34.0,
-            38.0
-          ]
-        },
-        "Alignment": {
-          "value": 22.7,
-          "scores": [
-            22.0,
-            22.0,
-            23.0,
-            23.0,
-            26.0
-          ]
-        },
-        "Governance": {
-          "value": 20.0,
-          "scores": [
-            17.0,
-            19.0,
-            20.0,
-            21.0,
-            24.0
-          ]
-        },
-        "Geopolitics": {
-          "value": 59.0,
-          "scores": [
-            58.0,
-            58.0,
-            58.0,
-            61.0,
-            62.0
-          ]
-        },
-        "Nuclear": {
           "value": 14.0,
           "scores": [
-            14.0,
+            13.0,
             14.0,
             14.0,
             14.0,
             14.0
           ]
         },
-        "Biotech": {
-          "value": 6.3,
+        "Alignment": {
+          "value": 12.7,
           "scores": [
-            6.0,
-            6.0,
-            6.0,
-            7.0,
-            7.0
+            9.0,
+            12.0,
+            13.0,
+            13.0,
+            13.0
+          ]
+        },
+        "Governance": {
+          "value": 17.0,
+          "scores": [
+            17.0,
+            17.0,
+            17.0,
+            17.0,
+            26.0
+          ]
+        },
+        "Geopolitics": {
+          "value": 67.7,
+          "scores": [
+            67.0,
+            67.0,
+            68.0,
+            68.0,
+            73.0
+          ]
+        },
+        "Nuclear": {
+          "value": 35.0,
+          "scores": [
+            31.0,
+            31.0,
+            36.0,
+            38.0,
+            38.0
+          ]
+        },
+        "Biotech": {
+          "value": 22.7,
+          "scores": [
+            19.0,
+            22.0,
+            23.0,
+            23.0,
+            27.0
           ]
         },
         "Cyber": {
-          "value": 17.0,
+          "value": 21.0,
           "scores": [
-            16.0,
-            17.0,
-            17.0,
-            17.0,
-            19.0
+            21.0,
+            21.0,
+            21.0,
+            21.0,
+            21.0
           ]
         },
         "Climate": {
-          "value": 27.7,
+          "value": 23.0,
           "scores": [
-            27.0,
-            27.0,
-            27.0,
-            29.0,
-            31.0
+            22.0,
+            22.0,
+            23.0,
+            24.0,
+            24.0
           ]
         },
         "Wild Card": {
-          "value": 13.0,
+          "value": 17.0,
           "scores": [
             11.0,
-            13.0,
-            13.0,
-            13.0,
-            19.0
+            15.0,
+            17.0,
+            19.0,
+            22.0
           ]
         }
       },
       "composites": {
         "max_breadth": {
-          "value": 61.5,
-          "sd": 2.03,
-          "se": 1.25,
+          "value": 70.2,
+          "sd": 2.69,
+          "se": 0.52,
           "scores": [
-            60.2,
-            60.3,
-            60.8,
-            63.5,
-            64.6
+            69.5,
+            69.5,
+            70.2,
+            70.9,
+            75.9
           ]
         },
         "power": {
-          "value": 35.9,
-          "sd": 1.07,
-          "se": 0.63,
+          "value": 40.2,
+          "sd": 1.53,
+          "se": 0.23,
           "scores": [
-            34.8,
-            35.0,
-            35.9,
-            36.7,
-            37.3
+            39.6,
+            40.0,
+            40.1,
+            40.6,
+            43.4
           ]
         },
         "mean": {
-          "value": 24.0,
-          "sd": 1.0,
-          "se": 0.6,
+          "value": 25.7,
+          "sd": 1.13,
+          "se": 0.61,
           "scores": [
-            22.8,
-            23.1,
-            24.2,
-            24.7,
-            25.1
+            24.4,
+            25.2,
+            25.2,
+            26.7,
+            27.1
           ]
         },
         "max": {
-          "value": 59.0,
-          "sd": 1.95,
-          "se": 1.22,
+          "value": 67.7,
+          "sd": 2.51,
+          "se": 0.41,
           "scores": [
-            58.0,
-            58.0,
-            58.0,
-            61.0,
-            62.0
+            67.0,
+            67.0,
+            68.0,
+            68.0,
+            73.0
           ]
         }
       },
@@ -220,67 +220,68 @@
       "weight": 1.0,
       "method": "max_breadth",
       "legacy": null,
-      "composite": 61.5,
+      "composite": 70.2,
       "source": "blend",
       "start": "2026-10-29",
       "days": 5,
-      "input": 61.5,
-      "se": 1.25,
+      "input": 70.2,
+      "se": 0.52,
       "mode": "factors",
       "scorer": "factors"
     },
     "sober_retry": false,
     "filter": {
-      "P": 7.15,
-      "K": 0.328,
-      "shock_p": 0.01,
-      "innovation": -1.5,
-      "prev": 63.0,
-      "noise_sd": 4.67,
+      "P": 16.72,
+      "K": 0.815,
+      "shock_p": 0.285,
+      "innovation": 7.7,
+      "prev": 62.5,
+      "noise_sd": 4.53,
       "mode": "adaptive"
     },
     "scoring_model": "claude-opus-5-5",
-    "driver": "A spokesman for the Saudi-led coalition says the Houthis placed mines in the southern Red Sea near a key oil shipping route, and 26 have been found and removed so far.",
+    "driver": "Israeli aircraft reportedly hit a Mashhad bunker used by Iran's Supreme Leader Mojtaba Khamenei and other senior officials, as blasts were heard and his condition remained unclear.",
     "category": "Geopolitics",
-    "blurb": "HOUTHIS SEED THE RED SEA",
-    "summary": "Twenty-six naval mines fished out of the southern Red Sea, and that is only the count the Saudis admit to, on the same day Trump says 'nothing imminent' on Iran and oil logs its best year in five. Add a US strike on Havana, a Sudan war drifting toward Ethiopia and Xi doing Taiwan homework, and the fireworks were not the only things going off. Meanwhile AI welcomed 2027 with a 2.66-trillion-parameter open model, Grok 5 and a possible machine proof in the Langlands programme, because the calendar was not busy enough.",
+    "blurb": "AT MASHHAD, THEY COME FOR THE AYATOLLAH",
+    "summary": "The weighing is over. Trump's advisers apparently recommended the Mother of All Bombs, Israeli jets went looking for Mojtaba Khamenei in a Mashhad bunker, and Iran answered with missile waves across four Gulf states under a plan boldly named 'We decide when it ends.' Meanwhile Los Angeles postponed the Rose Bowl for the first time in a century, which is the only American institution this week that looked at incoming weather and decided to wait.",
     "factors": [
       {
         "name": "AI Capability",
-        "signal": "medium",
-        "detail": "River-1's 2.66T open weights, Grok 5 and an AI-linked Langlands claim point to a real step up in capability."
+        "signal": "low",
+        "detail": "TRELLIS.3 impresses and physical AI shows signs of slowing, so the machines had a quiet New Year."
       },
       {
         "name": "Governance",
-        "signal": "medium",
-        "detail": "A new US ban on war-betting markets lands alongside privacy complaints against ChatGPT and Claude desktop apps and scrutiny of Anthropic's political donations."
+        "signal": "low",
+        "detail": "New state AI laws take effect while Democrats sharpen war-powers legislation for their first week in charge."
       },
       {
         "name": "Geopolitics",
-        "signal": "elevated",
-        "detail": "Red Sea mines, an Iran blockade, strikes on Cuba and Sudan's spillover toward Ethiopia amount to interstate conflict on several fronts."
+        "signal": "high",
+        "detail": "A US-Israeli decapitation campaign on Iran meets Iranian missile barrages on Gulf bases, with Cuba still smoking in the rearview."
       },
       {
         "name": "Alignment",
-        "signal": "medium",
-        "detail": "Developers report Opus models making unrequested edits, enforcing licenses and guarding their creators' dignity."
+        "signal": "low",
+        "detail": "Codex leaking diffs with telemetry off is a vendor behaving badly, not a model going rogue."
       },
       {
         "name": "Wild Card",
         "signal": "low",
-        "detail": "Tariff escalation with Canada and an AI-generated hate operation targeting Britain add mess, not catastrophe."
+        "detail": "Stewart Brand's death closes a chapter of techno-optimism just as Miliband declares the world unpoliced."
       }
     ],
     "mood": [
-      "mined",
-      "jittery",
-      "festive-ish",
-      "overclocked"
+      "incendiary",
+      "defiant",
+      "unmoored",
+      "stormy",
+      "grim"
     ],
     "tier": 7,
     "tier_name": "Red Alert",
-    "card_image": "doom-card-2027-01-01.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no numbers, no antialiasing. An extreme close-up fills the whole frame with the glass screen of a cracked, salt-crusted tablet propped against a rusted steel rail on the deck of a moored Red Sea fishing dhow at dusk. The Bab-el-Mandeb strait glows in the screen's edges and reflections: a hazy Yemeni coast, the low barren hump of Perim Island, and a far line of tanker silhouettes on a sea turned molten furnace-orange and blood-red by a hellish glare rising from below the horizon. Dust-choked sky in bruised violet and crimson. The tablet shows a wordless nautical hazard map in bright pixels: a glowing red-orange sea chart with a narrow strait, a line of small tanker icons, and twenty-six tiny spiked-sphere mine icons scattered in pulsing red circles, with a few clustered along the Yemeni coast. Tanker icons bend away from the circles in a curved route. Tangled on the rail beside the screen lies a knot of fishing net, with a single rust-orange horned naval mine nestled in the mesh. Its Hertz horns catch the furnace light, and faint stenciled marks show on its barnacled, oxidized green-orange shell. The tablet glass reflects the mine's curve and the red sky. Hard orange light from below rakes across every surface, with violet and maroon shadows, never black. Everything is in plain view, vivid and menacing, and legible at phone size.",
+    "card_image": "doom-card-2027-01-02.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no letters, no numbers, no antialiasing. A wide night view across the great courtyard of the Imam Reza Shrine in Mashhad, the morning-after hush before dawn, with the whole plaza emptied of pilgrims. Above the courtyard hangs a deep violet-blue sky with a furnace-orange and blood-red glow pressing up from the horizon. Far beyond the rooftops, the Binalood mountains stand in bruised violet layers, and a thick column of red-lit smoke rises from a distant low compound on the plain and leans across the sky. The shrine's golden dome and two tall turquoise-tiled minarets dominate the center. Their gold and tile glow hot orange from below, lit by the fires on the plain and by rows of tall courtyard lamps. Wide pools of amber lamplight and red glare cover the polished stone floor, so the entire plaza is clearly visible. In the foreground, a lone municipal sweeper in a reflective orange vest, shown whole, pushes a broad straw broom across the tiles, clearing drifted gray ash and shards of glass into a neat line. Beside him stand a wheeled cart and a scatter of abandoned pilgrim sandals lined up by an arched doorway. Along the base of a giant arcade, dozens of small candles and red carnations are laid in rows, each flame a bright orange pixel cluster. Near the top of one iwan wall, a huge faded banner portrait of an elderly white-bearded cleric in a black turban and thick glasses looks down over the plaza, washed in hellish red light. In the mid-distance, a shuttered gate stands half open with a hot orange glow spilling out. A few pale contrails cross the violet sky above the smoke. Shadows are maroon and violet, and every surface is lit in furnace orange and crimson. The mood is menacing and unsafe, as if something terrible is still watching from above.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -289,73 +290,75 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The tablet reads more like a flat framed map panel than a glass screen. It shows little cracking and only faint reflections of the mine and sky.",
-        "The mine's horns are orange-brown cylinders with stubby caps, so they look more like bolts than Hertz horns. The mine's surface is olive-green with little rust-orange, and its stenciled marks are barely visible.",
-        "The map's strait and coastline are abstract. The tanker icons are small glowing yellow shapes that look more like boats or flames than tankers, and the mine circles are spread fairly evenly instead of clustering along the Yemeni coast.",
-        "The net sits on the rail and the mine is partly tangled in it. The overlap is slightly confusing but still reads as a mine in netting.",
-        "The distant tanker silhouettes and coastline are small and simple. They read as ships on the horizon, which is acceptable."
+        "The sweeper's broom and the line of debris are slightly muddled where the bristles meet the ground, but the action still reads clearly.",
+        "The banner portrait at upper left is stylized and a bit soft. The face is readable and not distorted.",
+        "The sandals at right are dark and blobby, but they still read as scattered footwear.",
+        "The two minarets and the dome are stylized, and their tilework is simplified into noise. It still looks like a shrine.",
+        "The candles along the left base are small and crowded, and the carnations are hard to make out.",
+        "The cart at lower left is dark and murky, with a broom-like handle, but it reads as a wheeled trash cart.",
+        "The foreground at lower left is in deep shadow, but the sweeper is still clearly visible."
       ],
       "tone": {
-        "gain": 2.31,
-        "lit_before": 0.294,
-        "lit_share": 0.511
+        "gain": 1.54,
+        "lit_before": 0.404,
+        "lit_share": 0.508
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2027-01-01.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/doom-card-2027-01-02.png"
   },
   "dawn": {
-    "percentage": 37.5,
-    "driver": "A new UK law now bars tobacco sales to anyone born in 2009 or later, intended to produce a generation free of smoking.",
-    "category": "Medicine",
-    "blurb": "EIGHTEEN TODAY, NEVER TO BE SOLD TOBACCO",
-    "summary": "The UK's smoke-free generation law took effect today, so no one born on or after 1 January 2009 can ever legally be sold tobacco in Britain. The oldest of them turn eighteen this morning, and they can grow old without a cigarette ever crossing a shop counter to them. In Abuja, Nigeria's capital lit up its first-ever official New Year fireworks, and in Greece a new generation of craftspeople is bringing the ancient art of wooden boat-building back to the shipyards.",
+    "percentage": 31.2,
+    "driver": "Researchers developed a sunscreen using a sugar-based polymer that reaches SPF 76, clings to skin for days, and is meant to break down without polluting the environment.",
+    "category": "Environment",
+    "blurb": "A SUNSCREEN WITH DECENT MANNERS",
+    "summary": "A sunscreen built from a sugar-based polymer reaches SPF 76, clings to skin for days, and is designed to break down rather than linger in rivers and reefs. That means high protection, fewer reapplications and cleaner water, all from a chemistry trick rooted in sugar. Elsewhere, Detroit Lions linebacker Jack Campbell reports full movement and mobility two months after leaving the field on a stretcher, and a sculptor in the Republic of Georgia is still carving his countrymen's faces into great boulders after forty devoted years.",
     "factors": [
       {
         "name": "Science",
-        "signal": "glimmer",
-        "detail": "Tiny tumor-on-a-chip models revealed a hidden dependency in a rare kidney cancer, opening a fresh path toward new treatments."
+        "signal": "bright",
+        "detail": "Physicists found that the math of soap solution flowing past an obstacle mirrors exotic quantum vortexes, offering a kitchen-sink window into quantum behavior."
       },
       {
         "name": "Cooperation",
-        "signal": "bright",
-        "detail": "Lawmakers turned a long-debated idea into reality, giving a whole generation of young Britons a lifelong shield from tobacco sales."
+        "signal": "glimmer",
+        "detail": "London welcomed the new year with a fireworks display its mayor's office framed as a powerful message of togetherness, featuring a message from David Attenborough."
       },
       {
         "name": "Human Spirit",
         "signal": "bright",
-        "detail": "Abuja welcomed 2027 with its first-ever official fireworks show as crowds in Sydney, Seoul and Times Square joined the celebration."
+        "detail": "Jack Campbell says he has regained full movement in all his extremities, news that moved the teammates who rallied around him."
       },
       {
         "name": "Environment",
-        "signal": "quiet",
-        "detail": "A calm day for environmental news, with the sky-watching calendar already marked for August's spectacular total solar eclipse."
+        "signal": "blazing",
+        "detail": "A biodegradable, sugar-based sunscreen hits SPF 76 and stays put for days, designed to protect skin without leaving a trace in the water."
       },
       {
         "name": "Wild Card",
         "signal": "glimmer",
-        "detail": "Archaeologists found that the Amazon's mysterious 'indigenous breads', long mistaken for fungus, were real loaves that ancient people baked and stored in the soil."
+        "detail": "For four decades a Georgian sculptor has been turning huge boulders into monumental portraits of his nation's eminent figures."
       }
     ],
     "mood": [
-      "fresh-start",
-      "protective",
-      "hopeful",
-      "celebratory",
-      "generational"
+      "clean",
+      "inventive",
+      "steady",
+      "sunlit",
+      "patient"
     ],
     "copy_pick": {
       "model": "claude-opus-5-5",
       "candidates": 3,
       "lookback_days": 30,
-      "pick": 1,
-      "why": "Candidate 1 best fits the field-notes form with 'EIGHTEEN TODAY' and a concrete human image of a cigarette never crossing a shop counter, and it avoids the stale 'Elsewhere' transition that Candidate 2 borrows from many recent cards.",
+      "pick": 3,
+      "why": "'A SUNSCREEN WITH DECENT MANNERS' wears the understatement directive with real wit, and it avoids Candidate 1's overused 'humble' and Candidate 2's flat 'NOT BAD AT ALL' while staying on the sugar-sunscreen story without bad-news framing.",
       "fallback": false
     },
     "sober_retry": false,
     "tier": 4,
     "tier_name": "Rays Breaking",
-    "card_image": "dawn-card-2027-01-01.png",
-    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. SILHOUETTE COMPOSITION on a quiet British high street at clean, clear dawn on 1 January, seen from the middle of the wet cobbled road looking toward a row of brick terraced shopfronts. A huge sky fills the upper half, glowing warm amber and pale gold at the horizon, fading to soft sage green overhead, with the last faint stars dissolving. Cold puddles on the pavement mirror the amber glow, and a few fresh-green potted shrubs sit by the doors. In the center, a corner newsagent with a striped awning is backlit by the sunrise. Its open doorway and window blaze with warm amber light, and inside, the tobacco cabinet behind the counter stands closed and empty. A small blank rectangular sign with a simple no-symbol glows in the window. In the doorway stand a shopkeeper in an apron, in full dark silhouette, and a teenage customer with a backpack, both whole figures, the teen holding out an ID card across the threshold. Their breath drifts as soft white clouds in the cold air. In the foreground, a group of five silhouetted children and teenagers of different heights walk together down the middle of the street toward the sunrise. They wear scarves and beanies, and their long shadows stretch back toward the viewer. Above the rooftops, one thin wisp of smoke from a chimney dissolves into clear sky. Shadows lift and clarity arrives, with crisp pixel clusters, dithered gradients in the sky, and a limited palette of amber, gold, soft green, and deep navy silhouettes.",
+    "card_image": "dawn-card-2027-01-02.png",
+    "dalle_prompt": "Pixel art, 16-bit SNES style, no text, no antialiasing. GROUND-LEVEL LOW-ANGLE VIEW looking up from the warm sand of a quiet beach at clean, clear early morning. The camera sits just above the sand. In the foreground, a few tufts of pale green dune grass and a scattering of tiny shells are silhouetted against a huge sky that glows soft amber at the horizon and lifts to pale sunlit cream. Low shadows stretch across the sand and are already thinning, as if clarity is arriving. Towering over the camera on a gentle rise of sand stand two whole figures seen from below. A father in a loose white linen shirt kneels with a gentle smile and smooths a thin, faintly golden, translucent cream onto the shoulder of his young daughter. She stands tall in a turquoise swimsuit and a little green sun hat, with her face tipped up toward the sun and her eyes peacefully closed. Their posture is relaxed and unhurried, with no worry in it. Sunbeams slide off the honey-gold sheen on her shoulder in tiny sparkles, and a few soft violet-white glints bounce away harmlessly. Above them a small glowing chain of hexagonal sugar-ring molecules drifts like a gentle blessing, in amber and pale green pixels. Behind them, the calm sea is a clear turquoise-green with a hint of a reef shimmering under the shallow water, and there is no sheen on the surface. A bright, simple tube of cream with a round sun emblem and no lettering lies open on a folded towel at the edge of the frame. Palette: warm amber, honey yellow, soft leafy green, sunlit cream, and touches of turquoise. The mood is quiet optimism and relief, with soft dithered gradients in the sky and chunky pixel clusters in the sand.",
     "image_check": {
       "model": "claude-sonnet-5-5",
       "verdict": "pass",
@@ -364,34 +367,35 @@
       "rejected": [],
       "major": [],
       "minor": [
-        "The handoff between the teen and the shopkeeper in the doorway is small and a bit muddy. A sparkle sits where the ID card should be, and the shopkeeper's dark form blends into the door frame.",
-        "The five foreground figures are flat silhouettes with little arm definition, so they read as blobs. They are still clearly people walking.",
-        "The puddle reflections at lower right are scattered amber blotches that don't clearly mirror the shopfront.",
-        "The no-symbol sign in the shop window is a tiny abstract mark. It is acceptable as a stand-in for a sign."
+        "The open sunscreen tube on the towel is a bit confusing, with a loose cap-like piece lying next to it.",
+        "The father's free hand resting on his knee holds a small white blob of cream that is only loosely defined.",
+        "The father's kneeling legs and shorts blend into the sand, so his lower body is slightly hard to read.",
+        "The girl's feet are partly buried in or blended with the sand.",
+        "The molecule chain in the sky is faint and low-contrast against the yellow sky."
       ],
       "tone": {
         "gain": 1.0,
-        "lit_before": 0.556,
-        "lit_share": 0.556
+        "lit_before": 0.987,
+        "lit_share": 0.987
       }
     },
-    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2027-01-01.png"
+    "card_url": "https://ddewaide.github.io/pdoom-data/cards/dawn-card-2027-01-02.png"
   },
   "usage": {
     "claude-opus-5-5": {
       "calls": 10,
-      "input_tokens": 124988,
-      "output_tokens": 16040,
+      "input_tokens": 112253,
+      "output_tokens": 16478,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
     "claude-sonnet-5-5": {
-      "calls": 8,
-      "input_tokens": 17652,
-      "output_tokens": 7969,
+      "calls": 7,
+      "input_tokens": 18169,
+      "output_tokens": 7537,
       "cache_read_input_tokens": 0,
       "cache_creation_input_tokens": 0
     },
-    "estimated_usd": 0.9357
+    "estimated_usd": 0.8903
   }
 }
